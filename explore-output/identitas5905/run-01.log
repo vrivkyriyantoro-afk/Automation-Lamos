@@ -1,0 +1,103 @@
+◇ injected env (9) from .env
+
+Running 1 test using 1 worker
+
+◇ injected env (0) from .env
+  x  1 [chromium] › tests\bucketIdentitas\S2CML-5905\s2cml-5905-tidak-berdampak.spec.ts:93:5 › TC-5905-01 - tambah entitas baru tidak mengubah Bucket Agunan (1.6m)
+◇ injected env (0) from .env
+  x  2 [chromium] › tests\bucketIdentitas\S2CML-5905\s2cml-5905-tidak-berdampak.spec.ts:93:5 › TC-5905-01 - tambah entitas baru tidak mengubah Bucket Agunan (retry #1) (1.5m)
+
+
+  1) [chromium] › tests\bucketIdentitas\S2CML-5905\s2cml-5905-tidak-berdampak.spec.ts:93:5 › TC-5905-01 - tambah entitas baru tidak mengubah Bucket Agunan 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 4
+    Received: 3
+
+    Call Log:
+    - Timeout 20000ms exceeded while waiting on the predicate
+
+      113 |     await form.btnTambahPenjamin.click();
+      114 |     await lanjutkanEdit(page, `${t.id}-step-2-dialog-edit.png`);
+    > 115 |     await expect.poll(() => kartuCount(form), { timeout: 20000 }).toBe(awal + 1);
+          |                                                                   ^
+      116 |     const baru = new DataPenjaminForm(page, awal);
+      117 |     await baru.pilihTipe('Personal Guarantee');
+      118 |     const d: PersonalGuaranteeData = {
+        at C:\Users\V50324\Documents\Automation-Lamos\tests\bucketIdentitas\S2CML-5905\s2cml-5905-tidak-berdampak.spec.ts:115:67
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\bucketIdentitas-S2CML-5905-5e90c-idak-mengubah-Bucket-Agunan-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\bucketIdentitas-S2CML-5905-5e90c-idak-mengubah-Bucket-Agunan-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\bucketIdentitas-S2CML-5905-5e90c-idak-mengubah-Bucket-Agunan-chromium\error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 4
+    Received: 3
+
+    Call Log:
+    - Timeout 20000ms exceeded while waiting on the predicate
+
+      113 |     await form.btnTambahPenjamin.click();
+      114 |     await lanjutkanEdit(page, `${t.id}-step-2-dialog-edit.png`);
+    > 115 |     await expect.poll(() => kartuCount(form), { timeout: 20000 }).toBe(awal + 1);
+          |                                                                   ^
+      116 |     const baru = new DataPenjaminForm(page, awal);
+      117 |     await baru.pilihTipe('Personal Guarantee');
+      118 |     const d: PersonalGuaranteeData = {
+        at C:\Users\V50324\Documents\Automation-Lamos\tests\bucketIdentitas\S2CML-5905\s2cml-5905-tidak-berdampak.spec.ts:115:67
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\bucketIdentitas-S2CML-5905-5e90c-idak-mengubah-Bucket-Agunan-chromium-retry1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\bucketIdentitas-S2CML-5905-5e90c-idak-mengubah-Bucket-Agunan-chromium-retry1\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\bucketIdentitas-S2CML-5905-5e90c-idak-mengubah-Bucket-Agunan-chromium-retry1\error-context.md
+
+  1 failed
+    [chromium] › tests\bucketIdentitas\S2CML-5905\s2cml-5905-tidak-berdampak.spec.ts:93:5 › TC-5905-01 - tambah entitas baru tidak mengubah Bucket Agunan 
+um-retry1\error-context.md
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 4
+    Received: 3
+
+    Call Log:
+    - Timeout 20000ms exceeded while waiting on the predicate
+
+       98 |   const sebelum = await bacaAgunan(page, `${t.id}-agunan-sebelum`);
+       99 |   simpanJson(`${t.id}-snapshot-sebelum.json`, sebelum);
+    > 100 |   await cap(page, `${t.id}-prekondisi.png`, { tc: t.case, label: 'Prekondisi: Bucket Agunan sebelum', step: 'Prekondisi: Application punya agunan Final/Draft. Catat status & checklist agunan.', result: `Sesuai. Kondisi awal tercatat: ${ringkas(sebelum)}.` });
+          |                                                                   ^
+      101 |
+      102 |   // Langkah 1
+      103 |   const form = await bukaDataPenjamin(page);
+        at C:\Users\V50324\Documents\Automation-Lamos\tests\bucketIdentitas\S2CML-5905\s2cml-5905-tidak-berdampak.spec.ts:100:67
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\bucketIdentitas-S2CML-5905-5e90c-idak-mengubah-Bucket-Agunan-chromium-retry2\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\bucketIdentitas-S2CML-5905-5e90c-idak-mengubah-Bucket-Agunan-chromium-retry2\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\bucketIdentitas-S2CML-5905-5e90c-idak-mengubah-Bucket-Agunan-chromium-retry2\error-context.md
+
+  1 failed
+    [chromium] › tests\bucketIdentitas\S2CML-5905\s2cml-5905-tidak-berdampak.spec.ts:79:5 › TC-5905-01 - tambah entitas baru tidak mengubah Bucket Agunan 

@@ -1,0 +1,186 @@
+[
+  {
+    "name": "businessName",
+    "ph": "Masukkan nama usaha",
+    "type": "text",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "date_ui",
+    "ph": "Masukkan tanggal",
+    "type": "text",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "time_ui",
+    "ph": "Masukkan waktu",
+    "type": "text",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "companyName",
+    "ph": "Masukkan nama perusahaan",
+    "type": "text",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "telephoneNumber",
+    "ph": "Masukkan nomor telepon perusahaan",
+    "type": "text",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "picName",
+    "ph": "Masukkan nama PIC",
+    "type": "text",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "picPhoneNumber",
+    "ph": "Masukkan nomor HP PIC",
+    "type": "text",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "position",
+    "ph": "Masukkan jabatan",
+    "type": "text",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "productType",
+    "ph": "Masukkan tipe produk",
+    "type": "text",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "",
+    "ph": "",
+    "type": "radio",
+    "value": "true",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "",
+    "ph": "",
+    "type": "radio",
+    "value": "false",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "businessAddress.address",
+    "ph": "Masukkan alamat",
+    "type": "text",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "businessAddress.rt",
+    "ph": "Masukkan RT",
+    "type": "text",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "businessAddress.rw",
+    "ph": "Masukkan RW",
+    "type": "text",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "businessAddress.postalCode",
+    "ph": "Masukkan kode pos",
+    "type": "text",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "trxAmount",
+    "ph": "",
+    "type": "text",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "top",
+    "ph": "Masukkan term of payment",
+    "type": "text",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "monthlyTrxVolume",
+    "ph": "Masukkan volume transaksi per bulan",
+    "type": "text",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "relationshipDuration",
+    "ph": "Masukkan lama hubungan",
+    "type": "text",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "reference",
+    "ph": "Masukkan referensi",
+    "type": "text",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "",
+    "ph": "",
+    "type": "radio",
+    "value": "true",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "",
+    "ph": "",
+    "type": "radio",
+    "value": "false",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "otherInfo",
+    "ph": "Masukkan informasi lainnya",
+    "type": "text",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  }
+]

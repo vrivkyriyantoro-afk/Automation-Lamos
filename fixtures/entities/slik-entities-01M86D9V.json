@@ -1,0 +1,18 @@
+{
+  "_catatan": "Entitas modal 'Lengkapi file SLIK' untuk App ID 01M86D9V7VSGWYPHT7TMR3RJ7G (urut baris modal). Nilai dari halaman SIT (spec read-*).",
+  "entities": [
+    { "row": 1, "label": "Debitur", "type": "NIK", "id": "6471081003002827", "name": "JOKO WIBOWO", "gender": "L", "dob": "20000310" },
+    { "row": 2, "label": "Pasangan debitur", "type": "NIK", "id": "6471095901998668", "name": "CITRA PERMANA", "gender": "P", "dob": "19990119" },
+    { "row": 3, "label": "Penjamin 1", "type": "NIK", "id": "3373041608960002", "name": "TEGAR JATI WICAKSONO", "gender": "L", "dob": "19960816" },
+    { "row": 4, "label": "Pasangan penjamin", "type": "NIK", "id": "3211146311760006", "name": "NENDEN NUGRAHA", "gender": "P", "dob": "19751123" },
+    { "row": 5, "label": "Penjamin 2", "type": "NIK", "id": "3205335802980003", "name": "ERIN", "gender": "P", "dob": "19971226" },
+    { "row": 6, "label": "Pasangan penjamin", "type": "NIK", "id": "3277010909850013", "name": "RENALDY KUSUMA", "gender": "L", "dob": "19850909" },
+    { "row": 7, "label": "Penjamin 3 (badan usaha)", "type": "NPWP", "id": "3578241603710991", "name": "PT BINTANG SEJAHTERA",
+      "pengurus": [
+        { "name": "PIPIT NILA WARDANI", "id": "3302265910820003", "gender": "P", "posisi": "PEMILIK - Komisaris", "persen": "40" },
+        { "name": "CV MAKMUR ABADI", "id": "3578241603710992", "gender": "", "posisi": "PEMILIK - Pemegang Saham (Badan Usaha)", "persen": "30" }
+      ] },
+    { "row": 8, "label": "Pengurus", "type": "NIK", "id": "3302265910820003", "name": "PIPIT NILA WARDANI", "gender": "P", "dob": "19821019" },
+    { "row": 9, "label": "Pengurus (badan usaha)", "type": "NPWP", "id": "3578241603710992", "name": "CV MAKMUR ABADI" }
+  ]
+}

@@ -22,7 +22,7 @@ Screenshot dihasilkan otomatis oleh suite tersebut dan tersimpan di folder ini (
 | No | Layer | Judul | Score | Parent Story |
 |---|---|---|---|---|
 | BUG-01 | **FE** | Placeholder field "Nomor telepon PIC" salah (duplikasi field lain) | 1 | S2CML-4949 |
-| MISMATCH-03 | **BE** | Tipe Kepemilikan Agunan memakai master data `JENIS_DEBITUR` | 3 | S2CML-4949 |
+| ~~MISMATCH-03~~ | ~~BE~~ | ~~Tipe Kepemilikan Agunan memakai master data `JENIS_DEBITUR`~~ **DITUTUP (bukan defect), 2026-12-01** | - | S2CML-4949 |
 
 ### Cara layer ditentukan
 
@@ -88,7 +88,9 @@ Pengguna dapat salah mengisi nomor HP badan usaha ke kolom PIC. Tidak memblokir 
 
 ## MISMATCH-03 — Label tipe kepemilikan `Individu`/`Non Individu`, bukan `Perorangan`/`Badan Usaha`
 
-**Severity:** Low
+> **DITUTUP 2026-12-01 (bukan defect).** Google Doc "SIT RESULT AGUNAN" (acuan final) menetapkan opsi **Individu / Non individu** pada TC-4949-01 dan TC-4949-03. Matriks TC (CSV/XLSX/skrip) sudah dikoreksi mengikuti Doc, sehingga label build SIT sesuai expected. Isi di bawah dipertahankan sebagai riwayat.
+
+**Severity:** ~~Low~~ (ditutup)
 **Tipe:** Mismatch desain vs build — UI text
 **TC terkait:** `TC-4949-03`
 

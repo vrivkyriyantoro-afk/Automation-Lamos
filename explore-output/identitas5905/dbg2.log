@@ -1,0 +1,38 @@
+◇ injected env (9) from .env
+
+Running 1 test using 1 worker
+
+◇ injected env (0) from .env
+  x  1 [chromium] › tests\bucketIdentitas\S2CML-5905\_debug.spec.ts:7:5 › debug pensil kartu baru (4.9m)
+
+
+  1) [chromium] › tests\bucketIdentitas\S2CML-5905\_debug.spec.ts:7:5 › debug pensil kartu baru ────
+
+    Test timeout of 240000ms exceeded.
+
+    Error: locator.isDisabled: Test timeout of 240000ms exceeded.
+    Call log:
+      - waiting for locator('[class*="Collapsible-module_container__"]').filter({ has: locator('[class*="Collapsible-module_label"]').filter({ hasText: /^\s*Data Penjamin\s*$/i }) }).first().locator('input[name="personalGuarantee.wni.identityNumber"]').nth(3)
+
+
+      28 |   const dlg = await page.locator('button:visible').allInnerTexts();
+      29 |   log.push('tombol terlihat setelah klik pensil: ' + JSON.stringify(dlg.filter(t => t.trim()).slice(0, 12)));
+    > 30 |   log.push('ktp[3] disabled=' + await ktp.isDisabled());
+         |                                           ^
+      31 |   fs.writeFileSync('explore-output/identitas5905/dbg2-log.txt', log.join('\n'));
+      32 | });
+      33 |
+        at C:\Users\V50324\Documents\Automation-Lamos\tests\bucketIdentitas\S2CML-5905\_debug.spec.ts:30:43
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\bucketIdentitas-S2CML-5905-_debug-debug-pensil-kartu-baru-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\bucketIdentitas-S2CML-5905-_debug-debug-pensil-kartu-baru-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\bucketIdentitas-S2CML-5905-_debug-debug-pensil-kartu-baru-chromium\error-context.md
+
+  1 failed
+    [chromium] › tests\bucketIdentitas\S2CML-5905\_debug.spec.ts:7:5 › debug pensil kartu baru ─────

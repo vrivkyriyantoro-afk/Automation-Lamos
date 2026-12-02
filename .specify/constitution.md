@@ -34,5 +34,5 @@
 2. **Systematic Debugging**:
    - Saat test gagal, periksa trace (`test-results/.../trace.zip`) atau `error-context.md`. Dilarang menebak-nebak selector tanpa bukti dari DOM snapshot.
 3. **Pencatatan Riwayat (Living Memory)**:
-   - Setiap akhir sesi kerja, wajib memperbarui tanggal dan menambahkan entri di bagian **6. Riwayat** pada `PROJECT_HISTORY.md` sesuai format standar `AGENTS.md`.
+   - Setiap akhir sesi kerja, wajib memperbarui tanggal dan menambahkan entri ringkas di atas `PROJECT_HISTORY.md` (lalu `npm run history:archive`) sesuai format standar `AGENTS.md`.
 

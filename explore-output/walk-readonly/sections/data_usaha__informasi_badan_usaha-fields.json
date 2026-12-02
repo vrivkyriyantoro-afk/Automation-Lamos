@@ -1,0 +1,146 @@
+[
+  {
+    "name": "usahaArray.0.nomorIzinBerusaha",
+    "ph": "Masukkan nomor izin berusaha",
+    "type": "text",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "",
+    "ph": "",
+    "type": "radio",
+    "value": "true",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "",
+    "ph": "",
+    "type": "radio",
+    "value": "false",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "usahaArray.0.dataUsaha.0.name",
+    "ph": "Masukkan nama usaha",
+    "type": "text",
+    "value": "TOKO KELONTONG BERKAH",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "usahaArray.0.dataUsaha.0.picName",
+    "ph": "Masukkan nama PIC",
+    "type": "text",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "usahaArray.0.dataUsaha.0.monthlyBusinessCapitalInvested",
+    "ph": "Masukkan nominal",
+    "type": "text",
+    "value": "20.000.000",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "usahaArray.0.dataUsaha.0.monthlyBusinessRevenue",
+    "ph": "Masukkan nominal",
+    "type": "text",
+    "value": "50.000.000",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "usahaArray.0.dataUsaha.0.businessStartDate",
+    "ph": "Pilih tanggal",
+    "type": "text",
+    "value": "01 Jan 2020",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "usahaArray.0.dataUsaha.0.businessDurationOperation",
+    "ph": "Masukkan lama usaha",
+    "type": "number",
+    "value": "36",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "usahaArray.0.dataUsaha.0.totalEmployee",
+    "ph": "Masukkan jumlah pekerja",
+    "type": "number",
+    "value": "5",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "",
+    "ph": "",
+    "type": "radio",
+    "value": "true",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "",
+    "ph": "",
+    "type": "radio",
+    "value": "false",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "",
+    "ph": "",
+    "type": "radio",
+    "value": "true",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "",
+    "ph": "",
+    "type": "radio",
+    "value": "false",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "",
+    "ph": "",
+    "type": "radio",
+    "value": "true",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "",
+    "ph": "",
+    "type": "radio",
+    "value": "false",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "usahaArray.0.dataUsaha.0.totalSupplier",
+    "ph": "Masukkan jumlah supplier",
+    "type": "number",
+    "value": "3",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "usahaArray.0.dataUsaha.0.durationWithSupplier",
+    "ph": "Masukkan lama hubungan dengan supplier",
+    "type": "number",
+    "value": "24",
+    "disabled": false,
+    "readonly": false
+  }
+]

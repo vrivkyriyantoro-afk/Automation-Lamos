@@ -32,6 +32,6 @@
   - [ ] Pastikan hasil test 100% passed tanpa flaky/timeout.
 
 - [ ] **5. Finalisasi & Dokumentasi Riwayat**
-  - [ ] Perbarui tanggal dan status di `PROJECT_HISTORY.md` (bagian 6. Riwayat & 7. Status & TODO).
-  - [ ] Catat temuan baru (bila ada) ke tabel Konvensi DOM / Gotcha di `PROJECT_HISTORY.md`.
+  - [ ] Perbarui tanggal dan status (entri baru di PROJECT_HISTORY.md; Status & TODO di PROJECT_CONTEXT.md).
+  - [ ] Catat temuan baru (bila ada) ke tabel Konvensi DOM / Gotcha di `PROJECT_CONTEXT.md`.
 

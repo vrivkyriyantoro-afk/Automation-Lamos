@@ -1,0 +1,85 @@
+John Doe AO5
+Senior Financing Sales Officer
+•
+•
+Creator_leads
+JA
+Pengajuan kredit
+Buat pengajuan kredit
+Buat pengajuan kredit
+Riwayat
+Identitas dan Pengecekan
+Struktur Kredit
+Data Usaha
+Penilaian Kelayakan
+Agunan
+Analisa Keuangan
+Legal, Risk, & Compliance
+Dokumen
+Covenant & TBO
+Penyimpangan & Pihak Terkait
+Catatan Anda
+Data Agunan
+Belum Lengkap
+Pengikatan agunan ke fasilitas
+Lengkap
+Data agunan
+Ringkasan
+
+Total nilai appraisal yang dapat diagunkan
+
+Rp 930.000.000
+
+Total nilai prediksi yang dapat diagunkan
+
+Rp 900.000.000
+
+Daftar agunan (1)
+Agunan
+AN02010301 - Rumah
+
+28812
+
+Nilai agunan
+
+Nilai appraisal yang dapat diagunkan
+
+Rp 930.000.000
+
+Tampilkan informasi lengkap
+
+Menampilkan 1 sampai 1 dari 1 baris
+
+1
+Tampilan per halaman
+5
+10
+20
+50
+Draf agunan (1)
+
+Data agunan akan ditandai sebagai "lengkap" jika ada minimal satu agunan tersimpan dan tidak ada agunan yang tersimpan sebagai draf.
+
+F041401 - Reksadana
+
+1231
+
+Nilai agunan
+
+Nilai appraisal yang dapat diagunkan
+
+Rp 910.000.000
+
+Tampilkan informasi lengkap
+
+Menampilkan 1 sampai 1 dari 1 baris
+
+1
+Tampilan per halaman
+5
+10
+20
+50
+Pengikatan agunan ke fasilitas
+2/11 selesai
+Kirim

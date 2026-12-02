@@ -37,7 +37,8 @@ export function toDisplayDate(iso: string): string {
 
 /** Combobox berdasarkan prefix id; mendukung id `key-r..` (modal) dan `key_<guarantorId>-r..` (penjamin) */
 function dropdown(root: Locator, key: string, index = 0): Dropdown {
-  return new Dropdown(root, key, root.locator(`[role="combobox"][id^="${key}-r"], [role="combobox"][id^="${key}_"]`).nth(index));
+  // Prefix saja: format sufiks id (`-r..`, `_<id>-r..`, atau lainnya) berbeda antar build SIT
+  return new Dropdown(root, key, root.locator(`[role="combobox"][id^="${key}"]`).nth(index));
 }
 
 function input(root: Locator, name: string, index = 0): Locator {
@@ -211,7 +212,10 @@ export class DataPenjaminForm extends DataPenjaminSection {
     super(page);
   }
 
-  get tipePenjamin() { return dropdown(this.root, 'typeGuarantee', this.index); }
+  // id kartu bisa `typeGuarantee-r..`, `typeGuarantee_<id>-r..`, atau variasi lain → cocokkan prefix saja
+  get tipePenjamin() {
+    return new Dropdown(this.root, 'typeGuarantee', this.root.locator('[role="combobox"][id^="typeGuarantee"]').nth(this.index));
+  }
   get btnTambahPenjamin() { return this.root.getByRole('button', { name: /Penjamin$/ }).last(); }
   get btnTambahPengurus() { return this.root.getByRole('button', { name: /Pengurus\/Pemegang Saham/ }).nth(this.index); }
 

@@ -1,0 +1,24 @@
+{
+  "appId": "01M79GW1XYEQAK97TM803HFY8F",
+  "struktur_kredit": {
+    "url": "https://los-fe-lamos-sit.devs.banksinarmas.com/lamos/credit-application/01M79GW1XYEQAK97TM803HFY8F/create?bucket=struktur_kredit&debtorType=individual",
+    "chars": 818,
+    "stillLoading": false,
+    "inputs": 11,
+    "errors": []
+  },
+  "data_usaha": {
+    "url": "https://los-fe-lamos-sit.devs.banksinarmas.com/lamos/credit-application/01M79GW1XYEQAK97TM803HFY8F/create?bucket=data_usaha&debtorType=individual",
+    "chars": 1423,
+    "stillLoading": false,
+    "inputs": 18,
+    "errors": []
+  },
+  "penilaian_kelayakan": {
+    "url": "https://los-fe-lamos-sit.devs.banksinarmas.com/lamos/credit-application/01M79GW1XYEQAK97TM803HFY8F/create?bucket=penilaian_kelayakan&debtorType=individual",
+    "chars": 1921,
+    "stillLoading": false,
+    "inputs": 8,
+    "errors": []
+  }
+}

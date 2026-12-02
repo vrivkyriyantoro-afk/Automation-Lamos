@@ -1,0 +1,138 @@
+{
+  "appId": "01M79GW1XYEQAK97TM803HFY8F",
+  "writes": [
+    {
+      "m": "PUT",
+      "u": "/lossvc/v1/sme/loans/<id>/forms/informasi_badan_usaha/<id>",
+      "s": 200
+    },
+    {
+      "m": "POST",
+      "u": "/lossvc/v1/file",
+      "s": 201
+    },
+    {
+      "m": "POST",
+      "u": "/lossvc/v1/file",
+      "s": 201
+    },
+    {
+      "m": "POST",
+      "u": "/lossvc/v1/file",
+      "s": 201
+    },
+    {
+      "m": "POST",
+      "u": "/lossvc/v1/file",
+      "s": 201
+    },
+    {
+      "m": "POST",
+      "u": "/lossvc/v1/file",
+      "s": 201
+    },
+    {
+      "m": "PUT",
+      "u": "/lossvc/v1/sme/loans/<id>/forms/site_visit_report",
+      "s": 200
+    }
+  ],
+  "hasil": {
+    "Trade checking": {
+      "opsiRadio": [
+        "Ada",
+        "Tidak ada"
+      ],
+      "writes": [
+        {
+          "m": "PUT",
+          "u": "/lossvc/v1/sme/loans/<id>/forms/informasi_badan_usaha/<id>",
+          "s": 200
+        }
+      ],
+      "root": true
+    },
+    "Site visit": {
+      "inputs": [
+        {
+          "name": "",
+          "ph": "Masukkan nama rekan lainnya",
+          "v": ""
+        },
+        {
+          "name": "site-visit-date",
+          "ph": "Pilih tanggal",
+          "v": ""
+        },
+        {
+          "name": "",
+          "ph": "Masukkan nama PIC debitur",
+          "v": ""
+        },
+        {
+          "name": "",
+          "ph": "Masukkan lokasi kunjungan",
+          "v": ""
+        }
+      ],
+      "targetsDitemukan": 2,
+      "fileInputs": 7,
+      "diupload": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "writes": [
+        {
+          "m": "POST",
+          "u": "/lossvc/v1/file",
+          "s": 201
+        },
+        {
+          "m": "POST",
+          "u": "/lossvc/v1/file",
+          "s": 201
+        },
+        {
+          "m": "POST",
+          "u": "/lossvc/v1/file",
+          "s": 201
+        },
+        {
+          "m": "POST",
+          "u": "/lossvc/v1/file",
+          "s": 201
+        },
+        {
+          "m": "POST",
+          "u": "/lossvc/v1/file",
+          "s": 201
+        },
+        {
+          "m": "PUT",
+          "u": "/lossvc/v1/sme/loans/<id>/forms/site_visit_report",
+          "s": 200
+        }
+      ],
+      "kosong": true
+    },
+    "General eligibility": {
+      "baris2Sebelum": "Pass",
+      "baris2Sesudah": "Pass",
+      "writesSetelahPindahSection": []
+    },
+    "STATUS_data_usaha": {
+      "Informasi badan usaha": "Lengkap",
+      "Aspek usaha": "Lengkap",
+      "Trade checking": "Belum Lengkap",
+      "Site visit report & QC": "Belum lengkap"
+    },
+    "STATUS_penilaian_kelayakan": {
+      "Knock-out criteria": "Lengkap",
+      "General eligibility criteria": "Belum Lengkap",
+      "QCA": "Lengkap"
+    }
+  }
+}

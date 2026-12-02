@@ -66,10 +66,10 @@ Berikut adalah profil dan arsitektur kerja kita:
    - Format ID: `TC-<StoryKey>-<NoUrut>` (contoh: `TC-4889-01`, `TC-4890-01`).
    - Format Judul: 100% WAJIB diawali dengan kata **`Validasi ...`**.
 4. **Eviden Screenshot:** Full Per-Step screenshot dengan penanda KOTAK MERAH (`outline: 3px solid red`) pada elemen target.
-5. **Token Optimization Rule:** Saat membaca `PROJECT_HISTORY.md`, CUKUP baca 3–5 entri riwayat terbaru, bagian Konvensi DOM (2.2), Gotcha (5), dan Status & TODO (7). Jangan membaca seluruh riwayat lama dari awal sampai habis.
+5. **Token Optimization Rule:** Baca `PROJECT_CONTEXT.md` (Konvensi DOM 2.3, Gotcha 5, Status & TODO 7) dan 3–5 entri teratas `PROJECT_HISTORY.md`. Arsip lama di `docs/history/` hanya lewat grep; jangan membaca seluruh riwayat dari awal sampai habis.
 
 ### 4. Status Terkini & Yang Sedang Dikerjakan:
-* **Story S2CML-4889 (Pencarian & Paripasu CLS):** Dirampingkan menjadi 19 TC resmi (Modul 1).
+* **Story S2CML-4889 (Pencarian & Paripasu CLS):** Dirampingkan menjadi 18 TC resmi (sinkron Google Doc SIT RESULT AGUNAN) (Modul 1).
 * **Story S2CML-4890 (Form Part 2):** 25 TC mencakup 3-Step Stepper, Gating Identitas, Max 100, Draft, dan LPA.
 * **Story S2CML-4948 & 4949 (Kepemilikan & SLIK):** Masing-masing 20 TC, test Playwright sudah 28/28 passed.
 * **Defect Terbuka Terkonfirmasi:** 

@@ -1,0 +1,143 @@
+John Doe AO5
+Senior Financing Sales Officer
+•
+•
+creator_prospek
+JA
+Dashboard
+Loan management
+Master
+LAMOS
+Prospek
+Pengajuan kredit
+Pengajuan kredit
+Buat pengajuan kredit
+Buat pengajuan kredit
+Riwayat
+Identitas dan Pengecekan
+Struktur Kredit
+Penilaian Kelayakan
+Data Usaha
+Agunan
+Analisa Keuangan
+Legal, Risk, & Compliance
+Dokumen
+Covenant & TBO
+Penyimpangan & Pihak Terkait
+Catatan Anda
+Data Agunan
+Belum Lengkap
+Pengikatan agunan ke fasilitas
+Belum Lengkap
+Data agunan
+Ringkasan
+
+Total nilai appraisal yang dapat diagunkan
+
+Rp 313.824.000
+
+Total nilai prediksi yang dapat diagunkan
+
+Rp 163.583.000
+
+Daftar agunan (2)
+Agunan
+AN02010302 - Apartemen/Rumah Susun
+ID: CLSA202608109374
+
+ABC-123456789
+
+Nilai agunan
+
+Nilai appraisal yang dapat diagunkan
+
+Rp 159.984.000
+
+Tampilkan informasi lengkap
+AN020203 - Kendaraan
+ID: CLSA202609081557
+
+COL-2026-001
+
+Nilai agunan
+
+Nilai appraisal yang dapat diagunkan
+
+Rp 153.840.000
+
+Tampilkan informasi lengkap
+
+Menampilkan 1 sampai 2 dari 2 baris
+
+1
+Tampilan per halaman
+5
+10
+20
+50
+Draf agunan (5)
+
+Data agunan akan ditandai sebagai "lengkap" jika ada minimal satu agunan tersimpan dan tidak ada agunan yang tersimpan sebagai draf.
+
+AN020101 - Tanah
+
+Nilai agunan
+
+Nilai prediksi agunan yang dapat diagunkan
+
+Rp 0
+
+Masih menunggu nilai final
+Tampilkan informasi lengkap
+AN020101 - Tanah
+
+Nilai agunan
+
+Nilai prediksi agunan yang dapat diagunkan
+
+Rp 0
+
+Masih menunggu nilai final
+Tampilkan informasi lengkap
+AN020101 - Tanah
+
+Nilai agunan
+
+Nilai prediksi agunan yang dapat diagunkan
+
+Rp 0
+
+Masih menunggu nilai final
+Tampilkan informasi lengkap
+AN020101 - Tanah
+
+Nilai agunan
+
+Nilai prediksi agunan yang dapat diagunkan
+
+Rp 0
+
+Masih menunggu nilai final
+Tampilkan informasi lengkap
+AN020101 - Tanah
+
+Nilai agunan
+
+Nilai prediksi agunan yang dapat diagunkan
+
+Rp 0
+
+Masih menunggu nilai final
+Tampilkan informasi lengkap
+
+Menampilkan 1 sampai 5 dari 5 baris
+
+1
+Tampilan per halaman
+5
+10
+20
+50
+Pengikatan agunan ke fasilitas
+2/11 selesai
+Kirim

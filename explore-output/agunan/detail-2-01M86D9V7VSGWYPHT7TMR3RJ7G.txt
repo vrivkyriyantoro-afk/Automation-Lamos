@@ -1,0 +1,152 @@
+AN02010301 - Rumah
+
+John Doe AO5
+Senior Financing Sales Officer
+•
+•
+Creator_leads
+JA
+Dashboard
+Loan management
+Master
+LAMOS
+Prospek
+Pengajuan kredit
+Pengajuan kredit
+Buat pengajuan kredit
+Buat pengajuan kredit
+Riwayat
+Identitas dan Pengecekan
+Struktur Kredit
+Data Usaha
+Penilaian Kelayakan
+Agunan
+Analisa Keuangan
+Legal, Risk, & Compliance
+Dokumen
+Covenant & TBO
+Penyimpangan & Pihak Terkait
+Catatan Anda
+Data Agunan
+Lengkap
+Pengikatan agunan ke fasilitas
+Lengkap
+Data agunan
+Ringkasan
+
+Total nilai appraisal yang dapat diagunkan
+
+Rp 1.840.000.000
+
+Total nilai prediksi yang dapat diagunkan
+
+Rp 1.790.000.000
+
+Daftar agunan (2)
+Agunan
+F041401 - Reksadana
+
+1231
+
+Nilai agunan
+
+Nilai appraisal yang dapat diagunkan
+
+Rp 910.000.000
+
+Tampilkan informasi lengkap
+AN02010301 - Rumah
+
+28812
+
+Nilai agunan
+
+Nilai appraisal yang dapat diagunkan
+
+Rp 930.000.000
+
+Tampilkan informasi lengkap
+
+Menampilkan 1 sampai 2 dari 2 baris
+
+1
+Tampilan per halaman
+5
+10
+20
+50
+Pengikatan agunan ke fasilitas
+4/11 selesai
+Kirim
+Detail data agunan
+Informasi umum agunan
+Data tambahan agunan
+Informasi kepemilikan
+Metode pengecekan agunan
+Isi sendiri
+Jenis agunan
+AN02010301 - Rumah
+Status agunan
+1 - Tersedia
+Jenis pengikatan
+Hak Tanggungan
+Tanggal pengikatan
+26 November 2026
+Jenis segmen fasilitas
+Kredit Join
+Diasuransikan
+Ya
+Kantor cabang
+All Branch
+Keterangan
+-
+Alamat agunan
+Provinsi
+DKI Jakarta
+Kota lokasi agunan atau dati 2
+Jakarta Pusat, Wil. Kota
+Kecamatan
+Gambir
+Kelurahan/desa
+Cideng
+Kode pos
+920
+RT/RW
+000/000
+Alamat
+jl bandung
+Alamat lengkap
+jl bandung, RT 000 / RW 000, Cideng, Gambir, Jakarta Pusat, Wil. Kota, DKI Jakarta, 920
+Penilaian agunan
+Apakah LPA sudah tersedia
+Ya
+Apakah agunan tersebut tercantum dalam Negative List BSIM
+Tidak
+Tipe penilaian
+Internal
+Nilai prediksi
+Rp900.000.000
+Nilai agunan menurut pelapor
+Rp930.000.000
+Tanggal penilaian agunan menurut pelapor
+26 November 2026
+Nilai agunan wajar/NJOP
+Rp910.000.000
+Catatan positif
+-
+Catatan negatif
+-
+Data pembanding
+Nama agen properti
+	
+Nilai berdasarkan agen properti
+	
+Kota/kabupaten
+	
+Provinsi
+	
+Tindakan
+
+
+Tidak ada data yang ditampilkan
+Edit

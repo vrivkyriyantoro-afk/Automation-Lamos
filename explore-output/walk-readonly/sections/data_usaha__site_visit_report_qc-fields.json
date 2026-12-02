@@ -1,0 +1,98 @@
+[
+  {
+    "name": "",
+    "ph": "Masukkan nama rekan lainnya",
+    "type": "text",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "site-visit-date",
+    "ph": "Pilih tanggal",
+    "type": "text",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "",
+    "ph": "Masukkan nama PIC debitur",
+    "type": "text",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "",
+    "ph": "Masukkan lokasi kunjungan",
+    "type": "text",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "",
+    "ph": "",
+    "type": "file",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "",
+    "ph": "",
+    "type": "file",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "",
+    "ph": "",
+    "type": "file",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "",
+    "ph": "",
+    "type": "file",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "",
+    "ph": "",
+    "type": "file",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "",
+    "ph": "",
+    "type": "file",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "",
+    "ph": "",
+    "type": "file",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "",
+    "ph": "Jelaskan catatan observasi",
+    "type": "textarea",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  }
+]

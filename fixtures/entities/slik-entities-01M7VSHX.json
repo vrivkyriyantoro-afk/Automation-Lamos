@@ -1,0 +1,25 @@
+{
+  "_catatan": "Entitas modal 'Lengkapi file SLIK' untuk App ID 01M7VSHXGCCHV5PC9AQMC7K0DR (debitur badan usaha; urut baris modal). Nilai dari halaman SIT. Baris 3 dan 6 = entitas sama (PT Bintang Sejahtera, satu file NPWP).",
+  "entities": [
+    { "row": 1, "label": "Debitur", "type": "NPWP", "id": "3578241603710992", "name": "CV MAKMUR ABADI",
+      "pengurus": [
+        { "name": "RIKA APRIANTINI", "id": "3578222901790002", "gender": "L", "posisi": "PEMILIK - Pemegang Saham", "persen": "5" },
+        { "name": "PT BINTANG SEJAHTERA", "id": "3578241603710991", "gender": "", "posisi": "PEMILIK - Pemegang Saham (Badan Usaha)", "persen": "50" }
+      ] },
+    { "row": 2, "label": "Pengurus debitur", "type": "NIK", "id": "3578222901790002", "name": "RIKA APRIANTINI", "gender": "L", "dob": "19790129" },
+    { "row": 3, "label": "Pemegang saham debitur (badan usaha)", "type": "NPWP", "id": "3578241603710991", "name": "PT BINTANG SEJAHTERA",
+      "pengurus": [
+        { "name": "ABDUL MADJID", "id": "1571072702470001", "gender": "L", "posisi": "PENGURUS - Direktur", "persen": "100" },
+        { "name": "PT BINTANG HOLDING", "id": "3578241603710993", "gender": "", "posisi": "PEMILIK - Pemegang Saham (Badan Usaha)", "persen": "100" }
+      ] },
+    { "row": 4, "label": "Penjamin 1", "type": "NIK", "id": "3524123011650001", "name": "MULYADI", "gender": "L", "dob": "19651130" },
+    { "row": 5, "label": "Pasangan penjamin", "type": "NIK", "id": "3209244711730001", "name": "MUNAWAROH", "gender": "P", "dob": "19731107" },
+    { "row": 6, "label": "Penjamin 2 (badan usaha)", "type": "NPWP", "id": "3578241603710991", "name": "PT BINTANG SEJAHTERA",
+      "pengurus": [
+        { "name": "ABDUL MADJID", "id": "1571072702470001", "gender": "L", "posisi": "PENGURUS - Direktur", "persen": "100" },
+        { "name": "PT BINTANG HOLDING", "id": "3578241603710993", "gender": "", "posisi": "PEMILIK - Pemegang Saham (Badan Usaha)", "persen": "100" }
+      ] },
+    { "row": 7, "label": "Pengurus penjamin", "type": "NIK", "id": "1571072702470001", "name": "ABDUL MADJID", "gender": "L", "dob": "19470227" },
+    { "row": 8, "label": "Pemegang saham penjamin (badan usaha)", "type": "NPWP", "id": "3578241603710993", "name": "PT BINTANG HOLDING" }
+  ]
+}

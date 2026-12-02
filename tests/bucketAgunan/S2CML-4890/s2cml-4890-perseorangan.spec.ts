@@ -26,34 +26,10 @@ test.describe('S2CML-4890: Bucket Agunan - Add Agunan Part 2 (Stepper, Gating, &
   });
 
   /**
-   * Helper: Buka modal Tambah Agunan (Step 1: Pencarian)
-   */
-  async function openTambahAgunanModal(page: Page) {
-    return new AgunanModal(page).bukaModalTambah();
-  }
-
-  /**
    * Helper: Masuk ke Form Agunan Baru (Step Stepper: Data Agunan)
    */
   async function navigateToFormAgunanBaru(page: Page, jenisKeyword: string = 'Tanah') {
     return new AgunanModal(page).bukaFormAgunanBaru(jenisKeyword);
-  }
-
-  /**
-   * Helper: Pilih status agunan di Form Tambah Agunan (Tersedia atau Indent)
-   */
-  async function selectStatusAgunan(page: Page, statusText: 'Tersedia' | 'Indent') {
-    const trigger = page.locator('[role="combobox"]').filter({ hasText: /Pilih status agunan|Tersedia|Indent/i }).first();
-    await expect(trigger).toBeVisible({ timeout: 15000 });
-    await trigger.click();
-
-    const listbox = page.locator('[role="listbox"]:visible, ul:visible').first();
-    await listbox.locator('li button, li').first().waitFor({ timeout: 10000 });
-
-    const opt = listbox.locator('li:not(.sticky) button, li:not(.sticky)').filter({ hasText: new RegExp(statusText, 'i') }).first();
-    await expect(opt).toBeVisible({ timeout: 5000 });
-    await opt.click();
-    await page.waitForTimeout(1500);
   }
 
   /**
@@ -214,48 +190,4 @@ test.describe('S2CML-4890: Bucket Agunan - Add Agunan Part 2 (Stepper, Gating, &
     });
   });
 
-  /**
-   * LEGACY-4890-14: Default Tipe Penilaian saat LPA = "Tidak" (S2CML-6756)
-   */
-  test('LEGACY-4890-14: Validasi Default Tipe Penilaian saat LPA = "Tidak"', async ({ page }, testInfo) => {
-    console.log('Menjalankan LEGACY-4890-14: Default Tipe Penilaian Internal saat LPA = Tidak');
-    await navigateToFormAgunanBaru(page, 'Tanah');
-
-    // 1. Pilih Status Agunan = Tersedia agar seksi Penilaian agunan muncul di layar
-    await selectStatusAgunan(page, 'Tersedia');
-
-    // 2. Scroll ke bagian Penilaian Agunan
-    const headingPenilaian = page.locator('heading, h5, div, span').filter({ hasText: /^Penilaian agunan$/i }).first();
-    if (await headingPenilaian.isVisible().catch(() => false)) {
-      await headingPenilaian.scrollIntoViewIfNeeded();
-    }
-
-    // 3. Cari container "Apakah LPA sudah tersedia?" yang memuat opsi Ya dan Tidak
-    const lpaContainer = page.locator('div')
-      .filter({ has: page.locator('text=/Apakah LPA sudah tersedia/i') })
-      .filter({ hasText: /Ya/ })
-      .filter({ hasText: /Tidak/ })
-      .last();
-    await expect(lpaContainer).toBeVisible({ timeout: 10000 });
-
-    // 4. Klik opsi radio "Tidak" pada section LPA
-    const radioTidak = lpaContainer.locator('div, span, label, [role="radio"]')
-      .filter({ hasText: /^\s*Tidak\s*$/i })
-      .first();
-    await expect(radioTidak).toBeVisible({ timeout: 5000 });
-    await radioTidak.click();
-    await page.waitForTimeout(1500);
-
-    // 5. Verifikasi dropdown / input Tipe Penilaian menjadi "Internal"
-    const tipePenilaianField = page.locator('div').filter({ hasText: /^Tipe penilaian/i }).first();
-    const tipeText = await tipePenilaianField.innerText();
-    console.log(`[LEGACY-4890-14] Text Tipe Penilaian setelah LPA Tidak: "${tipeText.replace(/\n/g, ' ')}"`);
-
-    expect(tipeText.toLowerCase()).toContain('internal');
-
-    await testInfo.attach('Eviden LEGACY-4890-14: Default Tipe Penilaian Internal saat LPA Tidak', {
-      body: await page.screenshot(),
-      contentType: 'image/png'
-    });
-  });
 });

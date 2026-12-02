@@ -1,0 +1,61 @@
+◇ injected env (9) from .env
+
+Running 1 test using 1 worker
+
+◇ injected env (0) from .env
+[bersih] hapus kartu kosong Penjamin 4
+[TC-01] sebelum: Data Agunan=Lengkap, Pengikatan=Lengkap, agunan Final=2, draf=0, produk=1, "Belum dijamin"=0, appraisal=Rp 1.840.000.000, tab centang=Identitas dan Pengecekan/Struktur Kredit/Agunan 
+[TC-01] sesudah: Data Agunan=Belum Lengkap, Pengikatan=Lengkap, agunan Final=1, draf=1, produk=1, "Belum dijamin"=0, appraisal=Rp 930.000.000, tab centang=Struktur Kredit 
+[TC-01] beda: [
+  'daftarFinal: 2 -> 1',
+  'draf: 0 -> 1',
+  'statusDataAgunan: Lengkap -> Belum Lengkap',
+  'totalAppraisal: Rp 1.840.000.000 -> Rp 930.000.000',
+  'tab Identitas dan Pengecekan: true -> false',
+  'tab Agunan: true -> false',
+  'teks halaman Data Agunan (termasuk detail agunan) BERBEDA',
+  'teks halaman Pengikatan BERBEDA'
+]
+  x  1 [chromium] › tests\bucketIdentitas\S2CML-5905\s2cml-5905-tidak-berdampak.spec.ts:119:5 › TC-5905-01 - tambah entitas baru tidak mengubah Bucket Agunan (2.8m)
+
+
+  1) [chromium] › tests\bucketIdentitas\S2CML-5905\s2cml-5905-tidak-berdampak.spec.ts:119:5 › TC-5905-01 - tambah entitas baru tidak mengubah Bucket Agunan 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  -  1
+    + Received  + 10
+
+    - Array []
+    + Array [
+    +   "daftarFinal: 2 -> 1",
+    +   "draf: 0 -> 1",
+    +   "statusDataAgunan: Lengkap -> Belum Lengkap",
+    +   "totalAppraisal: Rp 1.840.000.000 -> Rp 930.000.000",
+    +   "tab Identitas dan Pengecekan: true -> false",
+    +   "tab Agunan: true -> false",
+    +   "teks halaman Data Agunan (termasuk detail agunan) BERBEDA",
+    +   "teks halaman Pengikatan BERBEDA",
+    + ]
+
+      205 |     result: beda.length === 0 ? `Sesuai. Bucket Agunan identik dengan sebelumnya: ${ringkas(sesudah)}.` : `Tidak sesuai. Perbedaan: ${beda.join('; ')}.` });
+      206 |   console.log('[TC-01] sebelum:', ringkas(sebelum), '\n[TC-01] sesudah:', ringkas(sesudah), '\n[TC-01] beda:', beda);
+    > 207 |   expect(beda).toEqual([]);
+          |                ^
+      208 | });
+      209 |
+      210 | test('TC-5905-02 - edit data non-kritis entitas tidak mengubah Bucket Agunan', async ({ page }) => {
+        at C:\Users\V50324\Documents\Automation-Lamos\tests\bucketIdentitas\S2CML-5905\s2cml-5905-tidak-berdampak.spec.ts:207:16
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\bucketIdentitas-S2CML-5905-5e90c-idak-mengubah-Bucket-Agunan-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\bucketIdentitas-S2CML-5905-5e90c-idak-mengubah-Bucket-Agunan-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\bucketIdentitas-S2CML-5905-5e90c-idak-mengubah-Bucket-Agunan-chromium\error-context.md
+
+  1 failed
+    [chromium] › tests\bucketIdentitas\S2CML-5905\s2cml-5905-tidak-berdampak.spec.ts:119:5 › TC-5905-01 - tambah entitas baru tidak mengubah Bucket Agunan 

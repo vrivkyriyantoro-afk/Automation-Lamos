@@ -1,0 +1,1151 @@
+John Doe AO5
+Senior Financing Sales Officer (005 - KCP Cempaka Mas-JKT)
+JD
+Ganti kata sandi
+Keluar
+Pengajuan kredit
+Buat pengajuan kredit
+Buat pengajuan kredit
+Riwayat
+Identitas dan Pengecekan
+Struktur Kredit
+Data Usaha
+Penilaian Kelayakan
+Agunan
+Analisa Keuangan
+Legal, Risk, & Compliance
+Dokumen
+Covenant & TBO
+Penyimpangan & Pihak Terkait
+Catatan Anda
+1
+Identitas
+Data pribadi
+Lengkap
+Data pribadi tambahan
+Lengkap
+Lokasi & kondisi tempat tinggal
+Lengkap
+Data pekerjaan & keuangan
+Lengkap
+Data kontak darurat
+Lengkap
+Data penjamin
+Lengkap
+Referensi
+Sudah diisi (opsional)
+LBU
+Lengkap
+2
+Pengecekan
+Pengecekan Dukcapil
+Lengkap
+Pengecekan DHN DHIB
+Lengkap
+Pengecekan SLIK
+Lengkap
+Pengecekan Dukcapil
+Debitur : MUCHAMMAD TAUFAN
+
+Terakhir diupdate: 13 Nov 2026, 13:26:50 WIB
+
+Cek Ulang
+NIK
+3276020602850001
+Sesuai
+Nama Debitur
+MUCHAMMAD TAUFAN
+Sesuai
+100% cocok
+Jenis Kelamin
+Laki-Laki
+Sesuai
+Tanggal Lahir
+6 Februari 1985
+Sesuai
+Nama Ibu Kandung
+SUDARMIYATI
+Sesuai
+100% cocok
+Debitur lolos pengecekan dukcapil
+Pengecekan DHN DHIB
+Debitur: MUCHAMMAD TAUFAN
+Terakhir diupdate:13 Nov 2026, 13:26:50 WIB
+Cek Ulang
+Debitur tidak masuk dalam daftar hitam
+Penjamin (0)
+Pengecekan SLIK
+
+Lengkapi file SLIK
+
+Klik untuk melengkapi file SLIK (.txt dan .pdf) untuk seluruh entitas.
+
+Rangkuman
+
+Informasi debitur
+
+Nama debitur
+
+MUCHAMMAD TAUFAN
+
+NIK
+
+3276020602850001
+
+Kondisi debitur
+
+Jumlah fasilitas
+
+10
+
+Jumlah bank pelapor
+
+2
+
+Total plafon
+
+Rp 5.084.219.900
+
+Total outstanding
+
+Rp 1.084.219.900
+
+DPD Maksimum
+
+0
+
+Kolek tertinggi saat ini
+
+1
+
+Riwayat restruktur
+
+Tidak ada
+
+Highlight legend
+
+Current kol >1
+
+Paylater
+
+Restrukturisasi
+
+Detail SLIK
+
+Debitur: MUCHAMMAD TAUFAN
+
+Fasilitas kredit/pembiayaan (detail)
+
+Kecualikan dari RPC
+Simpan Perubahan
+Nomor
+	
+Nama debitur
+	
+Periode SLIK
+	
+Bank pelapor
+	
+Nomor akad awal
+	
+Nomor akad akhir
+	
+Jenis fasilitas
+	
+Jenis kredit/pembiayaan
+	
+Jenis penggunaan
+	
+Valuta
+	
+Tanggal penerbitan
+	
+Plafon
+	
+O/S
+	
+Suku bunga/imbalan
+	
+Tanggal akad awal
+	
+Tanggal mulai
+	
+Tanggal jatuh tempo
+	
+Kol
+	
+Frekuensi tunggakan
+	
+Tunggakan pokok
+	
+Tunggakan bunga
+	
+Denda
+	
+Restruktur
+	
+Keterangan
+	
+Kondisi
+	
+Kewajiban per bulan
+	
+Tanggal update
+	
+No. Identitas
+	
+Tanggal lahir
+	
+
+Tanggal restrukturisasi akhir
+
+	
+Histori kol 24 bulan
+	
+
+Histori hari tunggakan 24 bulan
+
+	
+Sektor ekonomi
+	
+Tanggal kondisi
+	
+Sebab macet
+	
+Hapus dari kewajiban sebelum pembiayaan (RPC)?
+	
+Hapus dari kewajiban setelah pembiayaan (RPC)?
+
+
+1
+	
+EDY SUHARWIN
+	
+Mei 2024
+	
+PT Indomobil Finance Indonesia
+	
+2622300054
+	
+2622300054
+	
+Kredit/Pembiayaan
+	
+Lainnya (Dengan Perjanjian)
+	
+Investasi
+	
+IDR
+	
+-
+	
+Rp 42.109.950
+	
+Rp 42.109.950
+	
+0.0319%
+	
+16 Agustus 2023
+	
+16 Agustus 2023
+	
+16 Juli 2024
+	
+1
+	
+0
+	
+Rp 0
+	
+Rp 0
+	
+Rp 0
+	
+0
+	
+-
+	
+Fasilitas Aktif
+	
+3835508.298997093
+	
+10 Juni 2024
+	
+3276020602850001
+	
+07 Agustus 1961
+	
+-
+	
+1,1,1,1,1,1,1,1,1,1,,,,,,,,,,,,,,
+	
+0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,
+	
+Bukan Lapangan Usaha Lainnya
+	
+-
+	
+-
+	
+	
+
+
+2
+	
+EDY SUHARWIN
+	
+Mei 2024
+	
+PT Indomobil Finance Indonesia
+	
+2622300053
+	
+2622300053
+	
+Kredit/Pembiayaan
+	
+Lainnya (Dengan Perjanjian)
+	
+Investasi
+	
+IDR
+	
+-
+	
+Rp 42.109.950
+	
+Rp 42.109.950
+	
+0.0319%
+	
+16 Agustus 2023
+	
+16 Agustus 2023
+	
+16 Juli 2024
+	
+1
+	
+0
+	
+Rp 0
+	
+Rp 0
+	
+Rp 0
+	
+0
+	
+-
+	
+Fasilitas Aktif
+	
+3835508.298997093
+	
+10 Juni 2024
+	
+3276020602850001
+	
+07 Agustus 1961
+	
+-
+	
+1,1,1,1,1,1,1,1,1,1,,,,,,,,,,,,,,
+	
+0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,
+	
+Bukan Lapangan Usaha Lainnya
+	
+-
+	
+-
+	
+	
+
+
+3
+	
+EDY SUHARWIN
+	
+Mei 2024
+	
+PT Bank Sinarmas Tbk
+	
+BG.075/2024/DIR2-KC DENPASAR
+	
+BG.075/2024/DIR2-KC DENPASAR
+	
+Garansi Yang Diberikan
+	
+Garansi - Lainnya
+	
+-
+	
+IDR
+	
+28 Mei 2024
+	
+Rp 1.000.000.000
+	
+Rp 1.000.000.000
+	
+-
+	
+28 Mei 2024
+	
+-
+	
+16 April 2025
+	
+1
+	
+-
+	
+-
+	
+-
+	
+-
+	
+-
+	
+-
+	
+Fasilitas Aktif
+	
+0
+	
+09 Juni 2024
+	
+3276020602850001
+	
+07 Agustus 1961
+	
+-
+	
+1,,,,,,,,,,,,,,,,,,,,,,,
+	
+,,,,,,,,,,,,,,,,,,,,,,,
+	
+-
+	
+-
+	
+-
+	
+	
+
+
+4
+	
+EDY SUHARWIN
+	
+Mei 2024
+	
+PT Bank Sinarmas Tbk
+	
+BG001/2016/BSIM.MTR
+	
+BG001/2016/BSIM.MTR
+	
+Garansi Yang Diberikan
+	
+Lainnya
+	
+-
+	
+IDR
+	
+15 April 2017
+	
+Rp 0
+	
+Rp 0
+	
+-
+	
+15 April 2017
+	
+-
+	
+15 April 2018
+	
+1
+	
+-
+	
+-
+	
+-
+	
+-
+	
+-
+	
+-
+	
+Lunas
+	
+0
+	
+09 Juni 2024
+	
+3276020602850001
+	
+07 Agustus 1961
+	
+-
+	
+,,,,,,,,,,,,,,,,,,,,,,,
+	
+,,,,,,,,,,,,,,,,,,,,,,,
+	
+-
+	
+15 April 2018
+	
+-
+	
+	
+
+
+5
+	
+EDY SUHARWIN
+	
+Mei 2024
+	
+PT Bank Sinarmas Tbk
+	
+BG001/2016/BSIM.MTR
+	
+BG001/2016/BSIM.MTR
+	
+Garansi Yang Diberikan
+	
+Lainnya
+	
+-
+	
+IDR
+	
+15 April 2019
+	
+Rp 0
+	
+Rp 0
+	
+-
+	
+15 April 2019
+	
+-
+	
+16 April 2020
+	
+1
+	
+-
+	
+-
+	
+-
+	
+-
+	
+-
+	
+-
+	
+Lunas
+	
+0
+	
+09 Juni 2024
+	
+3276020602850001
+	
+07 Agustus 1961
+	
+-
+	
+,,,,,,,,,,,,,,,,,,,,,,,
+	
+,,,,,,,,,,,,,,,,,,,,,,,
+	
+-
+	
+29 April 2020
+	
+-
+	
+	
+
+
+6
+	
+EDY SUHARWIN
+	
+Mei 2024
+	
+PT Bank Sinarmas Tbk
+	
+BG 001/2016/BSIM.MTR
+	
+BG 001/2016/BSIM.MTR
+	
+Garansi Yang Diberikan
+	
+Lainnya
+	
+-
+	
+IDR
+	
+04 Mei 2018
+	
+Rp 0
+	
+Rp 0
+	
+-
+	
+04 Mei 2018
+	
+-
+	
+15 April 2019
+	
+1
+	
+-
+	
+-
+	
+-
+	
+-
+	
+-
+	
+-
+	
+Lunas
+	
+0
+	
+09 Juni 2024
+	
+3276020602850001
+	
+07 Agustus 1961
+	
+-
+	
+,,,,,,,,,,,,,,,,,,,,,,,
+	
+,,,,,,,,,,,,,,,,,,,,,,,
+	
+-
+	
+16 April 2019
+	
+-
+	
+	
+
+
+7
+	
+EDY SUHARWIN
+	
+Mei 2024
+	
+PT Bank Sinarmas Tbk
+	
+BG.001/2016/BSIM/MTR
+	
+BG.001/2016/BSIM/MTR
+	
+Garansi Yang Diberikan
+	
+Lainnya
+	
+-
+	
+IDR
+	
+16 April 2020
+	
+Rp 1.000.000.000
+	
+Rp 0
+	
+-
+	
+16 April 2020
+	
+-
+	
+15 April 2021
+	
+1
+	
+-
+	
+-
+	
+-
+	
+-
+	
+-
+	
+-
+	
+Lunas
+	
+0
+	
+09 Juni 2024
+	
+3276020602850001
+	
+07 Agustus 1961
+	
+-
+	
+,,,,,,,,,,,,,,,,,,,,,,,
+	
+,,,,,,,,,,,,,,,,,,,,,,,
+	
+-
+	
+19 April 2021
+	
+-
+	
+	
+
+
+8
+	
+EDY SUHARWIN
+	
+Mei 2024
+	
+PT Bank Sinarmas Tbk
+	
+BG.001/2016/BSIM-MTR
+	
+BG.001/2016/BSIM-MTR
+	
+Garansi Yang Diberikan
+	
+Garansi - Lainnya
+	
+-
+	
+IDR
+	
+15 April 2021
+	
+Rp 1.000.000.000
+	
+Rp 0
+	
+-
+	
+15 April 2021
+	
+-
+	
+15 April 2022
+	
+1
+	
+-
+	
+-
+	
+-
+	
+-
+	
+-
+	
+-
+	
+Lunas
+	
+0
+	
+09 Juni 2024
+	
+3276020602850001
+	
+07 Agustus 1961
+	
+-
+	
+,,,,,,,,,,,,,,,,,,,,,,,
+	
+,,,,,,,,,,,,,,,,,,,,,,,
+	
+-
+	
+30 April 2022
+	
+-
+	
+	
+
+
+9
+	
+EDY SUHARWIN
+	
+Mei 2024
+	
+PT Bank Sinarmas Tbk
+	
+BG.001/2016//BSIM.MTR
+	
+BG.001/2016//BSIM.MTR
+	
+Garansi Yang Diberikan
+	
+Garansi - Lainnya
+	
+-
+	
+IDR
+	
+16 April 2022
+	
+Rp 1.000.000.000
+	
+Rp 0
+	
+-
+	
+16 April 2022
+	
+-
+	
+15 April 2023
+	
+1
+	
+-
+	
+-
+	
+-
+	
+-
+	
+-
+	
+-
+	
+Lunas
+	
+0
+	
+09 Juni 2024
+	
+3276020602850001
+	
+07 Agustus 1961
+	
+-
+	
+,,,,,,,,,,,,,1,1,1,1,1,1,1,1,1,1,1
+	
+,,,,,,,,,,,,,,,,,,,,,,,
+	
+-
+	
+13 April 2023
+	
+-
+	
+	
+
+
+10
+	
+EDY SUHARWIN
+	
+Mei 2024
+	
+PT Bank Sinarmas Tbk
+	
+BG.001/2016/BSIM.MTR
+	
+BG.001/2016/BSIM.MTR
+	
+Garansi Yang Diberikan
+	
+Garansi - Lainnya
+	
+-
+	
+IDR
+	
+16 April 2023
+	
+Rp 1.000.000.000
+	
+Rp 0
+	
+-
+	
+16 April 2023
+	
+-
+	
+16 April 2024
+	
+1
+	
+-
+	
+-
+	
+-
+	
+-
+	
+-
+	
+-
+	
+Lunas
+	
+0
+	
+09 Juni 2024
+	
+3276020602850001
+	
+07 Agustus 1961
+	
+-
+	
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,,,,,,,,,,
+	
+,,,,,,,,,,,,,,,,,,,,,,,
+	
+-
+	
+02 Mei 2024
+	
+-
+	
+	
+
+
+Total
+	
+Rp 5.084.219.900
+	
+Rp 1.084.219.900
+	
+	
+Rp 0
+	
+Rp 0
+	
+Rp 0
+	
+1
+Per halaman
+10
+25
+50
+100
+
+Agunan (collateral)
+
+Nomor
+	
+Bank pelapor
+	
+Periode SLIK
+	
+Nomor akad awal
+	
+Nomor akad akhir
+	
+Jenis fasilitas
+	
+Jenis agunan
+	
+
+Nilai agunan menurut pelapor
+
+	
+Nilai agunan NJOP
+	
+
+Nilai agunan independen
+
+	
+Nama peniliai independen
+	
+Jenis pengikatan
+	
+Nama pemilik agunan
+	
+Bukti kepemilikan
+	
+Keterangan
+
+
+1
+	
+PT Indomobil Finance Indonesia
+	
+Mei 2024
+	
+2622300054
+	
+2622300054
+	
+Kredit/Pembiayaan
+	
+Kendaraan
+	
+Rp 430.000.000
+	
+Rp 0
+	
+-
+	
+-
+	
+Belum Diikat atau Tidak Diikat
+	
+EDY SUHARWIN
+	
+BPKB NO. T 04015179
+	
+-
+
+
+2
+	
+PT Indomobil Finance Indonesia
+	
+Mei 2024
+	
+2622300053
+	
+2622300053
+	
+Kredit/Pembiayaan
+	
+Kendaraan
+	
+Rp 430.000.000
+	
+Rp 0
+	
+-
+	
+-
+	
+Belum Diikat atau Tidak Diikat
+	
+EDY SUHARWIN
+	
+BPKB NO. T 04015180
+	
+-
+
+
+3
+	
+PT Bank Sinarmas Tbk
+	
+Mei 2024
+	
+BG.075/2024/DIR2-KC DENPASAR
+	
+BG.075/2024/DIR2-KC DENPASAR
+	
+Garansi Yang Diberikan
+	
+Deposito
+	
+Rp 1.000.000.000
+	
+-
+	
+-
+	
+-
+	
+Gadai
+	
+EDY SUHERWIN
+	
+BILYET DEPOSITO NO AB 073962
+	
+BILYET DEPOSITO NO AB 073962
+1
+Per halaman
+10
+25
+50
+100
+
+Penjamin (guarantor)
+
+Nomor
+	
+Bank pelapor
+	
+Periode SLIK
+	
+Nomor akad awal
+	
+Nomor akad akhir
+	
+Jenis fasilitas
+	
+Nama penjamin
+	
+Nomor identitas
+	
+Tanggal update
+	
+Tanggal buat
+	
+Keterangan jenis penjamin
+	
+Alamat penjamin
+	
+Keterangan
+
+
+Tidak ada data ditemukan.
+1
+Per halaman
+10
+25
+50
+100
+
+Dokumen SLIK PDF
+
+322ee82d-49c6-4c9a-84af-951f267ad273_3276020602850001_1_1.pdf
+
+136.54 KB
+
+Penjamin (0)
+2/11 selesai
+Kirim
+Copyright © 2026 PT Bank Sinarmas Tbk. All rights reserved.

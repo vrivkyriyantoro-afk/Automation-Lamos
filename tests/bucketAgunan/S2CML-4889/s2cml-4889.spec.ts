@@ -251,6 +251,38 @@ test.describe(`S2CML-4889 [${name}]: Modul 1 - Search Agunan Eksisting vs Baru`,
   });
 
   /**
+   * TC-4889-15: Field mandatory pada pencarian (Jenis Agunan wajib; tanpa itu Cari tidak bisa dijalankan)
+   * Read-only: tidak menekan Cari, hanya memeriksa tombol disabled pada setiap kombinasi yang tidak lengkap.
+   */
+  test('TC-4889-15: Field mandatory pencarian - Cari tidak aktif bila Jenis Agunan kosong', async ({ page }, testInfo) => {
+    const dialog = await openTambahAgunanModal(page);
+    const btnCari = dialog.locator('button:has-text("Cari")').first();
+
+    // Semua field kosong -> Cari disabled
+    await expect(btnCari).toBeDisabled();
+    await testInfo.attach('Eviden TC-4889-15: Semua field kosong, Cari disabled', {
+      body: await page.screenshot(), contentType: 'image/png'
+    });
+
+    // Hanya nomor bukti terisi (Jenis Agunan kosong) -> Cari tetap disabled
+    await dialog.getByPlaceholder(/nomor/i).first().fill('12345/SHM/2026');
+    await expect(btnCari).toBeDisabled();
+
+    // Jenis Agunan dipilih -> Cari aktif (field wajib terpenuhi)
+    await dialog.getByText(/Pilih jenis agunan/i).first().click();
+    const listbox = page.locator('[role="listbox"]:visible').first();
+    await listbox.locator('li button').first().waitFor({ timeout: 15000 });
+    await listbox.locator('li:not(.sticky) button').first().click();
+    await dialog.getByPlaceholder(/nomor/i).first().fill('12345/SHM/2026');
+    await expect(btnCari).toBeEnabled({ timeout: 10000 });
+    await testInfo.attach('Eviden TC-4889-15: Jenis Agunan terisi, Cari aktif', {
+      body: await page.screenshot(), contentType: 'image/png'
+    });
+
+    await closeDialogSafely(page);
+  });
+
+  /**
    * TC-4889-09: Sistem memblokir reuse agunan existing dengan Paripasu = N
    * Data uji: fixtures/sources/Data Agunan CLS - Testing LAMOS.xlsx, sheet "Vehicle" > NON PARIPASU
    * (CLSA202607274780, nomor COL-2026-501, jenis Kendaraan).

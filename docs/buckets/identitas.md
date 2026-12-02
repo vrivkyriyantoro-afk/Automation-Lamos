@@ -2,7 +2,7 @@
 
 > **Pemilik:** `qa-step-mapper` (boleh menulis `docs/buckets/*.md` dan `docs/GREEN_FLOWS.md`).
 > **Pembaca:** semua agent QA. Baca kartu ini SEBELUM menulis/menjalankan test di bucket ini.
-> Flow bertanda LOLOS/BLOCKED ada di `docs/GREEN_FLOWS.md` (bagian IDENTITAS). Kartu ini menyimpan **peta section, rule form, gate, dan perilaku**. Tiap klaim wajib bertanda bukti; tanpa bukti ditulis "tidak terbukti".
+> Flow bertanda LOLOS/BLOCKED ada di `docs/flows/identitas.md` (indeks: `docs/GREEN_FLOWS.md`). Kartu ini menyimpan **peta section, rule form, gate, dan perilaku**. Tiap klaim wajib bertanda bukti; tanpa bukti ditulis "tidak terbukti".
 
 Terakhir diperbarui: **2026-11-24** (rule tombol Proses SLIK + varian reupload; dibuat dari bukti sesi 2026-11-23/24 + page object `pages/buckets/identitas/`).
 
@@ -87,7 +87,7 @@ Radio "Debitur memiliki penjamin?*" (Ya/Tidak). Bila **Ya** → "List penjamin":
 
 ## 5. Gotcha khusus bucket
 
-Lihat juga `PROJECT_HISTORY.md` bagian 2.3 dan 5. Ringkas yang berlaku di sini:
+Lihat juga `PROJECT_CONTEXT.md` bagian 2.3 dan 5. Ringkas yang berlaku di sini:
 - Viewport minimal 1280x1800 untuk modal pengurus (720 px membuat popup dropdown terbuka ke atas dan tertutup scroll).
 - `Locator.isVisible({timeout})` mengabaikan timeout → pakai `waitFor`. Klik di luar form menutup modal → pakai Tab.
 - id listbox dropdown berubah setelah klik; pilih opsi dari listbox terbuka (`[role="listbox"][data-testid="dropdownsearch-content"]:visible`).

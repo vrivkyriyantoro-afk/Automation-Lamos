@@ -1,0 +1,408 @@
+John Doe AO5
+Senior Financing Sales Officer (005 - KCP Cempaka Mas-JKT)
+JD
+Ganti kata sandi
+Keluar
+Pengajuan kredit
+Pengajuan kredit
+Butuh Tindakan
+Diproses
+Gagal
+Disetujui
+ID
+	
+Jenis Debitur
+	
+Nomor Identitas
+	
+Segmentasi
+	
+Jenis Pengajuan
+	
+Nama Debitur
+	
+Tahapan saat ini
+	
+Status
+	
+Cabang
+	
+Produk
+	
+Jumlah Pinjaman
+	
+Terakhir diperbarui
+	
+Diperbarui oleh
+	
+Tanggal dibuat
+	
+Diajukan oleh
+	
+Versi
+	
+Tindakan
+
+
+0060052026110052
+	
+Perseorangan
+	
+7371182107019792
+	
+SME
+	
+Pengajuan Baru
+	
+WAHYU HAKIM
+	
+Pengajuan
+1/4
+	
+Draf Pengajuan
+	
+KCP Jakarta Cempaka Mas
+005
+	
+SME Umum
+	
+Rp 0
+	
+26 Nov 2026
+16:23:56
+	
+John Doe AO5
+SMELOS-AO-5
+	
+26 Nov 2026
+16:23:56
+	
+John Doe AO5
+SMELOS-AO-5
+	
+1.0.0-sit.10
+	
+
+
+0060052026110050
+	
+Perseorangan
+	
+3172036008890003
+	
+SME
+	
+Pengajuan Baru
+	
+RIKA HARTINI
+	
+Pengajuan
+1/4
+	
+Draf Pengajuan
+	
+KCP Jakarta Cempaka Mas
+005
+	
+Simas Dana Tunai
+	
+Rp 0
+	
+26 Nov 2026
+13:37:18
+	
+John Doe AO5
+SMELOS-AO-5
+	
+26 Nov 2026
+13:12:49
+	
+John Doe AO5
+SMELOS-AO-5
+	
+1.0.0-sit.10
+	
+
+
+0060052026110045
+	
+Perseorangan
+	
+6471081003002827
+	
+SME
+	
+Pengajuan Baru
+	
+JOKO WIBOWO
+	
+Pengajuan
+1/4
+	
+Draf Pengajuan
+	
+KCP Jakarta Cempaka Mas
+005
+	
+SME Umum
+	
+Rp 0
+	
+26 Nov 2026
+12:51:11
+	
+John Doe AO5
+SMELOS-AO-5
+	
+24 Nov 2026
+16:13:30
+	
+John Doe AO5
+SMELOS-AO-5
+	
+1.0.0-sit.6
+	
+
+
+0060052026110036
+	
+Perseorangan
+	
+3200000000000006
+	
+SME
+	
+Pengajuan Baru
+	
+Agus
+	
+Pengajuan
+1/4
+	
+Draf Pengajuan
+	
+KCP Jakarta Cempaka Mas
+005
+	
+SME Umum
+	
+Rp 0
+	
+23 Nov 2026
+14:11:36
+	
+John Doe AO5
+SMELOS-AO-5
+	
+23 Nov 2026
+11:30:05
+	
+John Doe AO5
+SMELOS-AO-5
+	
+1.0.0-sit.4
+	
+
+
+0060052026110026
+	
+Perseorangan
+	
+3302265910820003
+	
+SME
+	
+Pengajuan Baru
+	
+PIPIT NILA WARDANI
+	
+Pengajuan
+1/4
+	
+Draf Pengajuan
+	
+KCP Jakarta Cempaka Mas
+005
+	
+SME Umum
+	
+Rp 700.000.000
+	
+26 Nov 2026
+08:38:11
+	
+John Doe AO5
+SMELOS-AO-5
+	
+20 Nov 2026
+13:24:01
+	
+John Doe AO5
+SMELOS-AO-5
+	
+1.0.0-sit.2
+	
+
+
+0060052026110025
+	
+Badan Usaha
+	
+3578241603710992
+	
+SME
+	
+Pengajuan Baru
+	
+CV Makmur Abadi
+	
+Pengajuan
+1/4
+	
+Draf Pengajuan
+	
+KCP Jakarta Cempaka Mas
+005
+	
+SME Umum
+	
+Rp 0
+	
+20 Nov 2026
+13:22:13
+	
+John Doe AO5
+SMELOS-AO-5
+	
+20 Nov 2026
+13:15:59
+	
+John Doe AO5
+SMELOS-AO-5
+	
+1.0.0-sit.2
+	
+
+
+0060052026110020
+	
+Badan Usaha
+	
+3578241603710991
+	
+SME
+	
+Pengajuan Baru
+	
+PT Bintang Sejahtera
+	
+Pengajuan
+1/4
+	
+Draf Pengajuan
+	
+KCP Jakarta Cempaka Mas
+005
+	
+SME Umum
+	
+Rp 0
+	
+18 Nov 2026
+11:29:45
+	
+John Doe AO5
+SMELOS-AO-5
+	
+18 Nov 2026
+10:05:57
+	
+John Doe AO5
+SMELOS-AO-5
+	
+-
+	
+
+
+0060052026110014
+	
+Perseorangan
+	
+3276020602850001
+	
+SME
+	
+Pengajuan Baru
+	
+MUCHAMMAD TAUFAN
+	
+Pengajuan
+1/4
+	
+Draf Pengajuan
+	
+KCP Jakarta Cempaka Mas
+005
+	
+SME Umum
+	
+Rp 0
+	
+18 Nov 2026
+08:48:58
+	
+John Doe AO5
+SMELOS-AO-5
+	
+13 Nov 2026
+10:57:54
+	
+John Doe AO5
+SMELOS-AO-5
+	
+-
+	
+
+
+0060052026110012
+	
+Perseorangan
+	
+3209244711730001
+	
+SME
+	
+Pengajuan Baru
+	
+MUNAWAROH
+	
+Pengajuan
+1/4
+	
+Draf Pengajuan
+	
+KCP Jakarta Cempaka Mas
+005
+	
+SME Umum
+	
+Rp 0
+	
+12 Nov 2026
+13:19:14
+	
+John Doe AO5
+SMELOS-AO-5
+	
+12 Nov 2026
+10:59:21
+	
+John Doe AO5
+SMELOS-AO-5
+	
+-
+	
+
+LINKS: 
+MENU: 
+URL SETELAH KLIK: https://los-fe-lamos-sit.devs.banksinarmas.com/lamos/credit-application/01M7VT0M7QEHB7EJ92SCWDJQD3/create?bucket=identitas_pengecekan&debtorType=individual

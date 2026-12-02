@@ -39,23 +39,23 @@ LAPIS 2 — LANDING PAGE
         │
         ▼
 LAPIS 3 — ADD AGUNAN
-   S2CML-4889 Part 1 — Search CLS      [In Dev]        ✅ 19 TC
+   S2CML-4889 Part 1 — Search CLS      [In Dev]        ✅ 18 TC
         │     pemilik: pencarian agunan, paripasu, hasil CLS
         ▼
    S2CML-4890 Part 2 — Stepper & Save  [In Dev]        ✅ 25 TC
               pemilik: mekanik stepper, gating, draft/submit, indikator
         │
         ├─── LAPIS 4 STEP 1 — INFORMASI UMUM
-        │    S2CML-5419  [In SIT]                      ✅ 21 TC
+        │    S2CML-5419  [In SIT]                      ✅ 20 TC
         │       pemilik: pengikatan, pemeringkat, alamat, data pembanding, penilaian
         │    S2CML-5665 Hasil Penilaian [In SIT]       ❌ 0 TC
         │
         ├─── LAPIS 4 STEP 2 — DATA TAMBAHAN
         │    S2CML-5420 non Cash Collateral [Ready]    ✅ 16 TC
         │       pemilik: sifat agunan, bukti kepemilikan, upload dokumen, indikator step
-        │    S2CML-5445 Cash Collateral     [Ready]    ✅ 14 TC
+        │    S2CML-5445 Cash Collateral     [Ready]    ✅ 15 TC
         │       pemilik: CIF, inquiry rekening, aturan Deposito F11
-        │    S2CML-4981 Auto get by CIF     [Ready]    → tercakup S2CML-5445
+        │    S2CML-4981 Auto get by CIF     [Ready]    ✅ 9 TC (TC-4981-01..09, tidak mengulang 5445)
         │
         └─── LAPIS 4 STEP 3 — INFORMASI KEPEMILIKAN
              S2CML-5454 [Dropped] ──dipecah──┐
@@ -87,7 +87,7 @@ LAPIS 8 — PENGIKATAN & TAMPILAN
         │
         ▼
 LAPIS 9 — ENHANCEMENT
-   S2CML-5905 Edge Cases    [On Hold]                  ❌ 0 TC
+   S2CML-5905 Edge Cases    [In SIT]                   ✅ 7 TC (draft)
    S2CML-6022 ──> S2CML-6091 Struktur Kredit [Ready]   ❌ 0 TC
 ```
 
@@ -97,9 +97,9 @@ LAPIS 9 — ENHANCEMENT
 
 | Story | Lapis | TC | Pemilik skenario | **Bukan** pemilik |
 |---|---|---|---|---|
-| `S2CML-4889` | 3 | 19 | Pencarian agunan CLS, nomor bukti pemilikan, paripasu, hasil pencarian | Isi form step mana pun |
+| `S2CML-4889` | 3 | 18 | Pencarian agunan CLS, nomor bukti pemilikan, paripasu, hasil pencarian | Isi form step mana pun |
 | `S2CML-4890` | 3 | 25 | Mekanik stepper, gating Step 3, draft/submit, indikator kelengkapan | Isi field detail tiap step |
-| `S2CML-5419` | 4·1 | 21 | Pengikatan, pemeringkat, alamat, data pembanding, hasil penilaian | Data tambahan, kepemilikan |
+| `S2CML-5419` | 4·1 | 20 | Pengikatan, pemeringkat, alamat, data pembanding, hasil penilaian | Data tambahan, kepemilikan |
 | `S2CML-5420` | 4·2 | 16 | Sifat agunan, bukti kepemilikan, upload dokumen, indikator Step 2 | **Apa pun soal Cash Collateral / CIF** |
 | `S2CML-5445` | 4·2 | 14 | CIF, inquiry rekening, Deposito F11, Instansi Penerbit | Upload dokumen umum, sifat agunan |
 | `S2CML-4948` | 4·3 | 20 | Kategori pemilik, auto-fill dari Bucket Identitas | Form SLIK identitas baru |
@@ -130,7 +130,7 @@ Total test case ter-audit: 162 dari 9 story (diperbarui 2026-11-13; audit awal 1
 
 | Pasangan | Kemiripan | Alasan dipertahankan |
 |---|---|---|
-| `TC-4890-11` vs `TC-4949-18` | 82% | `4890-11` menguji tombol Simpan disabled untuk mandatory **lintas Step 1/2/3**; `4949-18` khusus field **SLIK Perorangan** di Step 3. Prekondisi berbeda. |
+| `TC-4890-11` vs `TC-4949-17` | 82% | `4890-11` menguji tombol Simpan disabled untuk mandatory **lintas Step 1/2/3**; `4949-17` khusus field **SLIK Perorangan** di Step 3. Prekondisi berbeda. |
 | `TC-4949-06` vs `TC-5420-09` | 81% | `4949-06` upload **KTP** di form SLIK (Step 3); `5420-09` upload **dokumen kepemilikan agunan** (Step 2). Komponen dan step berbeda. |
 
 ### 4.3 False Positive Audit
@@ -141,7 +141,7 @@ Tujuh TC ditandai "di luar scope" oleh heuristik kata kunci, tetapi seluruhnya p
 |---|---|
 | `TC-4890-14` | Ref `S2CML-6756`, linked issue milik `S2CML-4890` |
 | `TC-4948-13`, `TC-4948-19` | Ref `S2CML-4948 AC-4` |
-| `TC-4949-01`, `TC-4949-02`, `TC-4949-14` | Ref AC `S2CML-4949` (kategori 005/008 & tabel mapping) |
+| `TC-4949-01`, `TC-4949-02`, `TC-4949-13` | Ref AC `S2CML-4949` (kategori 005/008 & tabel mapping) |
 | `TC-5419-02` | Ref AC `S2CML-5419` (tombol Kembali di Step 1) |
 | `TC-5420-01` | Ref AC `S2CML-5420` (Entry Data Point Step 2) |
 
@@ -175,9 +175,9 @@ Skrip migrasi: `scripts/export-tc/fix-cif-tc-mapping.js`, `scripts/export-tc/spl
 
 **`Done`, belum ada TC:** `S2CML-6017` Landing Page, `S2CML-4944` Soft Delete
 
-**Belum bisa diuji:** `S2CML-4940` (In Development), `S2CML-5905` (On Hold)
+**Belum bisa diuji:** `S2CML-4940` (In Development)
 
-> ⚠️ Saat menulis TC untuk `S2CML-5665`, periksa tumpang tindih dengan `TC-5419-19` s.d `TC-5419-21` yang sudah mencakup hasil penilaian Internal vs KJPP.
+> ⚠️ Saat menulis TC untuk `S2CML-5665`, periksa tumpang tindih dengan `TC-5419-19` s.d `TC-5419-20` yang sudah mencakup hasil penilaian Internal vs KJPP.
 
 ---
 

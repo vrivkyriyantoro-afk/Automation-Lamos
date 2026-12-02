@@ -17,7 +17,7 @@ dan diverifikasi tiap modul. Selector Agunan tersebar sekitar 1.257 baris di 80 
 5. Edit/Hapus via Titik 3 (`s2cml-4941`, `s2cml-6020`).
 
 ## Sengaja belum disatukan
-- `navigateToFormAgunanBaru` di `s2cml-4890-negative-rules.spec.ts` dan `s2cml-5420.spec.ts`: urutan langkahnya sedikit berbeda
+- `navigateToFormAgunanBaru` di `s2cml-5420.spec.ts` (`s2cml-4890-negative-rules.spec.ts` sudah dihapus 2026-11-25): urutan langkahnya sedikit berbeda
   (mis. jeda 1 dtk setelah klik `+ Agunan`). Perlu dibandingkan dan diverifikasi ke SIT sebelum disatukan.
 - Helper di `tests/bucketAgunan/_shared/` (`agunanModal.ts`, `greenFlowTanah.ts`): masih dipakai 8+ spec.
 

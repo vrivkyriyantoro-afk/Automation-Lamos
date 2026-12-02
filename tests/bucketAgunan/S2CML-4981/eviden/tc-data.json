@@ -1,0 +1,38 @@
+{
+ "TC-4981-01": {
+  "case": "TC-4981-01 – Validasi Dropdown Rekening Cash Collateral Menampilkan Format [Nomor Rekening] - [Kategori Produk]",
+  "expected": "Setiap opsi tampil dengan format [AccountNumber] - [ProductCategory]."
+ },
+ "TC-4981-02": {
+  "case": "TC-4981-02 – Validasi Dropdown Rekening Difilter Sesuai Jenis Agunan (F09 Giro, F10 Tabungan, F11 Deposito, Selain Itu Semua Rekening)",
+  "expected": "F09 hanya menampilkan rekening Giro. F10 hanya menampilkan rekening Tabungan (Saving Account). F11 hanya menampilkan rekening Deposito. Jenis selain ketiganya (F15) menampilkan seluruh rekening Giro, Tabungan, dan Deposito milik CIF, selama lolos aturan postingRestrictCode."
+ },
+ "TC-4981-03": {
+  "case": "TC-4981-03 – Validasi Rekening dengan postingRestrictCode Terisi Tidak Ditampilkan di Dropdown",
+  "expected": "Rekening dengan postingRestrictCode tidak null tidak muncul di dropdown. Hanya rekening dengan postingRestrictCode null yang ditampilkan."
+ },
+ "TC-4981-04": {
+  "case": "TC-4981-04 – Validasi Field CIF Pemilik Agunan Terkunci setelah Inquiry CIF Berhasil",
+  "expected": "Field CIF pemilik agunan disabled/terkunci dan nilainya tidak dapat diketik. (Tampilnya tombol Ubah sudah diuji di TC-5445-04 dan alur Ubah di TC-5445-07.)"
+ },
+ "TC-4981-05": {
+  "case": "TC-4981-05 – Validasi Inquiry CIF Terpicu Otomatis saat Nilai Field CIF Berubah dan Fokus Berpindah",
+  "expected": "Inquiry CIF terpicu otomatis setiap nilai CIF berubah dan fokus meninggalkan field. [Perlu verifikasi: Figma S2CML-5445 menampilkan tombol Cek. Bila trigger hanya lewat tombol, catat sebagai deviasi AC dan konfirmasi ke BA.]"
+ },
+ "TC-4981-06": {
+  "case": "TC-4981-06 – Validasi Pilih Rekening Deposito Memanggil Get Detail dan Mengunci Bunga, Periode, ARO, serta Mengisi Otomatis Tipe dan Alasan Blokir",
+  "expected": "Service Get Detail Account (deposito) dipanggil dengan nomor rekening terpilih. Bunga, Periode Mulai, Periode Akhir, dan ARO terisi dari service dan disabled. Tipe Blokir otomatis kode 04 dan Alasan Blokir otomatis kode 048-TD, keduanya tampil dan disabled. (Nominal disabled sudah diuji di TC-5445-13, dan tampilnya Periode di TC-5445-14; TC ini menambah asersi Periode disabled.)"
+ },
+ "TC-4981-07": {
+  "case": "TC-4981-07 – Validasi Pilih Rekening Giro atau Tabungan Memanggil Get Detail dan Field Terisi Tetap Dapat Diedit",
+  "expected": "Service Get Detail Account (CASA) dipanggil dengan nomor rekening terpilih. Field terisi dari service namun tetap editable (tidak disabled) dan nilainya dapat diubah manual."
+ },
+ "TC-4981-08": {
+  "case": "TC-4981-08 – Validasi Penanganan Kegagalan Get Detail Account saat Rekening Dipilih",
+  "expected": "Sistem menampilkan pesan informasi penyebab kegagalan integrasi dan mencoba ulang sampai berhasil. Setelah service pulih, field terisi sesuai data rekening."
+ },
+ "TC-4981-09": {
+  "case": "TC-4981-09 – Validasi Ganti Pilihan Rekening Memuat Ulang Detail Akun",
+  "expected": "Get Detail Account dipanggil ulang untuk rekening kedua dan nilai field diperbarui sesuai rekening baru tanpa sisa data rekening sebelumnya."
+ }
+}

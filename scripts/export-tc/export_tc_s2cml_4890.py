@@ -7,210 +7,22 @@ from openpyxl.utils import get_column_letter
 os.makedirs('tests/bucketAgunan/S2CML-4890', exist_ok=True)
 
 test_cases = [
-    # ─── KELOMPOK 1: NAVIGASI STEPPER & INDIKATOR ────────────────────────────
-    {
-        'id': 'TC-4890-01',
-        'debtor_type': 'Perorangan & Badan Usaha',
-        'group': 'Navigasi Stepper & Indikator',
-        'title': 'Validasi Default Step saat Form Terbuka',
-        'type': 'Positive',
-        'priority': 'High',
-        'precondition': 'Modal form Tambah Agunan Baru terbuka',
-        'steps': '1. Buka modal tambah agunan baru via tombol + Agunan Baru',
-        'expected': 'Form secara default langsung membuka Step 1: Informasi Umum Agunan, dan indikatornya berstatus "Belum Lengkap".',
-        'reference': 'Jira AC: Step of entry data agunan & Figma'
-    },
-    {
-        'id': 'TC-4890-02',
-        'debtor_type': 'Perorangan & Badan Usaha',
-        'group': 'Navigasi Stepper & Indikator',
-        'title': 'Validasi Struktur 3-Step Side Navigation',
-        'type': 'Positive',
-        'priority': 'High',
-        'precondition': 'Modal form Tambah Agunan Baru terbuka',
-        'steps': '1. Periksa panel navigasi vertikal di sebelah kiri modal',
-        'expected': 'Menampilkan tepat 3 step berurutan:\n1. Informasi umum agunan\n2. Data tambahan agunan\n3. Informasi kepemilikan',
-        'reference': 'Jira AC & S2WP-4878'
-    },
-    {
-        'id': 'TC-4890-03',
-        'debtor_type': 'Perorangan & Badan Usaha',
-        'group': 'Navigasi Stepper & Indikator',
-        'title': 'Validasi Navigasi Paralel / Bebas Antar Step',
-        'type': 'Positive',
-        'priority': 'High',
-        'precondition': 'Step 1 belum diisi lengkap',
-        'steps': '1. Klik step 2 (Data tambahan agunan) pada side-nav kiri\n2. Klik step 1 (Informasi umum agunan)',
-        'expected': 'Sistem langsung berpindah step form sesuai yang diklik tanpa membatasi urutan pengerjaan (unrestricted order).',
-        'reference': 'Jira AC: Paralel Form'
-    },
-    {
-        'id': 'TC-4890-04',
-        'debtor_type': 'Perorangan & Badan Usaha',
-        'group': 'Navigasi Stepper & Indikator',
-        'title': 'Validasi Indikator Berubah Jadi "Lengkap"',
-        'type': 'Positive',
-        'priority': 'High',
-        'precondition': 'Berada di Step 1',
-        'steps': '1. Lengkapi seluruh kolom mandatory pada Step 1 (Status, Alamat, dll.)',
-        'expected': 'Indikator Step 1 di side-nav kiri otomatis berubah status dari "Belum Lengkap" menjadi "Lengkap".',
-        'reference': 'Jira AC: Indicators Form'
-    },
-    {
-        'id': 'TC-4890-05',
-        'debtor_type': 'Perorangan & Badan Usaha',
-        'group': 'Navigasi Stepper & Indikator',
-        'title': 'Validasi Form Tetap Dapat Diedit Saat Sudah "Lengkap"',
-        'type': 'Positive',
-        'priority': 'Medium',
-        'precondition': 'Step 1 berstatus "Lengkap"',
-        'steps': '1. Pindah ke Step 2\n2. Klik kembali Step 1\n3. Ubah salah satu nilai kolom',
-        'expected': 'Form tetap bisa dibuka dan diubah nilainya tanpa terkunci (read-only lock).',
-        'reference': 'Jira AC: Indicators Form'
-    },
-
-    # ─── KELOMPOK 2: GATING VALIDASI BUCKET IDENTITAS (STEP 3) ────────────────
-    {
-        'id': 'TC-4890-06',
-        'debtor_type': 'Perorangan & Badan Usaha',
-        'group': 'Gating Validasi Bucket Identitas',
-        'title': 'Validasi Akses Step 3 saat Bucket Identitas Belum Lengkap',
-        'type': 'Negative',
-        'priority': 'Critical',
-        'precondition': 'Tab Identitas dan Pengecekan di aplikasi berstatus "Belum Lengkap" / not locked',
-        'steps': '1. Masuk ke modal Tambah Agunan\n2. Klik Step 3 (Informasi kepemilikan) pada side-nav',
-        'expected': 'Sistem memunculkan dialog / modal error peringatan bahwa user tidak dapat mengakses/melanjutkan step ini sebelum Bucket Identitas dan Pengecekan selesai (Lengkap). Form Step 3 diblokir.',
-        'reference': 'Jira AC: Step Form Informasi Kepemilikan (Tidak Lengkap) & CSV TC-4889-62'
-    },
-    {
-        'id': 'TC-4890-07',
-        'debtor_type': 'Perorangan & Badan Usaha',
-        'group': 'Gating Validasi Bucket Identitas',
-        'title': 'Validasi Akses Step 3 saat Bucket Identitas Lengkap',
-        'type': 'Positive',
-        'priority': 'High',
-        'precondition': 'Tab Identitas dan Pengecekan berstatus "Lengkap" (centang hijau)',
-        'steps': '1. Masuk ke modal Tambah Agunan\n2. Klik Step 3 (Informasi kepemilikan)',
-        'expected': 'Step 3 berhasil terbuka dan memuat form kategori pemilik agunan sesuai profil debitur.',
-        'reference': 'Jira AC: Step Form Informasi Kepemilikan (Lengkap) & CSV TC-4889-67'
-    },
-
-    # ─── KELOMPOK 3: BATASAN MAKSIMAL AGUNAN ──────────────────────────────────
-    {
-        'id': 'TC-4890-08',
-        'debtor_type': 'Perorangan & Badan Usaha',
-        'group': 'Batasan Maksimal Agunan',
-        'title': 'Validasi Batas Maksimal Agunan (Max 100)',
-        'type': 'Negative',
-        'priority': 'High',
-        'precondition': 'Aplikasi debitur sudah memiliki total 100 agunan (parameterized X = 100)',
-        'steps': '1. Buka halaman Data Agunan\n2. Klik tombol + Agunan / Tambah Agunan',
-        'expected': 'Sistem menampilkan popup/alert:\n"Maximum number agunan has been reached, please ask administrator to remove from current data agunan" dan memblokir penambahan.',
-        'reference': 'Jira AC: Max Entry & S2WP-4881'
-    },
-
-    # ─── KELOMPOK 4: FITUR SIMPAN SEBAGAI DRAFT ──────────────────────────────
-    {
-        'id': 'TC-4890-09',
-        'debtor_type': 'Perorangan & Badan Usaha',
-        'group': 'Simpan Sebagai Draft',
-        'title': 'Validasi Simpan Draft dengan Form Parsial (Bypass Mandatory)',
-        'type': 'Positive',
-        'priority': 'High',
-        'precondition': 'Berada di Step 1, baru mengisi 1 atau 2 field (sebagian besar mandatory masih kosong)',
-        'steps': '1. Klik tombol "Simpan sebagai draft"',
-        'expected': 'Sistem tidak memvalidasi kolom kosong, menampilkan notifikasi/toast sukses ("Draft Saved Successfully" / "Berhasil menyimpan draft"), data tersimpan sementara.',
-        'reference': 'Jira AC: Save to Draft'
-    },
-    {
-        'id': 'TC-4890-10',
-        'debtor_type': 'Perorangan & Badan Usaha',
-        'group': 'Simpan Sebagai Draft',
-        'title': 'Validasi Retensi Data Draft setelah Modal Ditutup',
-        'type': 'Positive',
-        'priority': 'High',
-        'precondition': 'Data draft telah tersimpan',
-        'steps': '1. Tutup modal agunan\n2. Buka kembali agunan terkait dari daftar draft',
-        'expected': 'Data yang sebelumnya diinput pada draft tetap ada dan tidak hilang / ter-reset.',
-        'reference': 'Jira AC: Save to Draft'
-    },
-
-    # ─── KELOMPOK 5: TOMBOL SIMPAN & FINAL SUBMISSION ─────────────────────────
-    {
-        'id': 'TC-4890-11',
-        'debtor_type': 'Perorangan & Badan Usaha',
-        'group': 'Tombol Simpan & Final Submission',
-        'title': 'Validasi Tombol Simpan Disabled saat Mandatory Belum Lengkap',
-        'type': 'Negative',
-        'priority': 'High',
-        'precondition': 'Satu atau lebih field mandatory pada Step 1/2/3 masih kosong',
-        'steps': '1. Periksa status tombol "Simpan" di bagian footer modal',
-        'expected': 'Tombol "Simpan" berstatus disabled (aria-disabled="true" atau tidak dapat diklik).',
-        'reference': 'Jira AC: Button Simpan & UI SIT'
-    },
-    {
-        'id': 'TC-4890-12',
-        'debtor_type': 'Perorangan & Badan Usaha',
-        'group': 'Tombol Simpan & Final Submission',
-        'title': 'Validasi Error Submission jika Field Mandatory Belum Lengkap',
-        'type': 'Negative',
-        'priority': 'High',
-        'precondition': 'Ada field salah format / belum diisi saat mencoba submit',
-        'steps': '1. Coba lakukan klik / submit Simpan',
-        'expected': 'Sistem memblokir proses submit, menampilkan notifikasi merah / toast berisi daftar field yang belum lengkap / salah (incomplete form error).',
-        'reference': 'Jira AC: Fail to submit final & CSV TC-4889-64, 65 [PERLU KONFIRMASI BA: AC tombol Simpan ambigu, bentrok dengan TC-11]'
-    },
-    {
-        'id': 'TC-4890-13',
-        'debtor_type': 'Perorangan & Badan Usaha',
-        'group': 'Tombol Simpan & Final Submission',
-        'title': 'Validasi Submit Final Berhasil saat Seluruh 3 Step Lengkap',
-        'type': 'Positive',
-        'priority': 'Critical',
-        'precondition': 'Semua field mandatory pada Step 1, Step 2, dan Step 3 telah terisi valid (indikator ketiga step berstatus Lengkap)',
-        'steps': '1. Tombol "Simpan" menjadi aktif (enabled)\n2. Klik tombol "Simpan"',
-        'expected': '1. Sistem memproses simpan ke server/CLS.\n2. Muncul toast sukses: "Penginputan data agunan sudah sesuai".\n3. Modal otomatis tertutup.\n4. Halaman ringkasan Bucket Agunan ter-refresh menampilkan agunan baru di daftar kartu agunan.',
-        'reference': 'Jira AC: Successfully submit final'
-    },
-
-    # ─── KELOMPOK 6: GAP COVERAGE AC (DRAFT ANY STEP & METODE ENTRI) ─────────
-    {
-        'id': 'TC-4890-14',
-        'debtor_type': 'Perorangan & Badan Usaha',
-        'group': 'Simpan Sebagai Draft',
-        'title': 'Validasi Simpan Draft dari Step 2 dan Step 3 (Any Step)',
-        'type': 'Positive',
-        'priority': 'High',
-        'precondition': 'Modal Tambah Agunan terbuka, field mandatory sebagian besar masih kosong',
-        'steps': '1. Pindah ke Step 2, isi 1 field, klik "Simpan sebagai draft"\n2. Pindah ke Step 3 (Bucket Identitas Lengkap), isi 1 field, klik "Simpan sebagai draft"',
-        'expected': 'Pada kedua step sistem tidak memvalidasi field kosong dan menyimpan draft.',
-        'reference': 'Jira AC: Save to Draft (any step)'
-    },
-    {
-        'id': 'TC-4890-15',
-        'debtor_type': 'Perorangan & Badan Usaha',
-        'group': 'Simpan Sebagai Draft',
-        'title': 'Validasi Teks Notifikasi Draft dan Modal Dapat Ditutup',
-        'type': 'Positive',
-        'priority': 'Medium',
-        'precondition': 'Form terisi sebagian',
-        'steps': '1. Klik "Simpan sebagai draft"\n2. Periksa teks notifikasi\n3. Tutup modal',
-        'expected': 'Notifikasi persis "Draft Saved Successfully". Modal bisa ditutup tanpa kehilangan progres.',
-        'reference': 'Jira AC: Save to Draft'
-    },
-    {
-        'id': 'TC-4890-16',
-        'debtor_type': 'Perorangan & Badan Usaha',
-        'group': 'Metode Entri Agunan',
-        'title': 'Validasi Form 3-Step Tampil setelah Pilih Metode New / Existing Collateral',
-        'type': 'Positive',
-        'priority': 'High',
-        'precondition': 'Halaman Data Agunan, kuota belum penuh',
-        'steps': '1. Klik + Agunan\n2. Pilih "New Collateral"\n3. Ulangi dengan "Existing Collateral from CLS"',
-        'expected': 'Untuk kedua metode form 3-step tampil dengan default Step 1 Informasi Umum Agunan.',
-        'reference': 'Jira AC: Step of entry data agunan'
-    },
-
+    {'id': 'TC-4890-01', 'debtor_type': 'Perorangan & Badan Usaha', 'group': 'Navigasi Stepper & Indikator', 'title': 'Validasi Default Step saat Form Terbuka', 'type': 'Positive', 'priority': 'High', 'precondition': 'Modal form Tambah Agunan Baru terbuka', 'steps': '1. Buka modal tambah agunan baru via tombol + Agunan Baru', 'expected': 'Form secara default langsung membuka Step 1: Informasi Umum Agunan, dan indikatornya berstatus "Belum Lengkap".', 'reference': 'Jira AC: Step of entry data agunan & Figma'},
+    {'id': 'TC-4890-02', 'debtor_type': 'Perorangan & Badan Usaha', 'group': 'Navigasi Stepper & Indikator', 'title': 'Validasi Struktur 3-Step Side Navigation', 'type': 'Positive', 'priority': 'High', 'precondition': 'Modal form Tambah Agunan Baru terbuka', 'steps': '1. Periksa panel navigasi vertikal di sebelah kiri modal', 'expected': 'Menampilkan tepat 3 step berurutan:\nInformasi umum agunan\nData tambahan agunan\nInformasi kepemilikan', 'reference': 'Jira AC & S2WP-4878'},
+    {'id': 'TC-4890-03', 'debtor_type': 'Perorangan & Badan Usaha', 'group': 'Navigasi Stepper & Indikator', 'title': 'Validasi Navigasi Paralel / Bebas Antar Step', 'type': 'Positive', 'priority': 'High', 'precondition': 'Step 1 belum diisi lengkap', 'steps': '1. Klik step 2 (Data tambahan agunan) pada side-nav kiri\n2. Klik step 1 (Informasi umum agunan)', 'expected': 'Sistem langsung berpindah step form sesuai yang diklik tanpa membatasi urutan pengerjaan (unrestricted order).', 'reference': 'Jira AC: Paralel Form'},
+    {'id': 'TC-4890-04', 'debtor_type': 'Perorangan & Badan Usaha', 'group': 'Navigasi Stepper & Indikator', 'title': 'Validasi Indikator Berubah Jadi "Lengkap"', 'type': 'Positive', 'priority': 'High', 'precondition': 'Berada di Step 1', 'steps': '1. Lengkapi seluruh kolom mandatory pada Step 1 (Status, Alamat, dll.)', 'expected': 'Indikator Step 1 di side-nav kiri otomatis berubah status dari "Belum Lengkap" menjadi "Lengkap".', 'reference': 'Jira AC: Indicators Form'},
+    {'id': 'TC-4890-05', 'debtor_type': 'Perorangan & Badan Usaha', 'group': 'Navigasi Stepper & Indikator', 'title': 'Validasi Form Tetap Dapat Diedit Saat Sudah "Lengkap"', 'type': 'Positive', 'priority': 'Medium', 'precondition': 'Step 1 berstatus "Lengkap"', 'steps': '1. Pindah ke Step 2\n2. Klik kembali Step 1\n3. Ubah salah satu nilai kolom', 'expected': 'Form tetap bisa dibuka dan diubah nilainya tanpa terkunci (read-only lock).', 'reference': 'Jira AC: Indicators Form'},
+    {'id': 'TC-4890-06', 'debtor_type': 'Perorangan & Badan Usaha', 'group': 'Gating Validasi Bucket Identitas', 'title': 'Validasi Akses Step 3 saat Bucket Identitas Belum Lengkap', 'type': 'Negative', 'priority': 'Critical', 'precondition': 'Tab Identitas dan Pengecekan di aplikasi berstatus "Belum Lengkap" / not locked', 'steps': '1. Masuk ke modal Tambah Agunan\n2. Klik Step 3 (Informasi kepemilikan) pada side-nav', 'expected': 'Sistem memunculkan dialog / modal error peringatan bahwa user tidak dapat mengakses/melanjutkan step ini sebelum Bucket Identitas dan Pengecekan selesai (Lengkap). Form Step 3 diblokir.', 'reference': 'Jira AC: Step Form Informasi Kepemilikan (Tidak Lengkap) & CSV TC-4889-62'},
+    {'id': 'TC-4890-07', 'debtor_type': 'Perorangan & Badan Usaha', 'group': 'Gating Validasi Bucket Identitas', 'title': 'Validasi Akses Step 3 saat Bucket Identitas Lengkap', 'type': 'Positive', 'priority': 'High', 'precondition': 'Tab Identitas dan Pengecekan berstatus "Lengkap" (centang hijau)', 'steps': '1. Masuk ke modal Tambah Agunan\n2. Klik Step 3 (Informasi kepemilikan)', 'expected': 'Step 3 berhasil terbuka dan list form kategori pemilik agunan sesuai profil debitur.', 'reference': 'Jira AC: Step Form Informasi Kepemilikan (Lengkap) & CSV TC-4889-67'},
+    {'id': 'TC-4890-08', 'debtor_type': 'Perorangan & Badan Usaha', 'group': 'Batasan Maksimal Agunan', 'title': 'Validasi Batas Maksimal Agunan (Max 100)', 'type': 'Negative', 'priority': 'High', 'precondition': 'Aplikasi debitur sudah memiliki total 100 agunan (parameterized X = 100)', 'steps': '1. Buka halaman Data Agunan\n2. Klik tombol + Agunan / Tambah Agunan', 'expected': 'Sistem menampilkan popup/alert:\n"Maximum number agunan has been reached, please ask administrator to remove from current data agunan" dan memblokir penambahan.', 'reference': 'Jira AC: Max Entry & S2WP-4881'},
+    {'id': 'TC-4890-09', 'debtor_type': 'Perorangan & Badan Usaha', 'group': 'Simpan Sebagai Draft', 'title': 'Validasi Simpan Draft dengan Form Parsial (Bypass Mandatory)', 'type': 'Positive', 'priority': 'High', 'precondition': 'Berada di Step 1, baru mengisi 1 atau 2 field (sebagian besar mandatory masih kosong)', 'steps': '1. Klik tombol "Simpan sebagai draft"', 'expected': 'Sistem tidak memvalidasi kolom kosong, menampilkan notifikasi/toast sukses ("Draft Saved Successfully" / "Berhasil menyimpan draft"), data tersimpan sementara.', 'reference': 'Jira AC: Save to Draft'},
+    {'id': 'TC-4890-10', 'debtor_type': 'Perorangan & Badan Usaha', 'group': 'Simpan Sebagai Draft', 'title': 'Validasi Retensi Data Draft setelah Modal Ditutup', 'type': 'Positive', 'priority': 'High', 'precondition': 'Data draft telah tersimpan', 'steps': '1. Tutup modal agunan\n2. Buka kembali agunan terkait dari daftar draft', 'expected': 'Data yang sebelumnya diinput pada draft tetap ada dan tidak hilang / ter-reset.', 'reference': 'Jira AC: Save to Draft'},
+    {'id': 'TC-4890-11', 'debtor_type': 'Perorangan & Badan Usaha', 'group': 'Tombol Simpan & Final Submission', 'title': 'Validasi Tombol Simpan Disabled saat Mandatory Belum Lengkap', 'type': 'Negative', 'priority': 'High', 'precondition': 'Satu atau lebih field mandatory pada Step 1/2/3 masih kosong', 'steps': '1. Periksa status tombol "Simpan" di bagian footer modal', 'expected': 'Tombol "Simpan" berstatus disabled (aria-disabled="true" atau tidak dapat diklik).', 'reference': 'Jira AC: Button Simpan & UI SIT'},
+    {'id': 'TC-4890-12', 'debtor_type': 'Perorangan & Badan Usaha', 'group': 'Tombol Simpan & Final Submission', 'title': 'Validasi Error Submission jika Field Mandatory Belum Lengkap', 'type': 'Negative', 'priority': 'High', 'precondition': 'Ada field salah format / belum diisi saat mencoba submit', 'steps': '1. Coba lakukan klik / submit Simpan', 'expected': 'Sistem memblokir proses submit, menampilkan notifikasi merah / toast berisi daftar field yang belum lengkap / salah (incomplete form error).', 'reference': 'Jira AC: Fail to submit final & CSV TC-4889-64, 65 [PERLU KONFIRMASI BA: AC tombol Simpan ambigu, bentrok dengan TC-11]'},
+    {'id': 'TC-4890-13', 'debtor_type': 'Perorangan & Badan Usaha', 'group': 'Tombol Simpan & Final Submission', 'title': 'Validasi Submit Final Berhasil saat Seluruh 3 Step Lengkap', 'type': 'Positive', 'priority': 'Critical', 'precondition': 'Semua field mandatory pada Step 1, Step 2, dan Step 3 telah terisi valid (indikator ketiga step berstatus Lengkap)', 'steps': '1. Tombol "Simpan" menjadi aktif (enabled)\n2. Klik tombol "Simpan"', 'expected': 'Noted: tidak tersimpan di CLS masih di DB lamos', 'reference': 'Jira AC: Successfully submit final'},
+    {'id': 'TC-4890-14', 'debtor_type': 'Perorangan & Badan Usaha', 'group': 'Simpan Sebagai Draft', 'title': 'Validasi Simpan Draft dari Step 2 dan Step 3 (Any Step)', 'type': 'Positive', 'priority': 'High', 'precondition': 'Modal Tambah Agunan terbuka, field mandatory sebagian besar masih kosong', 'steps': '1. Pindah ke Step 2, isi 1 field, klik "Simpan sebagai draft"\n2. Pindah ke Step 3 (Bucket Identitas Lengkap), isi 1 field, klik "Simpan sebagai draft"', 'expected': 'Pada kedua step sistem tidak memvalidasi field kosong dan menyimpan draft.', 'reference': 'Jira AC: Save to Draft (any step)'},
+    {'id': 'TC-4890-15', 'debtor_type': 'Perorangan & Badan Usaha', 'group': 'Simpan Sebagai Draft', 'title': 'Validasi Teks Notifikasi Draft dan Modal Dapat Ditutup', 'type': 'Positive', 'priority': 'Medium', 'precondition': 'Form terisi sebagian', 'steps': '1. Klik "Simpan sebagai draft"\n2. Periksa teks notifikasi\n3. Tutup modal', 'expected': 'Notifikasi persis "Draft Saved Successfully". Modal bisa ditutup tanpa kehilangan progres.', 'reference': 'Jira AC: Save to Draft'},
+    {'id': 'TC-4890-16', 'debtor_type': 'Perorangan & Badan Usaha', 'group': 'Metode Entri Agunan', 'title': 'Validasi Form 3-Step Tampil setelah Pilih Metode New / Existing Collateral', 'type': 'Positive', 'priority': 'High', 'precondition': 'Halaman Data Agunan, kuota belum penuh', 'steps': '1. Klik + Agunan\n2. Pilih "New Collateral"\n3. Ulangi dengan "Existing Collateral from CLS"', 'expected': 'Untuk kedua metode form 3-step tampil dengan default Step 1 Informasi Umum Agunan.', 'reference': 'Jira AC: Step of entry data agunan'},
 ]
 
 headers = ['Test Case ID', 'Tipe Debitur', 'Kelompok / Modul', 'Judul Skenario', 'Tipe', 'Prioritas', 'Prekondisi', 'Langkah Pengujian', 'Expected Result', 'Referensi Sumber']

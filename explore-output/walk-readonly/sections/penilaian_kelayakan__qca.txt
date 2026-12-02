@@ -1,0 +1,1026 @@
+John Doe AO5
+Senior Financing Sales Officer (005 - KCP Cempaka Mas-JKT)
+JD
+Ganti kata sandi
+Keluar
+Pengajuan kredit
+Buat pengajuan kredit
+Buat pengajuan kredit
+Riwayat
+Identitas dan Pengecekan
+Struktur Kredit
+Data Usaha
+Penilaian Kelayakan
+Agunan
+Analisa Keuangan
+Legal, Risk, & Compliance
+Dokumen
+Covenant & TBO
+Penyimpangan & Pihak Terkait
+Catatan Anda
+Knock-out criteria
+Lengkap
+General eligibility criteria
+Lengkap
+QCA
+Belum lengkap
+Knock-out criteria
+General eligibility criteria
+QCA
+0/48 pertanyaan sudah dijawab
+Lihat detail
+
+Pertanyaan Umum
+
+A. Owner/Management
+
+1.
+Bagaimana reputasi pemilik usaha dan/atau perusahaan tersebut (sebagaimana tercermin di dalam maupun di luar lingkup komunitas bisnis)?
+
+A.
+Sangat baik. Perusahaan menerima feedback positif setidaknya dari satu sumber kredibel. Tidak ada feedback negatif dari sumber mana pun
+B.
+Tidak ada informasi yang mencukupi. Tidak ada feedback positif maupun negatif, sehingga reputasi tidak diketahui
+C.
+Reputasi cukup beragam. Terdapat feedback positif dari sumber kredibel, tetapi ada juga feedback negatif yang belum dapat dipastikan kebenarannya atau berasal dari sumber yang kurang kredibel
+D.
+Buruk. Terdapat feedback negatif dari satu atau lebih sumber kredibel (dari supplier, mantan karyawan, atau bank lain)
+
+Sumber informasi:
+Wawancara internal dan eksternal
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+
+2.
+Berapa tahun pengalaman yang dimiliki pemilik usaha/ CEO di bidang usaha tersebut?
+
+A.
+>= 20 tahun
+B.
+>= 15 dan < 20 tahun
+C.
+>= 10 dan < 15 tahun
+D.
+>= 5 dan < 10 tahun
+E.
+< 5 tahun
+
+Sumber informasi:
+Dokumen registrasi badan usaha, Wawancara
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+
+3.
+Apakah pemilik usaha atau pihak manajemen menginvestasikan dana pribadinya ke dalam bisnis dalam jumlah yang signifikan? (jumlah investasi dianggap signifikan jika nilainya lebih dari 5% dari total omzet penjualan)
+
+A.
+Ya, pemilik usaha / pihak manajemen menginvestasikan dana pribadi dalam jumlah signifikan ke dalam bisnisnya
+B.
+Ya, pemilik usaha / pihak manajemen menginvestasikan dana pribadi ke dalam bisnisnya, tetapi jumlahnya tidak signifikan
+C.
+Tidak ada investasi dana pribadi dari pemilik usaha / pihak manajemen
+
+Sumber informasi:
+Laporan keuangan
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+
+4.
+Apakah ada perubahan susunan direksi, pemilik usaha, atau pemegang saham perusahaan dalam jangka waktu dua tahun terakhir?
+
+A.
+Tidak ada perubahan dalam susunan direksi atau pemilik usaha dalam 2 tahun terakhir
+B.
+Terdapat penambahan direksi baru dalam 2 tahun terakhir
+C.
+Sebagian direksi telah diganti dalam 2 tahun terakhir
+D.
+Perusahaan telah diambil alih oleh pemilik baru dalam 2 tahun terakhir
+
+Sumber informasi:
+Dokumen registrasi perusahaan, Akta pendirian
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+B. Business Operations
+
+5.
+Bagaimana kinerja keuangan perusahaan selama 2 tahun terakhir berdasarkan laporan keuangan yang telah diaudit (jika ada)?
+
+A.
+Sangat baik: EBIT/pendapatan operasional menunjukkan tren positif dan pertumbuhan lebih dari 5% selama 2 tahun
+B.
+Baik: EBIT/pendapatan operasional menunjukkan tren positif selama 2 tahun, di mana EBIT/pendapatan operasional menunjukkan pertumbuhan lebih dari 0% s.d. 5%
+C.
+Stabil: EBIT/pendapatan operasional positif selama 2 tahun, namun pertumbuhannya negatif
+D.
+Kurang baik: EBIT/pendapatan operasional menunjukkan tren negatif setidaknya satu tahun
+E.
+Calon debitur merupakan perusahaan baru yang beroperasi kurang dari 2 tahun
+
+Sumber informasi:
+Laporan keuangan
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+
+6.
+Apakah perusahaan rutin memantau piutang pembeli/ pelanggan yang telah jatuh tempo? Berapa persentase pelanggan/pembeli yang menunggak lebih dari 90 hari, dan seberapa besar potensi terjadinya gagal bayar?
+
+A.
+Ya, persentase pembeli/pelanggan yang memiliki tunggakan >90 hari sangat rendah (<10% dari total pembeli/pelanggan)
+B.
+Ya, persentase pembeli/pelanggan yang memiliki tunggakan >90 hari rendah (10–25% dari total pembeli/pelanggan)
+C.
+Ya, persentase pembeli/pelanggan yang memiliki tunggakan >90 hari sedang (25–50% dari total pembeli/pelanggan)
+D.
+Ya, persentase pembeli/pelanggan yang memiliki tunggakan >90 hari tinggi (>50% dari total pembeli/pelanggan)
+E.
+Tidak, perusahaan tidak memantau piutang
+F.
+Tidak, perusahaan tidak memberikan opsi pembayaran kredit kepada pelanggannya
+
+Sumber informasi:
+Invoice piutang, Laporan piutang, Trade checking
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+
+7.
+Dalam dua tahun terakhir, apakah ada peristiwa yang berdampak negatif terhadap operasional perusahaan, seperti gugatan hukum, sanksi, denda, atau kejadian lainnya yang serupa?
+
+A.
+Tidak ada peristiwa yang berdampak negatif terhadap operasional perusahaan di masa lampau
+B.
+Terdapat satu atau lebih peristiwa negatif yang berdampak terhadap operasional, tetapi tidak lagi memengaruhi usaha karena perusahaan sudah mengambil langkah perbaikan
+C.
+Terdapat satu atau lebih peristiwa negatif yang berdampak terhadap operasional, tetapi tidak memengaruhi operasional harian, namun perusahaan tidak mengambil tindakan jelas
+D.
+Terdapat satu atau lebih peristiwa negatif yang berdampak terhadap operasional dan masih terus memengaruhi operasional hingga saat ini
+
+Sumber informasi:
+Database hukum, catatan pengadilan online
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+
+8.
+Apakah tempat usaha tersebut merupakan milik sendiri, sewa, atau masih dalam status kredit/KPR?
+
+A.
+Tempat usaha milik sendiri dan tidak dalam status KPR
+B.
+Tempat usaha milik sendiri tapi masih dalam status KPR
+C.
+Tempat usaha sewa
+D.
+Tidak berlaku (Misalnya, calon debitur tidak punya tempat usaha)
+
+Sumber informasi:
+Wawancara, Dokumen perjanjian sewa, Dokumen kepemilikan
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+
+9.
+Bagaimana perusahaan mengelola pencatatan keuangan, akuntansi, dan omzet penjualan?
+
+A.
+Perusahaan mencatat seluruh transaksi keuangan (PPN dan non-PPN) dalam sistem IT secara sistematis
+B.
+Perusahaan mencatat seluruh transaksi keuangan secara manual setiap hari
+C.
+Perusahaan mencatat transaksi keuangan secara manual setiap minggu
+D.
+Perusahaan mencatat transaksi keuangan secara manual setiap bulan
+E.
+Perusahaan tidak mencatat transaksi keuangan
+
+Sumber informasi:
+Catatan akuntansi, Catatan transaksi PPN
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+C. Business Plan
+
+10.
+Apa tujuan utama pengajuan fasilitas kredit ini?
+
+A.
+Fasilitas kredit digunakan untuk ekspansi bisnis eksisting guna memenuhi pesanan
+B.
+Fasilitas kredit digunakan untuk lini bisnis yang berkaitan langsung dengan bisnis yang sedang dijalankan saat ini (termasuk integrasi dari hulu ke hilir)
+C.
+Fasilitas kredit digunakan untuk mengelola modal kerja (mengakomodasi kebutuhan operasional atau peningkatan penjualan/pengeluaran yang bersifat musiman)
+D.
+Fasilitas kredit digunakan untuk melunasi utang (misalnya utang dagang, pinjaman lain, dll.)
+E.
+Fasilitas kredit digunakan untuk bisnis yang tidak berkaitan langsung dengan bisnis eksisting
+
+Sumber informasi:
+Wawancara, Dokumen rencana bisnis internal
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+
+11.
+Selain dari pinjaman yang akan diajukan, dari mana sumber dana yang akan digunakan oleh calon debitur untuk membiayai tujuan kredit ini?
+
+A.
+Tambahan modal dari pemilik saham
+B.
+Pinjaman dari direksi dan/atau anggota keluarga
+C.
+Kredit dari supplier
+D.
+Kredit dengan agunan dari bank/lembaga keuangan
+E.
+Kredit tanpa agunan dari bank/lembaga keuangan
+
+Sumber informasi:
+Wawancara
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+D. Financial
+
+12.
+Apakah manajemen mencampurkan keuangan pribadi dengan keuangan usaha?
+
+A.
+Keuangan pribadi dan keuangan usaha dipisahkan dengan jelas
+B.
+Keuangan pribadi dan keuangan usaha tidak dipisahkan dengan jelas, tetapi tidak terdapat indikasi penggunaan dana perusahaan untuk kepentingan pribadi
+C.
+Keuangan pribadi dan keuangan usaha tidak dipisahkan dengan jelas, dan terdapat indikasi bahwa dana perusahaan digunakan untuk kepentingan pribadi
+
+Sumber informasi:
+Rekening koran perusahaan, Rekening koran pemilik usaha
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+
+13.
+Apakah penjualan perusahaan dipengaruhi oleh faktor musiman yang umum terjadi di industrinya?
+
+A.
+Penjualan relatif stabil di sepanjang tahun (12 bulan)
+B.
+60% s.d. 75% penjualan terjadi hanya dalam periode 6 bulan
+C.
+Lebih dari 75% penjualan terjadi dalam periode maksimal 6 bulan
+D.
+Lebih dari 75% penjualan terjadi dalam periode 3 bulan
+
+Sumber informasi:
+Volume penjualan bulanan historis, Laporan keuangan
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+
+14.
+Apakah perusahaan memiliki cadangan kas yang memadai untuk mendukung operasional dalam kondisi darurat? Berapa lama cadangan kas tersebut dapat bertahan?
+
+A.
+> 90 hari
+B.
+61–90 hari
+C.
+31–60 hari
+D.
+16–30 hari
+E.
+0–15 hari
+
+Sumber informasi:
+Laporan keuangan
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+
+15.
+Berapa persentase transaksi bisnis yang dilakukan melalui bank dibandingkan melalui uang tunai?
+
+A.
+70% via bank dan 30% via tunai
+B.
+50% via bank dan 50% via tunai
+C.
+30% via bank dan 70% via tunai
+D.
+Hampir 100% via tunai
+
+Sumber informasi:
+Rekening koran, Laporan keuangan
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+E. Credit History
+
+16.
+Apakah perusahaan memperoleh tambahan plafon pinjaman modal kerja dalam 6 bulan terakhir?
+
+A.
+Ya, perusahaan mengambil limit tambahan
+B.
+Tidak
+
+Sumber informasi:
+Dokumen riwayat pinjaman, Rekening koran
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+
+17.
+Apakah pinjaman yang diajukan merupakan take over fasilitas kredit dari bank lain?
+
+A.
+Ya, fasilitas kredit yang diajukan merupakan take over dari bank KBMI 4 (misalnya BRI, BNI, Mandiri, BCA)
+B.
+Ya, fasilitas kredit yang diajukan merupakan take over dari bank KBMI 3
+C.
+Ya, fasilitas kredit yang diajukan merupakan take over dari bank pemerintah daerah/rural/bank lainnya (misalnya BPR/BPD)
+D.
+Tidak berlaku
+
+Sumber informasi:
+Dokumen take over
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+F. Collateral
+
+18.
+Di mana lokasi agunan tersebut?
+
+A.
+Agunan berada di kawasan utama pusat kota (misalnya kawasan strategis atau perumahan elite)
+B.
+Agunan berada di kawasan industri resmi
+C.
+Agunan berada di kawasan kurang strategis, tetapi masih di dalam kota
+D.
+Agunan berada di luar kota (tetapi berada di dalam kawasan pemukiman)
+E.
+Agunan berada di luar kota (tetapi bukan di dalam kawasan pemukiman)
+
+Sumber informasi:
+Kunjungan lapangan, Sertifikat kepemilikan, Peta zonasi
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+
+19.
+Siapa pemilik resmi atas agunan tersebut? (misalnya milik debitur, anggota keluarga debitur, perusahaan debitur, atau pihak lainnya)
+
+A.
+Debitur (pemilik usaha/mitra/direktur)
+B.
+Anggota keluarga inti debitur (misalnya ibu/ayah/istri/saudara/dll.)
+C.
+Perusahaan debitur
+D.
+Perusahaan afiliasi atau grup
+E.
+Keluarga jauh debitur (misalnya paman/sepupu) atau teman
+
+Sumber informasi:
+Sertifikat kepemilikan, KK, Dokumen registrasi perusahaan
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+G. Relationship with Bank
+
+20.
+Apakah perusahaan sebelumnya pernah memperoleh fasilitas kredit dari bank-bank ternama? (misalnya BCA, BRI, BNI, Mandiri)
+
+A.
+Pernah menerima / saat ini memiliki fasilitas kredit dari bank KBMI 4 (BCA, BRI, BNI, Mandiri)
+B.
+Pernah menerima / saat ini memiliki fasilitas kredit dari bank KBMI 3
+C.
+Pernah menerima / saat ini memiliki fasilitas dari bank pemerintah daerah / rural (BPD/BPR) atau bank lainnya
+D.
+Tidak pernah menerima fasilitas kredit dari bank
+
+Sumber informasi:
+Laporan kredit OJK, Rekening koran historis
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+H. Industry
+
+21.
+Apakah terdapat kebijakan pemerintah yang dapat memengaruhi kegiatan usaha perusahaan?
+
+A.
+Tidak ada kebijakan pemerintah yang dapat memengaruhi keberlangsungan bisnis
+B.
+Ada kebijakan pemerintah yang dapat memengaruhi keberlangsungan bisnis
+
+Sumber informasi:
+Pengumuman peraturan resmi, Situs Kementerian, Publikasi industri
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+I. Digital Maturity
+
+22.
+Apakah perusahaan memiliki channel penjualan atau komunikasi digital? Jika ya, mohon tuliskan channel yang digunakan (misalnya media sosial, situs web, marketplace online, WhatsApp Business, atau aplikasi seluler)
+
+A.
+Aktif di beberapa platform digital (marketplace + media sosial + situs web/aplikasi)
+B.
+Aktif di salah satu platform digital (misalnya Tokopedia/Shopee, Instagram, WhatsApp Business, situs web)
+C.
+Tidak memiliki channel digital
+
+Sumber informasi:
+Penelusuran media
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+
+23.
+Apakah pemilik usaha pernah mengajukan pinjaman atau menggunakan fasilitas pembiayaan alternatif, seperti P2P Lending, Buy Now Pay Later (BNPL), atau produk pinjaman fintech lainnya? (misalnya Kredivo atau Atome)?
+
+A.
+Tidak ada pembiayaan alternatif atau pinjaman fintech dari Perusahaan atau pemilik usaha
+B.
+Perusahaan atau pemilik usaha menggunakan satu produk pembiayaan alternatif
+C.
+Perusahaan atau pemilik usaha menggunakan beberapa produk pembiayaan alternatif
+
+Sumber informasi:
+Laporan SLIK, Rekening bank
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+J. Buyer/Supplier
+
+24.
+Seberapa mudah perusahaan tersebut dapat beralih ke supplier atau pembeli alternatif lainnya?
+
+A.
+Mudah beralih ke supplier atau pembeli alternatif dalam 3 bulan
+B.
+Dapat beralih ke supplier/pembeli alternatif, tetapi butuh waktu selama 3–6 bulan
+C.
+Dapat beralih ke supplier/pembeli alternatif, tetapi butuh waktu > 6 bulan
+D.
+Tidak bisa beralih ke supplier/pembeli alternatif lainnya
+
+Sumber informasi:
+Wawancara
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+
+25.
+Siapa pelanggan utama perusahaan tersebut? (Pelanggan utama merupakan pelanggan yang menyumbang lebih dari 50% dari total penjualan)
+
+A.
+B2B - Pelanggan utama umumnya merupakan perusahaan besar seperti BUMN
+B.
+B2B - Pelanggan utama umumnya merupakan perusahaan swasta besar
+C.
+B2B - Pelanggan utama umumnya merupakan pelaku usaha kecil/SME dengan ukuran bisnis yang setara dengan perusahaan debitur
+D.
+B2C - Pelanggan utama umumnya merupakan retailer atau pengguna akhir dengan channel online
+E.
+B2B - Pelanggan utama umumnya merupakan pelaku usaha kecil/SME dengan ukuran lebih kecil dari perusahaan debitur
+F.
+B2C - Pelanggan utama merupakan retailer atau pengguna akhir dengan channel offline
+
+Sumber informasi:
+Wawancara, Rekening koran, Trade checking
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+
+26.
+Seperti apa termin pembayaran yang biasa ditawarkan perusahaan debitur kepada pelanggannya? (misalnya tunai, 30 hari, 60 hari, atau cicilan)
+
+A.
+Perusahaan tidak menawarkan kredit; pembayaran harus dibayar melalui tunai di muka atau Letter of Credit (LC)
+B.
+Perusahaan tidak menawarkan kredit, pembayaran tersebut merupakan kombinasi dari tunai dan COD
+C.
+Pelanggan diberikan termin pembayaran hingga 30 hari
+D.
+Pelanggan diberikan termin pembayaran hingga 60 hari
+E.
+Pelanggan diberikan termin pembayaran hingga 90 hari
+F.
+Pelanggan diberikan termin pembayaran lebih dari 90 hari
+
+Sumber informasi:
+Rekening koran, Contoh invoice penjualan
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+
+27.
+Berapa lama rata-rata durasi hubungan perusahaan dengan lima supplier utama?
+
+A.
+Lama usaha > 5 tahun dengan rata-rata hubungan > 5 tahun, ATAU lama usaha <= 5 tahun dengan rata-rata hubungan > 3 tahun
+B.
+Rata-rata hubungan >= 3 dan <= 5 tahun, dengan lama usaha > 5 tahun
+C.
+Berapa pun lama usaha, rata-rata hubungan >= 1 dan < 3 tahun
+D.
+Berapa pun lama usaha, rata-rata hubungan <1 tahun
+E.
+Tidak Berlaku
+
+Sumber informasi:
+Wawancara, Trade checking
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+
+28.
+Sejauh mana perusahaan bergantung pada satu atau beberapa supplier utama?
+
+A.
+Perusahaan bergantung pada beberapa supplier, tetapi tidak ada satu pun supplier yang menyumbang >30% dari total pembelian
+B.
+Perusahaan bergantung pada beberapa supplier utama sesuai preferensinya, tetapi dapat dengan mudah beralih ke supplier lain jika perlu
+C.
+Perusahaan memiliki hanya sedikit supplier, tetapi sulit untuk beralih ke supplier beda
+D.
+Perusahaan sangat bergantung pada satu supplier utama
+E.
+Tidak Berlaku
+
+Sumber informasi:
+Wawancara
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+K. Pertanyaan Tambahan
+
+29.
+Apakah pemilik usaha memiliki kekuatan negosiasi dengan supplier?
+
+A.
+Beberapa supplier tersedia untuk pemohon dan untuk 5 top produk penjualannya
+B.
+Pemohon memiliki sedikit supplier namun memiliki hubungan jangka panjang dengan kebanyakan supplier
+C.
+Pemohon memiliki 1 - 2 supplier dengan < 1 tahun hubungan dengan mereka
+
+Sumber informasi:
+Wawancara dengan pihak internal dan external
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+
+30.
+Siapa yang termasuk kelompok utama pembeli dalam usaha pemohon?
+
+A.
+Pelanggan tetap dari lingkungan sekitar merupakan mayoritas pelanggan (> 75%)
+B.
+Pelanggan sementara/staf kantor di lingkungan sekitar merupakan mayoritas dari pelanggan
+C.
+Kelompok campuran untuk pelanggan baik dari yang penghuni tetap maupun sementara dari lingkungan sekitar
+
+Sumber informasi:
+Wawancara dengan pihak internal dan external
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+
+31.
+Apa tujuan dari pinjaman tersebut?
+
+A.
+Untuk ekspansi usaha contohnya untuk membeli toko baru atau renovasi usaha existing
+B.
+Untuk modal kerja contohnya untuk meningkatkan inventori toko eksisting
+C.
+Untuk renovasi usaha misalnya untuk usaha baru namun rusak dikarenakan bencana alam
+D.
+Untuk renovasi usaha misal toko yang sudah tua
+E.
+Untuk membuat usaha baru
+
+Sumber informasi:
+Wawancara dengan pihak internal dan external
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+
+32.
+Jika tempat usaha adalah sewa, apakah biaya sewa mengurangi pendapatan usahanya?
+
+A.
+Sewa bulanan < 20% dari pendapatan bulanan
+B.
+Sewa bulanan antara 20 - 50% dari pendapatan bulanan
+C.
+Sewa bulanan lebih dari 50% dari pendapatan bulanan
+D.
+Tidak Termasuk (tempat usaha milik sendiri)
+
+Sumber informasi:
+Wawancara dengan pihak internal dan external
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+
+33.
+Apakah tempat usaha memiliki lahan parkir yang layak?
+
+A.
+Lahan parkir layak
+B.
+Lahan parkir tidak layak
+C.
+Tidak terdapat lahan parkir
+
+Sumber informasi:
+Wawancara dengan pihak internal dan external
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+
+34.
+Berapa Jarak Agunan dari Kantor Cabang/Cabang Pembantu Terdekat ?
+
+A.
+< 25 km
+B.
+>= 25 km dan < 50 km
+C.
+>= 50 km dan < 100 km
+D.
+>= 100 km
+
+Sumber informasi:
+Wawancara dengan pihak internal dan external
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+
+35.
+Apakah seluruh transaksi (pemasukan atau pengeluaran) usaha dicatat melalui rekening perusahaan?
+
+A.
+Seluruh transaksi 100% tercatat pada rekening perusahaan.
+B.
+>= 50% tercatat di rekening perusahaan
+C.
+< 50% tercatat di rekening perusahaan
+
+Sumber informasi:
+Wawancara dengan pihak internal dan external
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+
+36.
+Apakah pemilik bisnis mempunyai rencana untuk masa depan? Jika ya, lalu apakah rencananya spesifik tentang ide tersebut?
+
+A.
+Pemohon memiliki rencana bisnis berdasarkan detail yang spesifik dan asumsi-asumsi yang beralasan
+B.
+Pemohon mempunyai rencana bisnis tapi berdasarkan asumsi optimis
+C.
+Pemilik bisnis memiliki rencana secara umum tapi belum terperinci (misal: pemohon berencana untuk membuka toko baru tapi belum pasti mengenai lokasi/investasi yang dibutuhkan)
+D.
+Pemohon tidak memiliki rencana konkrit
+
+Sumber informasi:
+Wawancara dengan pihak internal dan external
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+
+37.
+Berapa Jarak Usaha dari Kantor Cabang/Cabang Pembantu Terdekat ?
+
+A.
+< 25 km
+B.
+>= 25 km dan < 50 km
+C.
+>= 50 km dan < 100 km
+D.
+>= 100 km
+
+Sumber informasi:
+Wawancara dengan pihak internal dan external
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+
+38.
+Bagaimana penampilan tempat tinggal pemohon?
+
+A.
+Rumah terawat dengan baik. Rumah memiliki peralatan elektronik dasar untuk penggunaan sehari-hari seperti kulkas, TV, mesin cuci
+B.
+Rumah tidak memiliki perlengkapan rumah tangga dasar namun rumah terlihat bersih dan terawat dengan baik
+C.
+Rumah tidak memiliki perlengkapan dasar dan butuh untuk renovasi secepatnya
+D.
+Rumah sudah sangat buruk kondisinya (tidak ada furniture, jendela rusak, dll)
+
+Sumber informasi:
+Wawancara dengan pihak internal dan external
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+
+39.
+Apa saja sumber pemasukan dalam keluarga selain dari pemasukan usaha pemohon
+
+A.
+Pasangan memiliki usaha lain yang menghasilkan pemasukan yang lebih besar dibandingkan dengan pemasukan pemohon
+B.
+Pasanganmemiliki usaha lain yang menghasilkan 75%-100% pemasukan jika dibandingkan dengan pemasukan pemohon
+C.
+Pasangan memilki usaha lain yang menghasilkan 50%-75% pemasukan jika dibandingkan dengan pemasukan pemohon.
+D.
+Pasangan memiliki usaha lain yang menghasilkan <50% pemasukan jika dibandingkan dengan pemasukan pemohon
+E.
+Pasangan tidak memiliki sumber lain untuk pemasukan
+
+Sumber informasi:
+Wawancara dengan pihak internal dan external
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+
+40.
+Bagaimana keadaan lingkungan sekitar tempat tinggal?
+
+A.
+Tempat tinggal berada pada bunglow independen yang mewah
+B.
+Tempat tinggal berada di apartemen atau kondominium
+C.
+Tempat tinggal berada pada jalur besar dan berada pada jalan yang terdaftar
+D.
+Tempat tinggal berada pada jalur besar namun tidak terdaftar
+E.
+Tidak ada lingkungan kumuh di lingkungan sekitar namun tempat tinggal berada pada jalur yang sempit (gang)
+F.
+Lingkungan kumuh terletak 1 km dan/atau tempat tinggal berada pada jalur yang sempit (gang)
+
+Sumber informasi:
+Wawancara dengan pihak internal dan external
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+
+41.
+Apakah lokasi tempat usaha berada pada lokasi rawan banjir?
+
+A.
+Lokasi usaha tidak pernah terkena banjir
+B.
+Lokasi usaha jarang terkena banjir (maksimum sekali pada 5 tahun terakhir)
+C.
+Lokasi usaha kadang terkena banjir (sekali pada 2 - 3 tahun)
+D.
+Lokasi usaha pada daerah rawan banjir (berdampak ke lokasi usaha setiap tahun)
+
+Sumber informasi:
+Wawancara dengan pihak internal dan external
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+
+42.
+Bagaimana hubungan pemilik dengan Bank?
+
+A.
+Pemohon memilki rekening tabungan di Bank Sinarmas
+B.
+Pemohon memiliki pinjaman dengan jaminan dengan Bank Sinarmas
+C.
+Pemohon memiliki pinjaman tanpa jaminan dengan Bank Sinarmas
+D.
+Pemohon tidak memiliki hubungan apapun dengan Bank Sinarmas
+
+Sumber informasi:
+Wawancara dengan pihak internal dan external
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+
+43.
+Bagaimana tempat tinggal terlihat dari luar?
+
+A.
+Dinding tempat tinggal diplester dan dicat
+B.
+Dinding tempat tinggal dilapisi plaster namun tidak dicat
+C.
+Dinding tempat tinggal terbuat dari batu bata namun tidak diplester
+D.
+Tempat tinggal butuh direnovasi
+
+Sumber informasi:
+Wawancara dengan pihak internal dan external
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+
+Pertanyaan Spesifik Terkait Usaha
+
+Manufacture
+
+1.
+Berapa tingkat utilisasi kapasitas pabrik/fasilitas manufaktur? (dalam %)
+
+A.
+>= 0% dan <= 30%
+B.
+> 30% dan <= 50%
+C.
+> 50% dan <= 70%
+D.
+> 70% dan <= 90%
+E.
+> 90% dan <= 100%
+
+Sumber informasi:
+Wawancara dengan pihak internal dan external
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+
+2.
+Bagaimana kondisi mesin/peralatan di pabrik? Apakah mesin/peralatan masih berfungsi dengan baik?
+
+A.
+Peralatan berfungsi dengan baik
+B.
+Peralatan berfungsi dengan baik, tetapi kurang terawat
+C.
+Sebagian kecil peralatan tidak berfungsi dengan baik
+D.
+Sebagian besar peralatan tidak berfungsi dengan baik
+
+Sumber informasi:
+Wawancara dengan pihak internal dan external
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+
+3.
+Apakah perusahaan memiliki semua perizinan dan sertifikasi standar yang diperlukan untuk menjalankan usaha tersebut? (misalnya, upaya pengendalian pencemaran, surat izin usaha, dll.)
+
+A.
+Tidak, perusahaan tidak memerlukan perizinan/sertifikasi
+B.
+Ya, perusahaan memiliki semua perizinan/sertifikasi yang diperlukan
+C.
+Ya, tetapi perusahaan hanya memiliki sebagian dari perizinan/sertifikasi yang diperlukan
+D.
+Ya, namun tidak memiliki perizinan/sertifikasi apa pun
+
+Sumber informasi:
+Wawancara dengan pihak internal dan external
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+
+4.
+Apakah perusahaan memiliki fasilitas cadangan listrik yang sesuai dengan kebutuhan pabrik?
+
+A.
+Ya
+B.
+Tidak
+
+Sumber informasi:
+Wawancara dengan pihak internal dan external
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+
+5.
+Berdasarkan hasil kunjungan lapangan, apakah kondisi operasional perusahaan telah memenuhi standar?
+
+A.
+Memuaskan pada seluruh 5 aspek (proses produksi, inventory, infrastruktur, asuransi, dan utilisasi kapasitas)
+B.
+Kurang memuaskan pada 1 aspek, terdapat temuan yang bersifat minor dan dapat diperbaiki dengan mudah
+C.
+Kurang memuaskan pada 2–3 aspek, terdapat temuan yang membutuhkan tindak lanjut
+D.
+Kurang memuaskan pada 4–5 aspek, kondisi pabrik/fasilitas produksi sangat mengkhawatirkan; tidak memenuhi standar
+
+Sumber informasi:
+Wawancara dengan pihak internal dan external
+
+Jawaban*
+Pilih jawaban
+Catatan*
+0/10000
+2/11 selesai
+Kirim
+Copyright © 2026 PT Bank Sinarmas Tbk. All rights reserved.

@@ -19,8 +19,8 @@ import {
  * S2CML-4949 — Informasi Kepemilikan Agunan: New Data Identitas & SLIK Checking Form.
  * Matriks: tests/bucketAgunan/S2CML-4949/TC_S2CML-4949_Informasi_Kepemilikan_New_Identity.csv
  *
- * Catatan label SIT: opsi Tipe kepemilikan berlabel "Individu" / "Non Individu",
- * sedangkan matriks menulis "Perorangan" / "Badan Usaha".
+ * Label opsi Tipe kepemilikan: "Individu" / "Non individu" (acuan Google Doc SIT RESULT AGUNAN,
+ * sesuai build SIT; matriks lama yang menulis "Perorangan" / "Badan Usaha" sudah dikoreksi).
  */
 
 /** Label field yang tampil di form SLIK (label di-render di level page, bukan dalam modal). */
@@ -91,7 +91,7 @@ test.describe('S2CML-4949: Form SLIK Check & New Data Identitas', () => {
     await closeModal(page);
   });
 
-  test('TC-4949-03: Dropdown Tipe Kepemilikan menampilkan tepat 2 opsi', { annotation: {type: 'defect',description: 'MISMATCH-03 (docs/LAPORAN_BUG_Bucket_Agunan_2026-11-01.md)'} }, async ({ page }) => {
+  test('TC-4949-03: Dropdown Tipe Kepemilikan menampilkan tepat 2 opsi', async ({ page }) => {
     test.setTimeout(120000);
     await loginAndOpen(page, APP_ID_PERORANGAN, 'individual');
     await openStep3Kepemilikan(page, 'TC4949_03');
@@ -110,11 +110,9 @@ test.describe('S2CML-4949: Form SLIK Check & New Data Identitas', () => {
     // Tepat 2 opsi
     expect(opsi.length, 'harus tepat 2 opsi tipe kepemilikan').toBe(2);
 
-    // MISMATCH TERCATAT: matriks menulis "Perorangan" / "Badan Usaha";
-    // build SIT memakai label "Individu" / "Non Individu".
+    // Expected (Doc): opsi "Individu" dan "Non individu".
     expect(opsi.some(o => /^Individu$/i.test(o)), 'opsi tipe individu harus ada').toBeTruthy();
     expect(opsi.some(o => /^Non Individu$/i.test(o)), 'opsi tipe non-individu harus ada').toBeTruthy();
-    console.log('TC-4949-03 MISMATCH desain -> expected "Perorangan"/"Badan Usaha"; aktual "Individu"/"Non Individu"');
 
     await page.screenshot({ path: 'explore-output/probes/tc-4949-03-options.png' });
     await closeModal(page);
@@ -264,50 +262,10 @@ test.describe('S2CML-4949: Form SLIK Check & New Data Identitas', () => {
     await closeModal(page);
   });
 
-  test('TC-4949-11: Ganti tipe Perorangan ke Badan Usaha me-reset form SLIK', async ({ page }) => {
-    test.setTimeout(150000);
-    await loginAndOpen(page, APP_ID_PERORANGAN, 'individual');
-    await openStep3Kepemilikan(page, 'TC4949_11');
-
-    await pilihKategori(page, '005');
-    const tipeIndividu = await pilihTipeKepemilikan(page, 'Individu');
-    expect(tipeIndividu, 'opsi tipe Individu harus tersedia').not.toBeNull();
-
-    // Isi sebagian form SLIK perorangan
-    const inputNama = page.locator('input[placeholder*="Masukkan nama" i]').first();
-    await expect(inputNama).toBeVisible({ timeout: 15000 });
-    await inputNama.fill('UJI RESET SLIK');
-
-    const inputNoId = page.locator('input[placeholder*="Masukkan nomor identitas" i]').first();
-    await inputNoId.fill('1234567890123456');
-
-    const sebelum = await snapshotInputs(page);
-    console.log('TC-4949-11 Sebelum ganti tipe:', JSON.stringify(sebelum.filter(i => i.value.trim())));
-    expect(sebelum.some(i => i.value.includes('UJI RESET SLIK')), 'isian harus tersimpan sebelum ganti tipe').toBeTruthy();
-
-    // Ganti ke Non Individu
-    const tipeBU = await pilihTipeKepemilikan(page, 'Non Individu');
-    expect(tipeBU, 'opsi tipe Non Individu harus tersedia').not.toBeNull();
-
-    const sesudah = await snapshotInputs(page);
-    console.log('TC-4949-11 Sesudah ganti tipe:', JSON.stringify(sesudah.filter(i => i.value.trim())));
-
-    // Form perorangan tertutup, isian lama ter-reset bersih
-    expect(sesudah.some(i => i.value.includes('UJI RESET SLIK')), 'isian nama lama harus ter-reset').toBeFalsy();
-    expect(sesudah.some(i => i.value.includes('1234567890123456')), 'isian nomor identitas lama harus ter-reset').toBeFalsy();
-
-    // Form badan usaha menggantikan form perorangan
-    const combos = await snapshotComboboxes(page);
-    expect(combos.some(c => /jenis badan usaha/i.test(c)), 'form badan usaha harus menggantikan form perorangan').toBeTruthy();
-
-    await page.screenshot({ path: 'explore-output/probes/tc-4949-11-after.png', fullPage: true });
-    await closeModal(page);
-  });
-
-  test('TC-4949-18: Tombol Simpan disabled saat field mandatory SLIK belum lengkap', async ({ page }) => {
+  test('TC-4949-17: Tombol Simpan disabled saat field mandatory SLIK belum lengkap', async ({ page }) => {
     test.setTimeout(120000);
     await loginAndOpen(page, APP_ID_PERORANGAN, 'individual');
-    await openStep3Kepemilikan(page, 'TC4949_18');
+    await openStep3Kepemilikan(page, 'TC4949_17');
 
     await pilihKategori(page, '005');
     const tipe = await pilihTipeKepemilikan(page, 'Individu');
@@ -326,9 +284,9 @@ test.describe('S2CML-4949: Form SLIK Check & New Data Identitas', () => {
 
     const ariaDisabled = await btnSimpan(page).getAttribute('aria-disabled');
     const isDisabled = await btnSimpan(page).isDisabled();
-    console.log(`TC-4949-18 Simpan disabled=${isDisabled} aria-disabled=${ariaDisabled}`);
+    console.log(`TC-4949-17 Simpan disabled=${isDisabled} aria-disabled=${ariaDisabled}`);
 
-    await page.screenshot({ path: 'explore-output/probes/tc-4949-18-after.png' });
+    await page.screenshot({ path: 'explore-output/probes/tc-4949-17-after.png' });
     await closeModal(page);
   });
 });

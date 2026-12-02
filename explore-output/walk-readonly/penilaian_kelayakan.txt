@@ -1,0 +1,119 @@
+John Doe AO5
+Senior Financing Sales Officer (005 - KCP Cempaka Mas-JKT)
+JD
+Ganti kata sandi
+Keluar
+Pengajuan kredit
+Buat pengajuan kredit
+Buat pengajuan kredit
+Riwayat
+Identitas dan Pengecekan
+Struktur Kredit
+Data Usaha
+Penilaian Kelayakan
+Agunan
+Analisa Keuangan
+Legal, Risk, & Compliance
+Dokumen
+Covenant & TBO
+Penyimpangan & Pihak Terkait
+Catatan Anda
+Knock-out criteria
+Lengkap
+General eligibility criteria
+Belum Lengkap
+QCA
+Belum Lengkap
+Knock-out criteria
+
+Lihat hasil knock-out criteria di menu Prospek sebagai referensi
+
+Lolos atau tidaknya kriteria akan terisi secara otomatis berdasarkan informasi dari Sumber Informasi
+
+Pernyataan
+Overall Result
+Pass
+No
+	
+Kriteria
+	
+Sumber Informasi
+	
+Pass/fail
+
+
+1
+	
+Usaha Debitur tidak bergerak di bidang usaha yang termasuk dalam kategori pekerjaan/usaha yang tidak dapat dibiayai
+	
+Debtor information
+	
+Pass
+
+
+2
+	
+Debitur tidak masuk dalam Negative Database BSIM (DHN & DHIB)
+	
+hasil DHN DHIB
+	
+Pass
+
+
+3
+	
+Lama usaha >2 tahun (sesuai izin usaha) atau Calon Debitur memiliki pengalaman >2 tahun di industri terkait
+	
+Debtor information
+	
+Pass
+
+
+4
+	
+Usia minimum debitur ialah 21 tahun (atau 18 jika sudah menikah), maksimum 70 tahun pada saat tanggal jatuh tempo
+	
+Debtor information
+	
+Pass
+
+
+5
+	
+Hasil SLIK/IDeb dengan kolektibilitas 2 memiliki maximum outstanding sebesar IDR 1,500,000,- dan dilunaskan sebelum penandatanganan
+	
+SLIK
+	
+Pass
+
+
+6
+	
+Kondisi kolektibilitas 3, 4, 5, dan hapus buku/hapus tagih tidak diperbolehkan
+	
+SLIK
+	
+Pass
+
+
+7
+	
+Kondisi restrukturisasi diperbolehkan selama fasilitas yang direstruktur tersebut 12 bulan terakhir telah lancar atau lunas
+	
+SLIK
+	
+Pass
+
+
+8
+	
+Histori kolektibilitas 3 (tiga), 4 (empat), 5 (lima) dan hapus buku serta hapus tagih tidak diperbolehkan kecuali 12 bulan terakhir telah lancar atau lunas
+	
+SLIK
+	
+Pass
+General eligibility criteria
+QCA
+2/11 selesai
+Kirim
+Copyright © 2026 PT Bank Sinarmas Tbk. All rights reserved.

@@ -1,0 +1,83 @@
+John Doe AO5
+Senior Financing Sales Officer (005 - KCP Cempaka Mas-JKT)
+JD
+Ganti kata sandi
+Keluar
+Pengajuan kredit
+Buat pengajuan kredit
+Buat pengajuan kredit
+Riwayat
+Identitas dan Pengecekan
+Struktur Kredit
+Penilaian Kelayakan
+Data Usaha
+Agunan
+Analisa Keuangan
+Legal, Risk, & Compliance
+Dokumen
+Covenant & TBO
+Penyimpangan & Pihak Terkait
+Catatan Anda
+Informasi badan usaha
+Belum lengkap
+Aspek usaha
+Belum Lengkap
+Trade checking
+Belum Lengkap
+Site visit report & QC
+Belum lengkap
+Informasi Badan Usaha
+Usaha 1
+Informasi bentuk usaha
+Bentuk Usaha*
+Pilih bentuk usaha
+Legalitas Usaha
+Nomor Izin Berusaha (NIB)*
+Ada Izin Lainnya?*
+Ya
+Tidak
+Data usaha
+Nama usaha*
+Nama PIC*
+Kategori usaha*
+Pilih kategori usaha
+Jenis tempat usaha*
+Toko
+Bidang usaha*
+PERBANKAN
+Segmen usaha*
+Pilih segmen usaha
+Sektor ekonomi*
+Pilih sektor ekonomi
+Modal usaha per bulan*
+Rp
+Omset usaha per bulan*
+Rp
+Tanggal mulai usaha*
+Lama usaha*
+bulan
+Jumlah pekerja*
+Kepemilikan usaha*
+Milik Sendiri
+Apakah lokasi usaha tetap?*
+Ya
+Tidak
+Apakah status usaha sewa?*
+Ya
+Tidak
+Kondisi tempat usaha*
+Lokasi usaha terlihat bagus, cat dan plesternya bagus
+Akses tempat usaha*
+Lokasi usaha dapat mudah diakses menggunakan transportasi umum
+Tempat usaha memiliki parkir?*
+Ya
+Tidak
+Jumlah supplier*
+Lama hubungan dengan supplier*
+bulan
+Aspek Usaha
+Trade checking
+Site visit report & QC
+2/11 selesai
+Kirim
+Copyright © 2026 PT Bank Sinarmas Tbk. All rights reserved.

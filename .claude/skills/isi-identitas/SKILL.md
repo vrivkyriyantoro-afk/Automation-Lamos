@@ -11,7 +11,7 @@ Skill ini MENULIS data ke SIT. Pemanggilan oleh user = izin mengisi data dummy u
 
 ## 0. Siapkan
 1. Ambil App ID dari argumen (26 karakter setelah `/credit-application/`). Tanpa App ID: tanya user.
-2. Baca `docs/buckets/identitas.md` (rule form, gate, gotcha) dan bagian IDENTITAS di `docs/GREEN_FLOWS.md`.
+2. Baca `docs/buckets/identitas.md` (rule form, gate, gotcha) dan `docs/flows/identitas.md`.
 3. Semua perintah dari root repo, PowerShell, **selalu `--headed`** supaya user melihat browser. Jangan jalankan dua run SIT paralel. Run >2 menit: `run_in_background`.
 4. Jangan cetak isi `.env`; kredensial dari `LAMOS_USERNAME`/`LAMOS_PASSWORD`.
 
@@ -42,7 +42,7 @@ Jalankan ulang langkah 1 tanpa `SKIP_PENJAMIN` (idempotent, hanya baca + isi yan
 - Bila spec gagal dua kali dengan penyebab sama: **berhenti dan lapor**, jangan mengulang tanpa henti.
 
 ## 5. Catat
-Setelah run passed baru, panggil agen `qa-step-mapper` untuk mencatat flow (App ID, tanggal, spec) di `docs/GREEN_FLOWS.md` dan `docs/buckets/identitas.md`, lalu tambahkan entri di `PROJECT_HISTORY.md`.
+Setelah run passed baru, panggil agen `qa-step-mapper` untuk mencatat flow (App ID, tanggal, spec) di `docs/flows/identitas.md` dan `docs/buckets/identitas.md`, lalu tambahkan entri di `PROJECT_HISTORY.md`.
 
 ## Gotcha ringkas
 - Login SSO flake (>60 dtk): ulangi sekali.

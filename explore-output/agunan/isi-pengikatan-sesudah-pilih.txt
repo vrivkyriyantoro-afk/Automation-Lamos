@@ -1,0 +1,99 @@
+John Doe AO5
+Senior Financing Sales Officer (005 - KCP Cempaka Mas-JKT)
+JD
+Ganti kata sandi
+Keluar
+Pengajuan kredit
+Buat pengajuan kredit
+Buat pengajuan kredit
+Riwayat
+Identitas dan Pengecekan
+Struktur Kredit
+Data Usaha
+Penilaian Kelayakan
+Agunan
+Analisa Keuangan
+Legal, Risk, & Compliance
+Dokumen
+Covenant & TBO
+Penyimpangan & Pihak Terkait
+Catatan Anda
+Data Agunan
+Lengkap
+Pengikatan agunan ke fasilitas
+Belum Lengkap
+
+Ada fasilitas yang belum dijamin penuh. Anda dapat melanjutkan pengajuan dengan mengisi penyimpangan atau melengkapi pengikatan agunan ke fasilitas sekarang.
+
+Data agunan
+Pengikatan agunan ke fasilitas
+Ringkasan
+
+Total nilai appraisal yang dapat diagunkan
+
+Rp 1.840.000.000
+
+Total plafond
+
+Rp 500.000.000
+
+Daftar produk kredit (1)
+Belum dijamin
+Produk : SME Umum
+
+TL • Total plafond: Rp 500.000.000 • Nilai agunan yang dapat digunakan: Rp 0
+
+Pengikatan agunan untuk fasilitas kredit
+Tambah agunan
+SME Umum - TL
+
+Pengajuan Baru • Plafond: Rp 500.000.000 • 36 bulan • Nilai agunan yang dapat diagunkan: Rp 0
+
+3/11 selesai
+Kirim
+Copyright © 2026 PT Bank Sinarmas Tbk. All rights reserved.
+Pilih agunan
+Agunan terpilih
+AN02010301 - Rumah
+
+28812
+
+Pemilik agunan
+Nilai lengkap agunan
+Nilai appraisal yang dapat diagunkan
+Rp 930.000.000
+Dari total nilai appraisal
+Rp 930.000.000
+Nilai prediksi agunan yang dapat diagunkan
+Rp 900.000.000
+Nilai prediksi
+Rp 900.000.000
+Konfigurasi distribusi nilai agunan
+Konfigurasi distribusi nilai agunan ke fasilitas kredit
+Fasilitas kredit
+	
+Persentase dijamin
+	
+Nilai agunan yang dapat digunakan
+	
+Nilai Agunan yang diikat ke Fasilitas (Pelaporan BI)
+	
+Pengaruh arus kas
+
+
+
+SME Umum - TL
+
+Pengajuan Baru • Rp 500.000.000
+
+	
+100,00%
+	
+Rp 930.000.000
+	
+Rp
+	
+Pengaruh arus kas untuk SME Umum - TL
+Pilih
+Kembali
+Simpan

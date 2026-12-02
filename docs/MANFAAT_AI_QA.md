@@ -23,12 +23,12 @@ Data kuantitatif dihitung dari repo `Automation-Lamos` dan riwayat kerja proyek 
 
 | Story | Topik | Jumlah TC |
 |---|---|---:|
-| S2CML-4889 | Bucket Agunan (reuse agunan CLS) | 19 |
+| S2CML-4889 | Bucket Agunan (reuse agunan CLS) | 18 |
 | S2CML-4890 | Add Agunan Part 2 | 25 |
 | S2CML-4941 | Edit Agunan Existing | 12 |
 | S2CML-4948 | Informasi Kepemilikan | 20 |
 | S2CML-4949 | Informasi Kepemilikan, identitas baru | 20 |
-| S2CML-5419 | Detailing Informasi Umum | 21 |
+| S2CML-5419 | Detailing Informasi Umum | 20 |
 | S2CML-5420 | Data Tambahan Agunan | 16 |
 | S2CML-5445 | Data Tambahan Cash Collateral | 14 |
 | S2CML-6020 | Load Latest Data Agunan | 6 |

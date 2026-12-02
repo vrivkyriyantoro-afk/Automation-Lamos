@@ -868,6 +868,20 @@ headers = [
 ]
 
 # 1. CSV (UTF-8 with BOM for Excel)
+# Sinkron Google Doc "SIT RESULT AGUNAN" tab S2CML-4948 (2026-11-30): Doc dipakai sebagai acuan final.
+# Cadangan versi sebelumnya: fixtures/sources/backups/tc-sebelum-sinkron-doc-2026-11-30/
+_DOC_SYNC = {
+    'TC-4948-01': {'title': 'Validasi Opsi Dropdown Debitur Perorangan dan Badan Usaha:', 'expected': 'Sample 1 : Debitur Adalah Perorangan yang belum memiliki fasilitas aktif di bank Sinarmas dan Belum Menikah dan Memiliki Penjamin\nSample 2 : Debitur Adalah Badan Usaha yang sudah memiliki fasilitas aktif di Bank Sinarmas dan Memiliki Penjamin'},
+    'TC-4948-02': {'title': 'Validasi system will give notif message that entity is not available', 'expected': 'Kategori Kepemilikan is :\nPasangan Debitur\nPenjamin (PG)\nPasangan Penjamin\nPengurus Perusahaan\nPemilik Perusahaan'},
+    'TC-4948-03': {'title': 'Validasi Kategori Kepemilikan Agunan', 'expected': 'Calon debitur perorangan:\nCalon debitur badan usaha:'},
+    'TC-4948-04': {'title': 'Validasi Kategori Kepemilikan Agunan Pada saat dipilih adalah Pasangan Debitur atau Pasangan Calon Debitur', 'expected': 'Pasangan calon debitur:\nPasangan debitur:'},
+    'TC-4948-05': {'title': 'Validasi  Kategori Kepemilikan Agunan Pada saat dipilih adalah Pengurus Perusahaan, atau Pemilik Perusahaan', 'expected': 'Default state:\nDropdown pengurus perusahaan:\nAfter choose name:'},
+    'TC-4948-06': {'title': 'Validasi Kategori Kepemilikan Agunan Pada saat dipilih adalah Penjamin (PG) atau Pasangan Penjamin', 'expected': 'IF kategori kepemilikan == Penjamin:\nDefault state:\nShow list penjamin:\nPenjamin selected:\nIF kategori kepemilikan == Pasangan Penjamin:\nDefault state:\nList pasangan penjamin (disebutkan juga pasangan dari siapa):\nPasangan penjamin selected:'},
+}
+for _t in test_cases:
+    if _t['id'] in _DOC_SYNC:
+        _t.update(_DOC_SYNC[_t['id']])
+
 csv_path = os.path.join('tests', 'bucketAgunan', 'S2CML-4948', 'TC_S2CML-4948_Informasi_Kepemilikan.csv')
 with open(csv_path, 'w', encoding='utf-8-sig', newline='') as f:
     writer = csv.writer(f)

@@ -1,0 +1,20 @@
+{
+  "usahaArray.0.bentukUsaha": [
+    "Badan Usaha",
+    "Perseorangan"
+  ],
+  "usahaArray.0.dataUsaha.0.kategori": [
+    "Service",
+    "Service (Hotel)",
+    "Construction",
+    "Lainnya",
+    "Manufacturing",
+    "Trading"
+  ],
+  "usahaArray.0.dataUsaha.0.segmen": [
+    "(gagal: TimeoutError: locator.click: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting)"
+  ],
+  "usahaArray.0.dataUsaha.0.sektorEkonomi": [
+    "(gagal: TimeoutError: locator.click: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting)"
+  ]
+}

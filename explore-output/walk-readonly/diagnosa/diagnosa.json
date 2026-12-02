@@ -1,0 +1,22 @@
+{
+  "jenisProdukInfo": {
+    "id": "jenisProduk-_r_3_",
+    "disabled": "false",
+    "expanded": "false",
+    "visible": true
+  },
+  "listboxes": [
+    {
+      "id": "jenisProduk-_r_3_-listbox",
+      "testid": "dropdownsearch-content",
+      "html": "<div id=\"jenisProduk-_r_3_-listbox\" role=\"listbox\" data-side=\"bottom\" data-testid=\"dropdownsearch-content\" class=\"mt-1 rounded border border-neutral-200 bg-white shadow-md\" style=\"width: 337px;\"><ul class=\"max-h-64 overflow-y-auto overscroll-contain text-sm\" style=\"max-height: 256px;\"><li class=\"\"><button type=\"button\" class=\"flex w-full items-center px-4 py-3 text-left cursor-pointer hover:bg-neutral-100/70\"><span class=\"flex flex-col gap-0.5\"><span>Fast Moving</span></span></button></li><li class=\"\"><button type=\"button\" class=\"flex w-full items-center px-4 py-3 text-left cursor-pointer hover:bg-neutral-100/70\"><span class=\"flex flex-col gap-0.5\"><span>Slow Moving</span></span></button></l"
+    }
+  ],
+  "tradeSidebar": "Belum lengkap",
+  "tradeLabels": [
+    "Informasi Badan Usaha",
+    "Aspek Usaha",
+    "Trade checking",
+    "Site visit report & QC"
+  ]
+}

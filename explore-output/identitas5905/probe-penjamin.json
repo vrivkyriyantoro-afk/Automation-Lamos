@@ -1,0 +1,532 @@
+{
+ "text": "John Doe AO5\nSenior Financing Sales Officer\n•\n•\nCreator_leads\nJA\nPengajuan kredit\nBuat pengajuan kredit\nBuat pengajuan kredit\nRiwayat\nIdentitas dan Pengecekan\nStruktur Kredit\nData Usaha\nPenilaian Kelayakan\nAgunan\nAnalisa Keuangan\nLegal, Risk, & Compliance\nDokumen\nCovenant & TBO\nPenyimpangan & Pihak Terkait\nCatatan Anda\n1\nIdentitas\nData pribadi\nLengkap\nData pribadi tambahan\nLengkap\nLokasi & kondisi tempat tinggal\nLengkap\nData pekerjaan & keuangan\nLengkap\nData pribadi pasangan\nLengkap\nData pekerjaan pasangan\nLengkap\nData kontak darurat\nLengkap\nData penjamin\nLengkap\nReferensi\nSudah diisi (opsional)\nLBU\nLengkap\n2\nPengecekan\nPengecekan Dukcapil\nLengkap\nPengecekan DHN DHIB\nLengkap\nPengecekan SLIK\nLengkap\nData pribadi\nData pribadi tambahan\nLokasi & kondisi tempat tinggal\nData pekerjaan & Keuangan\nData pribadi pasangan\nData pekerjaan pasangan\nData kontak darurat\nData Penjamin\nDebitur memiliki penjamin?*\nYa\nTidak\nList penjamin\nPenjamin 1\nTipe penjamin*\nPersonal Guarantee\nData pribadi penjamin\nKewarganegaraan*\nWNI\nWNA\nNomor KTP*\nNama lengkap*\nJenis kelamin*\nLaki-Laki\nTempat & tanggal lahir*\nStatus perkawinan*\nMenikah\nNama gadis ibu kandung*\nNPWP*\nNomor HP*\nAlamat sesuai KTP\nAlamat*\nRT / RW*\nProvinsi*\nDKI Jakarta\nKota/kabupaten*\nJakarta Pusat, Wil. Kota\nKecamatan*\nTanah Abang\nKelurahan*\nKebon Kacang\nKode pos*\nAlamat tempat tinggal saat ini\nSama dengan alamat sesuai KTP\nNegara*\nIndonesia\nLuar Indonesia\nAlamat*\nRT / RW*\nProvinsi*\nDKI Jakarta\nKota/kabupaten*\nJakarta Pusat, Wil. Kota\nKecamatan*\nTanah Abang\nKelurahan*\nKebon Kacang\nKode pos*\nDokumen terkait identitas\nFoto KTP*\nKlik untuk memilih file\nFormat file berupa PNG, JPG, JPEG, atau PDF dengan ukuran maksimum 50 MB.\nFiles\ndummy-identitas.pdf\n199 Bytes\nData pasangan penjamin\nKewarganegaraan*\nWNI\nWNA\nNomor KTP*\nNama lengkap*\nTempat & tanggal lahir*\nNama gadis ibu kandung*\nNPWP*\nNomor HP*\nAlamat tempat tinggal saat ini\nSama dengan alamat tempat tinggal penjamin saat ini\nNegara*\nIndonesia\nLuar Indonesia\nAlamat*\nRT / RW*\nProvinsi*\nDKI Jakarta\nKota/kabupaten*\nJakarta Pusat, Wil. Kota\nKecamatan*\nTanah Abang\nKelurahan*\nKebon Kacang\nKode pos*\nDokumen terkait identitas\nFoto KTP*\nKlik untuk memilih file\nFormat file berupa PNG, JPG, JPEG, atau PDF dengan ukuran maksimum 50 MB.\nFiles\ndummy-identitas.pdf\n199 Bytes\nPenjamin 2\nTipe penjamin*\nPersonal Guarantee\nData pribadi penjamin\nKewarganegaraan*\nWNI\nWNA\nNomor KTP*\nNama lengkap*\nJenis kelamin*\nPerempuan\nTempat & tanggal lahir*\nStatus perkawinan*\nMenikah\nNama gadis ibu kandung*\nNPWP*\nNomor HP*\nAlamat sesuai KTP\nAlamat*\nRT / RW*\nProvinsi*\nDKI Jakarta\nKota/kabupaten*\nJakarta Pusat, Wil. Kota\nKecamatan*\nTanah Abang\nKelurahan*\nKebon Kacang\nKode pos*\nAlamat tempat tinggal saat ini\nSama dengan alamat sesuai KTP\nNegara*\nIndonesia\nLuar Indonesia\nAlamat*\nRT / RW*\nProvinsi*\nDKI Jakarta\nKota/kabupaten*\nJakarta Pusat, Wil. Kota\nKecamatan*\nTanah Abang\nKelurahan*\nKebon Kacang\nKode pos*\nDokumen terkait identitas\nFoto KTP*\nKlik untuk memilih file\nFormat file berupa PNG, JPG, JPEG, atau PDF dengan ukuran maksimum 50 MB.\nFiles\ndummy-identitas.pdf\n199 Bytes\nData pasangan penjamin\nKewarganegaraan*\nWNI\nWNA\nNomor KTP*\nNama lengkap*\nTempat & tanggal lahir*\nNama gadis ibu kandung*\nNPWP*\nNomor HP*\nAlamat tempat tinggal saat ini\nSama dengan alamat tempat tinggal penjamin saat ini\nNegara*\nIndonesia\nLuar Indonesia\nAlamat*\nRT / RW*\nProvinsi*\nDKI Jakarta\nKota/kabupaten*\nJakarta Pusat, Wil. Kota\nKecamatan*\nTanah Abang\nKelurahan*\nKebon Kacang\nKode pos*\nDokumen terkait identitas\nFoto KTP*\nKlik untuk memilih file\nFormat file berupa PNG, JPG, JPEG, atau PDF dengan ukuran maksimum 50 MB.\nFiles\ndummy-identitas.pdf\n199 Bytes\nPenjamin 3\nTipe penjamin*\nCorporate Guarantee\nNama perusahaan*\nNPWP*\nAkta pendirian*\nTanggal akta pendirian*\nAkta pendirian perubahan terakhir*\nTanggal akta pendirian perubahan terakhir*\nNomor izin berusaha (NIB)*\nAlamat perusahaan\nAlamat*\nRT / RW*\nProvinsi*\nDKI Jakarta\nKota/kabupaten*\nJakarta Pusat, Wil. Kota\nKecamatan*\nTanah Abang\nKelurahan*\nKebon Kacang\nKode pos*\nDokumen terkait identitas\nFoto NPWP*\nKlik untuk memilih file\nFormat file berupa PNG, JPG, JPEG, atau PDF dengan ukuran maksimum 50 MB.\nFiles\ndummy-identitas.pdf\n199 Bytes\nData pengurus dan pemegang saham\nDaftar nama\nPengurus/Pemegang Saham\nTipe organ badan usaha\n\t\nOrgan badan usaha\n\t\nNama\n\t\nTindakan\n\n\nPerseorangan\n\t\nPemegang Saham\n\t\nPIPIT NILA WARDANI\n\t\n\n\nBadan Usaha\n\t\nPemegang Saham\n\t\nCV Makmur Abadi\n\t\n1\n2\nPenjamin\nReferensi\nLBU\nLanjutkan\n4/11 selesai\nKirim",
+ "inputs": [
+  {
+   "n": "",
+   "v": "true",
+   "d": true
+  },
+  {
+   "n": "",
+   "v": "false",
+   "d": true
+  },
+  {
+   "n": "personalGuarantee.nationality",
+   "v": "2",
+   "d": true
+  },
+  {
+   "n": "personalGuarantee.nationality",
+   "v": "1",
+   "d": true
+  },
+  {
+   "n": "personalGuarantee.wni.identityNumber",
+   "v": "3373041608960002",
+   "d": true
+  },
+  {
+   "n": "personalGuarantee.name",
+   "v": "TEGAR JATI WICAKSONO",
+   "d": false
+  },
+  {
+   "n": "personalGuarantee.placeOfBirth",
+   "v": "JAKARTA",
+   "d": false
+  },
+  {
+   "n": "personalGuarantee.dateOfBirth",
+   "v": "16 Aug 1996",
+   "d": false
+  },
+  {
+   "n": "personalGuarantee.wni.motherMaidenName",
+   "v": "YUNIARTI KURNIANDARI",
+   "d": false
+  },
+  {
+   "n": "personalGuarantee.npwp",
+   "v": "3373041608960002",
+   "d": false
+  },
+  {
+   "n": "personalGuarantee.phoneNumber",
+   "v": "081327595772",
+   "d": false
+  },
+  {
+   "n": "personalGuarantee.identityAddress.indonesia.address",
+   "v": "Jl. Kebon Kacang Raya No. 10",
+   "d": false
+  },
+  {
+   "n": "personalGuarantee.identityAddress.indonesia.rt",
+   "v": "003",
+   "d": false
+  },
+  {
+   "n": "personalGuarantee.identityAddress.indonesia.rw",
+   "v": "004",
+   "d": false
+  },
+  {
+   "n": "personalGuarantee.identityAddress.indonesia.postalCode",
+   "v": "10240",
+   "d": false
+  },
+  {
+   "n": "",
+   "v": "on",
+   "d": false
+  },
+  {
+   "n": "personalGuarantee.domicileAddress.country",
+   "v": "1",
+   "d": false
+  },
+  {
+   "n": "personalGuarantee.domicileAddress.country",
+   "v": "2",
+   "d": false
+  },
+  {
+   "n": "personalGuarantee.domicileAddress.indonesia.address",
+   "v": "Jl. Kebon Kacang Raya No. 10",
+   "d": true
+  },
+  {
+   "n": "personalGuarantee.domicileAddress.indonesia.rt",
+   "v": "003",
+   "d": true
+  },
+  {
+   "n": "personalGuarantee.domicileAddress.indonesia.rw",
+   "v": "004",
+   "d": true
+  },
+  {
+   "n": "personalGuarantee.domicileAddress.indonesia.postalCode",
+   "v": "10240",
+   "d": true
+  },
+  {
+   "n": "",
+   "v": "",
+   "d": false
+  },
+  {
+   "n": "personalGuarantee.spouse.nationality",
+   "v": "2",
+   "d": true
+  },
+  {
+   "n": "personalGuarantee.spouse.nationality",
+   "v": "1",
+   "d": true
+  },
+  {
+   "n": "personalGuarantee.spouse.wni.identityNumber",
+   "v": "3211146311760006",
+   "d": true
+  },
+  {
+   "n": "personalGuarantee.spouse.name",
+   "v": "NENDEN NUGRAHA",
+   "d": false
+  },
+  {
+   "n": "personalGuarantee.spouse.placeOfBirth",
+   "v": "JAKARTA",
+   "d": false
+  },
+  {
+   "n": "personalGuarantee.spouse.dateOfBirth",
+   "v": "23 Nov 1975",
+   "d": false
+  },
+  {
+   "n": "personalGuarantee.spouse.wni.motherMaidenName",
+   "v": "OMAH ROHMAH",
+   "d": false
+  },
+  {
+   "n": "personalGuarantee.spouse.npwp",
+   "v": "3211146311760006",
+   "d": false
+  },
+  {
+   "n": "personalGuarantee.spouse.phoneNumber",
+   "v": "081327595785",
+   "d": false
+  },
+  {
+   "n": "",
+   "v": "on",
+   "d": false
+  },
+  {
+   "n": "personalGuarantee.spouse.domicileAddress.country",
+   "v": "1",
+   "d": true
+  },
+  {
+   "n": "personalGuarantee.spouse.domicileAddress.country",
+   "v": "2",
+   "d": true
+  },
+  {
+   "n": "personalGuarantee.spouse.domicileAddress.indonesia.address",
+   "v": "Jl. Kebon Kacang Raya No. 10",
+   "d": true
+  },
+  {
+   "n": "personalGuarantee.spouse.domicileAddress.indonesia.rt",
+   "v": "003",
+   "d": true
+  },
+  {
+   "n": "personalGuarantee.spouse.domicileAddress.indonesia.rw",
+   "v": "004",
+   "d": true
+  },
+  {
+   "n": "personalGuarantee.spouse.domicileAddress.indonesia.postalCode",
+   "v": "10240",
+   "d": true
+  },
+  {
+   "n": "",
+   "v": "",
+   "d": false
+  },
+  {
+   "n": "personalGuarantee.nationality",
+   "v": "2",
+   "d": true
+  },
+  {
+   "n": "personalGuarantee.nationality",
+   "v": "1",
+   "d": true
+  },
+  {
+   "n": "personalGuarantee.wni.identityNumber",
+   "v": "3205335802980003",
+   "d": true
+  },
+  {
+   "n": "personalGuarantee.name",
+   "v": "ERIN",
+   "d": false
+  },
+  {
+   "n": "personalGuarantee.placeOfBirth",
+   "v": "JAKARTA",
+   "d": false
+  },
+  {
+   "n": "personalGuarantee.dateOfBirth",
+   "v": "26 Dec 1997",
+   "d": false
+  },
+  {
+   "n": "personalGuarantee.wni.motherMaidenName",
+   "v": "IMAS",
+   "d": false
+  },
+  {
+   "n": "personalGuarantee.npwp",
+   "v": "3205335802980003",
+   "d": false
+  },
+  {
+   "n": "personalGuarantee.phoneNumber",
+   "v": "081327595767",
+   "d": false
+  },
+  {
+   "n": "personalGuarantee.identityAddress.indonesia.address",
+   "v": "Jl. Kebon Kacang Raya No. 10",
+   "d": false
+  },
+  {
+   "n": "personalGuarantee.identityAddress.indonesia.rt",
+   "v": "003",
+   "d": false
+  },
+  {
+   "n": "personalGuarantee.identityAddress.indonesia.rw",
+   "v": "004",
+   "d": false
+  },
+  {
+   "n": "personalGuarantee.identityAddress.indonesia.postalCode",
+   "v": "10240",
+   "d": false
+  },
+  {
+   "n": "",
+   "v": "on",
+   "d": false
+  },
+  {
+   "n": "personalGuarantee.domicileAddress.country",
+   "v": "1",
+   "d": false
+  },
+  {
+   "n": "personalGuarantee.domicileAddress.country",
+   "v": "2",
+   "d": false
+  },
+  {
+   "n": "personalGuarantee.domicileAddress.indonesia.address",
+   "v": "Jl. Kebon Kacang Raya No. 10",
+   "d": true
+  },
+  {
+   "n": "personalGuarantee.domicileAddress.indonesia.rt",
+   "v": "003",
+   "d": true
+  },
+  {
+   "n": "personalGuarantee.domicileAddress.indonesia.rw",
+   "v": "004",
+   "d": true
+  },
+  {
+   "n": "personalGuarantee.domicileAddress.indonesia.postalCode",
+   "v": "10240",
+   "d": true
+  },
+  {
+   "n": "",
+   "v": "",
+   "d": false
+  },
+  {
+   "n": "personalGuarantee.spouse.nationality",
+   "v": "2",
+   "d": true
+  },
+  {
+   "n": "personalGuarantee.spouse.nationality",
+   "v": "1",
+   "d": true
+  },
+  {
+   "n": "personalGuarantee.spouse.wni.identityNumber",
+   "v": "3277010909850013",
+   "d": true
+  },
+  {
+   "n": "personalGuarantee.spouse.name",
+   "v": "RENALDY KUSUMA",
+   "d": false
+  },
+  {
+   "n": "personalGuarantee.spouse.placeOfBirth",
+   "v": "JAKARTA",
+   "d": false
+  },
+  {
+   "n": "personalGuarantee.spouse.dateOfBirth",
+   "v": "09 Sep 1985",
+   "d": false
+  },
+  {
+   "n": "personalGuarantee.spouse.wni.motherMaidenName",
+   "v": "SUSI SUSANTI",
+   "d": false
+  },
+  {
+   "n": "personalGuarantee.spouse.npwp",
+   "v": "3277010909850013",
+   "d": false
+  },
+  {
+   "n": "personalGuarantee.spouse.phoneNumber",
+   "v": "081327595777",
+   "d": false
+  },
+  {
+   "n": "",
+   "v": "on",
+   "d": false
+  },
+  {
+   "n": "personalGuarantee.spouse.domicileAddress.country",
+   "v": "1",
+   "d": true
+  },
+  {
+   "n": "personalGuarantee.spouse.domicileAddress.country",
+   "v": "2",
+   "d": true
+  },
+  {
+   "n": "personalGuarantee.spouse.domicileAddress.indonesia.address",
+   "v": "Jl. Kebon Kacang Raya No. 10",
+   "d": true
+  },
+  {
+   "n": "personalGuarantee.spouse.domicileAddress.indonesia.rt",
+   "v": "003",
+   "d": true
+  },
+  {
+   "n": "personalGuarantee.spouse.domicileAddress.indonesia.rw",
+   "v": "004",
+   "d": true
+  },
+  {
+   "n": "personalGuarantee.spouse.domicileAddress.indonesia.postalCode",
+   "v": "10240",
+   "d": true
+  },
+  {
+   "n": "",
+   "v": "",
+   "d": false
+  },
+  {
+   "n": "corporateGuarantee.name",
+   "v": "PT Bintang Sejahtera",
+   "d": false
+  },
+  {
+   "n": "corporateGuarantee.npwp",
+   "v": "3578241603710991",
+   "d": true
+  },
+  {
+   "n": "corporateGuarantee.nomorAktaPendirian",
+   "v": "01",
+   "d": false
+  },
+  {
+   "n": "corporateGuarantee.tanggalAktaPendirian",
+   "v": "10 Mar 2015",
+   "d": false
+  },
+  {
+   "n": "corporateGuarantee.nomorAktaPerubahanTerakhir",
+   "v": "05",
+   "d": false
+  },
+  {
+   "n": "corporateGuarantee.tanggalAktaPerubahanTerakhir",
+   "v": "15 Oct 2023",
+   "d": false
+  },
+  {
+   "n": "corporateGuarantee.nomorIzinBerusaha",
+   "v": "1234567890123",
+   "d": false
+  },
+  {
+   "n": "corporateGuarantee.businessAddress.address",
+   "v": "Jl. Cempaka Putih Tengah No. 45",
+   "d": false
+  },
+  {
+   "n": "corporateGuarantee.businessAddress.rt",
+   "v": "005",
+   "d": false
+  },
+  {
+   "n": "corporateGuarantee.businessAddress.rw",
+   "v": "008",
+   "d": false
+  },
+  {
+   "n": "corporateGuarantee.businessAddress.postalCode",
+   "v": "10240",
+   "d": false
+  },
+  {
+   "n": "",
+   "v": "",
+   "d": false
+  }
+ ],
+ "btns": [
+  "|Buka menu",
+  "|Perluas sidebar",
+  "Riwayat|",
+  "Data pribadi\nLengkap|",
+  "Data pribadi tambahan\nLengkap|",
+  "Lokasi & kondisi tempat tinggal\nLengkap|",
+  "Data pekerjaan & keuangan\nLengkap|",
+  "Data pribadi pasangan\nLengkap|",
+  "Data pekerjaan pasangan\nLengkap|",
+  "Data kontak darurat\nLengkap|",
+  "Data penjamin\nLengkap|",
+  "Referensi\nSudah diisi (opsional)|",
+  "LBU\nLengkap|",
+  "Pengecekan Dukcapil\nLengkap|",
+  "Pengecekan DHN DHIB\nLengkap|",
+  "Pengecekan SLIK\nLengkap|",
+  "|Clear",
+  "|Clear",
+  "|Clear",
+  "|Clear",
+  "|Clear",
+  "|Clear",
+  "|Clear",
+  "|Clear",
+  "|Clear",
+  "|Clear",
+  "|Clear",
+  "|Hapus file dummy-identitas.pdf",
+  "|Clear",
+  "|Clear",
+  "|Clear",
+  "|Clear",
+  "|Hapus file dummy-identitas.pdf",
+  "|Clear",
+  "|Clear",
+  "|Clear",
+  "|Clear",
+  "|Clear",
+  "|Clear",
+  "|Clear",
+  "|Clear",
+  "|Clear",
+  "|Clear",
+  "|Clear",
+  "|Hapus file dummy-identitas.pdf",
+  "|Clear",
+  "|Clear",
+  "|Clear",
+  "|Clear",
+  "|Hapus file dummy-identitas.pdf",
+  "|Clear",
+  "|Clear",
+  "|Clear",
+  "|Clear",
+  "|Clear",
+  "|Hapus file dummy-identitas.pdf",
+  "Pengurus/Pemegang Saham|",
+  "Pengurus/Pemegang Saham|",
+  "|first button",
+  "|prev button",
+  "1|page button",
+  "2|page button",
+  "|next button",
+  "|last button",
+  "|first button",
+  "|prev button",
+  "1|page button",
+  "|next button",
+  "|last button",
+  "Penjamin|",
+  "Penjamin|",
+  "Lanjutkan|",
+  "|Buka menu aksi",
+  "Kirim|",
+  "|icon button"
+ ]
+}

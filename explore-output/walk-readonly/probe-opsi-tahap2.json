@@ -1,0 +1,394 @@
+{
+  "struktur_kredit__Fasilitas Kredit & Obligor": {
+    "combobox_total": 2,
+    "dropdowns": {
+      "kolektabilitas-01M7P5D4XW2NSQV26X1J0E1J7T": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "jenisFasilitas-01M7P5D4XW2NSQV26X1J0E1J7T": [
+        "(kosong/gagal dibuka)"
+      ]
+    },
+    "rs": {},
+    "radios": []
+  },
+  "data_usaha__Aspek usaha": {
+    "combobox_total": 16,
+    "dropdowns": {
+      "category": [
+        "(kosong/gagal dibuka)"
+      ],
+      "jenisProduk": [
+        "(kosong/gagal dibuka)"
+      ],
+      "caraPemesananSupplier": [
+        "(kosong/gagal dibuka)"
+      ],
+      "caraPembayaranSupplier": [
+        "(kosong/gagal dibuka)"
+      ],
+      "tipeCustomerDebitur": [
+        "(kosong/gagal dibuka)"
+      ],
+      "penjualanCustomer": [
+        "(kosong/gagal dibuka)"
+      ],
+      "caraPembayaranCustomer": [
+        "(kosong/gagal dibuka)"
+      ],
+      "sistemProduksiProduk": [
+        "(kosong/gagal dibuka)"
+      ],
+      "jenisBahanBaku": [
+        "(kosong/gagal dibuka)"
+      ],
+      "prospekUsahaMendatang": [
+        "(kosong/gagal dibuka)"
+      ],
+      "rencanaPengembanganMendatang": [
+        "(kosong/gagal dibuka)"
+      ],
+      "jenis-0": [
+        "(kosong/gagal dibuka)"
+      ],
+      "tingkat-0": [
+        "(kosong/gagal dibuka)"
+      ],
+      "situasiMarket": [
+        "(kosong/gagal dibuka)"
+      ],
+      "kompetitorKondisiPasar": [
+        "(kosong/gagal dibuka)"
+      ],
+      "pengaruhKebijakan": [
+        "(kosong/gagal dibuka)"
+      ]
+    },
+    "rs": {},
+    "radios": [
+      {
+        "q": "Status usaha sewa*",
+        "checked": "",
+        "opts": [
+          "Ya",
+          "Tidak"
+        ]
+      },
+      {
+        "q": "Apakah ada aspek produksi*",
+        "checked": "",
+        "opts": [
+          "Ya",
+          "Tidak"
+        ]
+      },
+      {
+        "q": "Ada barang pengganti*",
+        "checked": "",
+        "opts": [
+          "Ya",
+          "Tidak"
+        ]
+      },
+      {
+        "q": "Ada armada*",
+        "checked": "",
+        "opts": [
+          "Ya",
+          "Tidak"
+        ]
+      },
+      {
+        "q": "Memiliki cabang?*",
+        "checked": "",
+        "opts": [
+          "Ya",
+          "Tidak"
+        ]
+      },
+      {
+        "q": "Terdapat peak/low season*",
+        "checked": "",
+        "opts": [
+          "Ya",
+          "Tidak"
+        ]
+      },
+      {
+        "q": "Ada kontrak/project?*",
+        "checked": "",
+        "opts": [
+          "Ya",
+          "Tidak"
+        ]
+      }
+    ]
+  },
+  "data_usaha__Trade checking": {
+    "combobox_total": 16,
+    "dropdowns": {
+      "category": [
+        "(kosong/gagal dibuka)"
+      ],
+      "jenisProduk": [
+        "(kosong/gagal dibuka)"
+      ],
+      "caraPemesananSupplier": [
+        "(kosong/gagal dibuka)"
+      ],
+      "caraPembayaranSupplier": [
+        "(kosong/gagal dibuka)"
+      ],
+      "tipeCustomerDebitur": [
+        "(kosong/gagal dibuka)"
+      ],
+      "penjualanCustomer": [
+        "(kosong/gagal dibuka)"
+      ],
+      "caraPembayaranCustomer": [
+        "(kosong/gagal dibuka)"
+      ],
+      "sistemProduksiProduk": [
+        "(kosong/gagal dibuka)"
+      ],
+      "jenisBahanBaku": [
+        "(kosong/gagal dibuka)"
+      ],
+      "prospekUsahaMendatang": [
+        "(kosong/gagal dibuka)"
+      ],
+      "rencanaPengembanganMendatang": [
+        "(kosong/gagal dibuka)"
+      ],
+      "jenis-0": [
+        "(kosong/gagal dibuka)"
+      ],
+      "tingkat-0": [
+        "(kosong/gagal dibuka)"
+      ],
+      "situasiMarket": [
+        "(kosong/gagal dibuka)"
+      ],
+      "kompetitorKondisiPasar": [
+        "(kosong/gagal dibuka)"
+      ],
+      "pengaruhKebijakan": [
+        "(kosong/gagal dibuka)"
+      ]
+    },
+    "rs": {},
+    "radios": [
+      {
+        "q": "Status usaha sewa*",
+        "checked": "",
+        "opts": [
+          "Ya",
+          "Tidak"
+        ]
+      },
+      {
+        "q": "Apakah ada aspek produksi*",
+        "checked": "",
+        "opts": [
+          "Ya",
+          "Tidak"
+        ]
+      },
+      {
+        "q": "Ada barang pengganti*",
+        "checked": "",
+        "opts": [
+          "Ya",
+          "Tidak"
+        ]
+      },
+      {
+        "q": "Ada armada*",
+        "checked": "",
+        "opts": [
+          "Ya",
+          "Tidak"
+        ]
+      },
+      {
+        "q": "Memiliki cabang?*",
+        "checked": "",
+        "opts": [
+          "Ya",
+          "Tidak"
+        ]
+      },
+      {
+        "q": "Terdapat peak/low season*",
+        "checked": "",
+        "opts": [
+          "Ya",
+          "Tidak"
+        ]
+      },
+      {
+        "q": "Ada kontrak/project?*",
+        "checked": "",
+        "opts": [
+          "Ya",
+          "Tidak"
+        ]
+      }
+    ]
+  },
+  "data_usaha__Site visit report & QC": {
+    "combobox_total": 16,
+    "dropdowns": {
+      "category": [
+        "(kosong/gagal dibuka)"
+      ],
+      "jenisProduk": [
+        "(kosong/gagal dibuka)"
+      ],
+      "caraPemesananSupplier": [
+        "(kosong/gagal dibuka)"
+      ],
+      "caraPembayaranSupplier": [
+        "(kosong/gagal dibuka)"
+      ],
+      "tipeCustomerDebitur": [
+        "(kosong/gagal dibuka)"
+      ],
+      "penjualanCustomer": [
+        "(kosong/gagal dibuka)"
+      ],
+      "caraPembayaranCustomer": [
+        "(kosong/gagal dibuka)"
+      ],
+      "sistemProduksiProduk": [
+        "(kosong/gagal dibuka)"
+      ],
+      "jenisBahanBaku": [
+        "(kosong/gagal dibuka)"
+      ],
+      "prospekUsahaMendatang": [
+        "(kosong/gagal dibuka)"
+      ],
+      "rencanaPengembanganMendatang": [
+        "(kosong/gagal dibuka)"
+      ],
+      "jenis-0": [
+        "(kosong/gagal dibuka)"
+      ],
+      "tingkat-0": [
+        "(kosong/gagal dibuka)"
+      ],
+      "situasiMarket": [
+        "(kosong/gagal dibuka)"
+      ],
+      "kompetitorKondisiPasar": [
+        "(kosong/gagal dibuka)"
+      ],
+      "pengaruhKebijakan": [
+        "(kosong/gagal dibuka)"
+      ]
+    },
+    "rs": {},
+    "radios": [
+      {
+        "q": "Status usaha sewa*",
+        "checked": "",
+        "opts": [
+          "Ya",
+          "Tidak"
+        ]
+      },
+      {
+        "q": "Apakah ada aspek produksi*",
+        "checked": "",
+        "opts": [
+          "Ya",
+          "Tidak"
+        ]
+      },
+      {
+        "q": "Ada barang pengganti*",
+        "checked": "",
+        "opts": [
+          "Ya",
+          "Tidak"
+        ]
+      },
+      {
+        "q": "Ada armada*",
+        "checked": "",
+        "opts": [
+          "Ya",
+          "Tidak"
+        ]
+      },
+      {
+        "q": "Memiliki cabang?*",
+        "checked": "",
+        "opts": [
+          "Ya",
+          "Tidak"
+        ]
+      },
+      {
+        "q": "Terdapat peak/low season*",
+        "checked": "",
+        "opts": [
+          "Ya",
+          "Tidak"
+        ]
+      },
+      {
+        "q": "Ada kontrak/project?*",
+        "checked": "",
+        "opts": [
+          "Ya",
+          "Tidak"
+        ]
+      }
+    ]
+  },
+  "penilaian_kelayakan__General eligibility criteria": {
+    "combobox_total": 0,
+    "dropdowns": {},
+    "rs": {
+      "rs0": [],
+      "rs1": [
+        "Pass",
+        "Fail"
+      ],
+      "rs2": [],
+      "rs3": []
+    },
+    "radios": []
+  },
+  "penilaian_kelayakan__QCA": {
+    "combobox_total": 48,
+    "dropdowns": {
+      "answer-01M24WC42Z89YD2NCWX7QM720T": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer-01M24WC430RHHRNFRF0HRHD3GD": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer-01M24WC431J4NPGZ3513143REY": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "rs": {},
+    "radios": []
+  }
+}

@@ -1,0 +1,2 @@
+INPUT|text|bindingAmount.01M86D9VB2C3CZGSR8TF45JCZ3|ph=Nominal|val=|dis=false|role=null|txt=
+DIV|undefined|undefined|ph=undefined|val=undefined|dis=undefined|role=combobox|txt=Pilih

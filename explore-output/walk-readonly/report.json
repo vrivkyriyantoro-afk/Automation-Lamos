@@ -1,0 +1,20 @@
+{
+  "appId": "01M79GW1XYEQAK97TM803HFY8F",
+  "buckets": {
+    "identitas_pengecekan": {
+      "url": "https://los-fe-lamos-sit.devs.banksinarmas.com/lamos/credit-application/01M79GW1XYEQAK97TM803HFY8F/create?bucket=identitas_pengecekan&debtorType=individual",
+      "chars": 8284,
+      "errors": []
+    },
+    "agunan": {
+      "url": "https://los-fe-lamos-sit.devs.banksinarmas.com/lamos/credit-application/01M79GW1XYEQAK97TM803HFY8F/create?bucket=agunan&debtorType=individual",
+      "chars": 2003,
+      "errors": []
+    },
+    "dokumen": {
+      "url": "https://los-fe-lamos-sit.devs.banksinarmas.com/lamos/credit-application/01M79GW1XYEQAK97TM803HFY8F/create?bucket=dokumen&debtorType=individual",
+      "chars": 262,
+      "errors": []
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+ "daftarFinal": 2,
+ "draf": 0,
+ "statusDataAgunan": "Lengkap",
+ "statusPengikatan": "Lengkap",
+ "tab": {
+  "Identitas dan Pengecekan": true,
+  "Struktur Kredit": true,
+  "Data Usaha": false,
+  "Penilaian Kelayakan": false,
+  "Agunan": true
+ },
+ "produk": 1,
+ "belumDijamin": 0,
+ "totalAppraisal": "Rp 1.840.000.000",
+ "textData": "John Doe AO5 Senior Financing Sales Officer • • Creator_leads JA Pengajuan kredit Buat pengajuan kredit Buat pengajuan kredit Riwayat Identitas dan Pengecekan Struktur Kredit Data Usaha Penilaian Kelayakan Agunan Analisa Keuangan Legal, Risk, & Compliance Dokumen Covenant & TBO Penyimpangan & Pihak Terkait Catatan Anda Data Agunan Lengkap Pengikatan agunan ke fasilitas Lengkap Data agunan Ringkasan Total nilai appraisal yang dapat diagunkan Rp 1.840.000.000 Total nilai prediksi yang dapat diagunkan Rp 1.790.000.000 Daftar agunan (2) Agunan F041401 - Reksadana 1231 Nilai agunan Nilai appraisal yang dapat diagunkan Rp 910.000.000 Nilai lengkap agunan Nilai appraisal yang dapat diagunkan Rp 910.000.000 Nilai appraisal Rp 910.000.000 Nilai prediksi agunan yang dapat diagunkan Rp 890.000.000 Nilai prediksi Rp 890.000.000 Produk dan fasilitas kredit yang diikat Produk : SME Umum TL • Total plafond: Rp 500.000.000 • Nilai agunan yang dapat diagunkan: Rp 910.000.000 Tampilkan informasi lebih sedikit AN02010301 - Rumah 28812 Nilai agunan Nilai appraisal yang dapat diagunkan Rp 930.000.000 Nilai lengkap agunan Nilai appraisal yang dapat diagunkan Rp 930.000.000 Nilai appraisal Rp 930.000.000 Nilai prediksi agunan yang dapat diagunkan Rp 900.000.000 Nilai prediksi Rp 900.000.000 Produk dan fasilitas kredit yang diikat Produk : SME Umum TL • Total plafond: Rp 500.000.000 • Nilai agunan yang dapat diagunkan: Rp 930.000.000 Tampilkan informasi lebih sedikit Menampilkan 1 sampai 2 dari 2 baris 1 Tampilan per halaman 5 10 20 50 Pengikatan agunan ke fasilitas 4/11 selesai Kirim",
+ "textPengikatan": "John Doe AO5 Senior Financing Sales Officer • • Creator_leads JA Pengajuan kredit Buat pengajuan kredit Buat pengajuan kredit Riwayat Identitas dan Pengecekan Struktur Kredit Data Usaha Penilaian Kelayakan Agunan Analisa Keuangan Legal, Risk, & Compliance Dokumen Covenant & TBO Penyimpangan & Pihak Terkait Catatan Anda Data Agunan Lengkap Pengikatan agunan ke fasilitas Lengkap Data agunan Pengikatan agunan ke fasilitas Ringkasan Total nilai appraisal yang dapat diagunkan Rp 1.840.000.000 Total plafond Rp 500.000.000 Daftar produk kredit (1) Dijamin penuh & aman Produk : SME Umum TL • Total plafond: Rp 500.000.000 • Nilai agunan yang dapat digunakan: Rp 1.840.000.000 • LTV: 27,17% • Lending Margin: 27,17% 4/11 selesai Kirim"
+}

@@ -174,7 +174,7 @@ test.describe('S2CML-5419: Detailing Form Informasi Umum Agunan', () => {
   });
 
   // 01
-  test('TC-5419-01: Validasi Field Jenis Agunan Disabled saat Masuk Form Informasi Umum', async ({ page }, ti) => {
+  test('TC-5419-01: Validasi Field Jenis Agunan Disabled', async ({ page }, ti) => {
     const S = stepper(page, ti, 'TC-5419-01');
     await openFormAgunanBaru(page, /Tanah/i);
     await shot(page, ti, 'TC-5419-01', 0, 'Prekondisi: Jenis Agunan sudah dipilih, Form Informasi Umum terbuka');
@@ -389,7 +389,7 @@ test.describe('S2CML-5419: Detailing Form Informasi Umum Agunan', () => {
   });
 
   // 11
-  test('TC-5419-11: Validasi Input Kode Pos Non-Angka Ditolak dan Angka 5 Digit Diterima', async ({ page }, ti) => {
+  test('TC-5419-11: Validasi Input Kode Pos Non-Angka Ditolak', async ({ page }, ti) => {
     const S = stepper(page, ti, 'TC-5419-11');
     await openFormAgunanBaru(page, /Tanah/i);
     const kp = page.locator('input[placeholder*="kode pos" i]').first();

@@ -1,0 +1,185 @@
+{
+  "appId": "01M79GW1XYEQAK97TM803HFY8F",
+  "writes": [
+    {
+      "m": "PUT",
+      "u": "/lossvc/v1/sme/loans/01M79GW1XYEQAK97TM803HFY8F/forms/struktur_kredit/01M79GW21547F4868AVHDCH9YN/fasilitas/01M79GW21547F4868AVKTZ7WEY",
+      "body": "{\"facilityType\":{\"code\":\"4\",\"name\":\"TL\"},\"submissionType\":{\"code\":\"PENGAJUAN_BARU\",\"name\":\"Pengajuan Baru\"},\"finalPlafon\":500000000,\"finalTenorMonths\":36,\"usagePurpose\":{\"code\":\"1\",\"name\":\"Modal Kerja\",\"disabled\":false},\"investmentType\":null,\"usageDescription\":\"Tambahan modal kerja usaha (data uji otomatis)\",\"interestSchema\":[{\"interestType\":{\"code\":\"FIXED\",\"name\":\"Fixed\"},\"startMonth\":1,\"endMonth\":36,\"effectiveRatePA\":9.73,\"flateRatePA\":5}],\"creditFee\":[{\"feeType\":{\"code\":\"CLSB202606106459\",\"name\":\"biaya provisi\"},\"nominal\":5000000,\"percentage\":1},{\"feeType\":{\"code\":\"CLSB202606300237\",\"name\":\"biaya admin\"},\"nominal\":1000000,\"percentage\":0.2}]}",
+      "s": 200
+    },
+    {
+      "m": "PUT",
+      "u": "/lossvc/v1/sme/loans/01M79GW1XYEQAK97TM803HFY8F/forms/informasi_badan_usaha/01M79GW20T3BPEFFDRVN9AAZZB",
+      "body": "{\"id\":\"01M79GW20T3BPEFFDRVN9AAZZB\",\"bentukUsaha\":{\"code\":\"2\",\"name\":\"Perseorangan\"},\"nomorIzinBerusaha\":\"1234567890123\",\"badanUsaha\":{\"isAktaChange\":null,\"modalDasar\":null,\"modalDisetor\":null,\"name\":null,\"nomorAktaPendirian\":null,\"tanggalAktaPendirian\":null},\"isHavingOtherLicense\":false,\"otherLicenses\":[],\"dataUsaha\":[{\"accessibilityBusinessLocation\":{\"code\":\"1\",\"name\":\"Lokasi usaha dapat mudah diakses menggunakan transportasi umum\"},\"bidang\":{\"code\":\"1\",\"name\":\"PERBANKAN\"},\"businessDurationOperation\":36,\"businessOwnershipStatus\":{\"code\":\"1\",\"name\":\"Milik Sendiri\"},\"businessStartDate\":\"2020-01-01\",\"durationWithSupplier\":24,\"isBusinessRent\":false,\"isHaveParkingSpace\":true,\"isLocationPermanent\":true,\"jenisTempat\":{\"code\":\"1\",\"name\":\"Toko\"},\"monthlyBusinessCapitalInvested\":20000000,\"monthlyBusinessRevenue\":50000000,\"name\":\"TOKO KELONTONG BERKAH\",\"physicalConditionPremises\":{\"code\":\"1\",\"name\":\"Lokasi usaha terlihat bagus, cat dan plesternya bagus\"},\"picName\":\"MUCHAMMAD TAUFAN\",\"totalEmployee\":5,\"totalSupplier\":3,\"kategori\":{\"code\":\"JASA\",\"name\":\"Service\"},\"segmen\":{\"code\":\"1\",\"name\":\"Toko kelontong\"},\"sektorEkonomi\":{\"code\":\"001110\",\"name\":\"RUMAH TANGGA UNTUK PEMILIKAN RUMAH TINGGAL S.D. TIPE 21\"}}]}",
+      "s": 200
+    }
+  ],
+  "verify": {
+    "struktur_kredit": {
+      "status": {
+        "Struktur Pengajuan Kredit": "Lengkap",
+        "Fasilitas Kredit & Obligor": "Belum Lengkap",
+        "Ringkasan Pengajuan": "Lengkap"
+      },
+      "fields": [
+        {
+          "name": "products.0.facility.0.finalPlafon",
+          "value": "500.000.000"
+        },
+        {
+          "name": "products.0.facility.0.finalTenorMonths",
+          "value": "36"
+        },
+        {
+          "name": "products.0.facility.0.usageDescription",
+          "value": "Tambahan modal kerja usaha (data uji otomatis)"
+        },
+        {
+          "name": "products.0.facility.0.interestSchema.0.startMonth",
+          "value": "1"
+        },
+        {
+          "name": "products.0.facility.0.interestSchema.0.endMonth",
+          "value": "36"
+        },
+        {
+          "name": "products.0.facility.0.interestSchema.0.effectiveRatePA",
+          "value": "9.73"
+        },
+        {
+          "name": "products.0.facility.0.interestSchema.0.flateRatePA",
+          "value": "5"
+        },
+        {
+          "name": "products.0.facility.0.creditFee.0.nominal",
+          "value": "5.000.000"
+        },
+        {
+          "name": "products.0.facility.0.creditFee.0.percentage",
+          "value": "1"
+        },
+        {
+          "name": "products.0.facility.0.creditFee.1.nominal",
+          "value": "1.000.000"
+        },
+        {
+          "name": "products.0.facility.0.creditFee.1.percentage",
+          "value": "0.2"
+        },
+        {
+          "name": "products.0.product",
+          "value": "SME Umum"
+        },
+        {
+          "name": "products.0.facility.0.facilityType",
+          "value": "TL"
+        },
+        {
+          "name": "products.0.facility.0.submissionType",
+          "value": "Pengajuan Baru"
+        },
+        {
+          "name": "products.0.facility.0.usagePurpose",
+          "value": "Modal Kerja"
+        },
+        {
+          "name": "products.0.facility.0.interestSchema.0.interestType",
+          "value": "Fixed"
+        },
+        {
+          "name": "products.0.facility.0.creditFee.0.feeType",
+          "value": "biaya provisi"
+        },
+        {
+          "name": "products.0.facility.0.creditFee.1.feeType",
+          "value": "biaya admin"
+        }
+      ]
+    },
+    "data_usaha": {
+      "status": {
+        "Informasi badan usaha": "Lengkap",
+        "Aspek usaha": "Belum Lengkap"
+      },
+      "fields": [
+        {
+          "name": "usahaArray.0.nomorIzinBerusaha",
+          "value": "1234567890123"
+        },
+        {
+          "name": "usahaArray.0.dataUsaha.0.name",
+          "value": "TOKO KELONTONG BERKAH"
+        },
+        {
+          "name": "usahaArray.0.dataUsaha.0.picName",
+          "value": "MUCHAMMAD TAUFAN"
+        },
+        {
+          "name": "usahaArray.0.dataUsaha.0.monthlyBusinessCapitalInvested",
+          "value": "20.000.000"
+        },
+        {
+          "name": "usahaArray.0.dataUsaha.0.monthlyBusinessRevenue",
+          "value": "50.000.000"
+        },
+        {
+          "name": "usahaArray.0.dataUsaha.0.businessStartDate",
+          "value": "01 Jan 2020"
+        },
+        {
+          "name": "usahaArray.0.dataUsaha.0.businessDurationOperation",
+          "value": "36"
+        },
+        {
+          "name": "usahaArray.0.dataUsaha.0.totalEmployee",
+          "value": "5"
+        },
+        {
+          "name": "usahaArray.0.dataUsaha.0.totalSupplier",
+          "value": "3"
+        },
+        {
+          "name": "usahaArray.0.dataUsaha.0.durationWithSupplier",
+          "value": "24"
+        },
+        {
+          "name": "usahaArray.0.bentukUsaha",
+          "value": "Perseorangan"
+        },
+        {
+          "name": "usahaArray.0.dataUsaha.0.kategori",
+          "value": "Service"
+        },
+        {
+          "name": "usahaArray.0.dataUsaha.0.jenisTempat",
+          "value": "Toko"
+        },
+        {
+          "name": "usahaArray.0.dataUsaha.0.bidang",
+          "value": "PERBANKAN"
+        },
+        {
+          "name": "usahaArray.0.dataUsaha.0.segmen",
+          "value": "Toko kelontong"
+        },
+        {
+          "name": "usahaArray.0.dataUsaha.0.sektorEkonomi",
+          "value": "RUMAH TANGGA UNTUK PEMILIKAN RUMAH TINGGAL S.D. TIPE 21"
+        },
+        {
+          "name": "usahaArray.0.dataUsaha.0.businessOwnershipStatus",
+          "value": "Milik Sendiri"
+        },
+        {
+          "name": "usahaArray.0.dataUsaha.0.physicalConditionPremises",
+          "value": "Lokasi usaha terlihat bagus, cat dan plesternya bagus"
+        },
+        {
+          "name": "usahaArray.0.dataUsaha.0.accessibilityBusinessLocation",
+          "value": "Lokasi usaha dapat mudah diakses menggunakan transportasi umum"
+        }
+      ]
+    },
+    "konfirmasiUbah": 1
+  }
+}

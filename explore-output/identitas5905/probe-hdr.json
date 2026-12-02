@@ -1,0 +1,74 @@
+[
+ {
+  "t": "",
+  "a": "Buka menu",
+  "c": "text-neutral-800",
+  "r": "{\"x\":0,\"y\":0,\"width\":0,\"height\":0,\"top\":0,\"right\":0,\"bottom\":0,\"left\":0}"
+ },
+ {
+  "t": "",
+  "a": "Ciutkan sidebar",
+  "c": "sidebar_collapse_toggle",
+  "r": "{\"x\":247.1999969482422,\"y\":32,\"width\":40,\"height\":40,\"top\":32,\"right\":287.1999969482422,\"bottom\":72,\"left\":247.1999969482422}"
+ },
+ {
+  "t": "Loan management",
+  "a": null,
+  "c": "sidebar_dropdown_button",
+  "r": "{\"x\":12,\"y\":169,\"width\":275.20001220703125,\"height\":53,\"top\":169,\"right\":287.20001220703125,\"bottom\":222,\"left\":12}"
+ },
+ {
+  "t": "Master",
+  "a": null,
+  "c": "sidebar_dropdown_button",
+  "r": "{\"x\":12,\"y\":230,\"width\":275.20001220703125,\"height\":53,\"top\":230,\"right\":287.20001220703125,\"bottom\":283,\"left\":12}"
+ },
+ {
+  "t": "LAMOS",
+  "a": null,
+  "c": "sidebar_dropdown_button",
+  "r": "{\"x\":12,\"y\":291,\"width\":275.20001220703125,\"height\":53,\"top\":291,\"right\":287.20001220703125,\"bottom\":344,\"left\":12}"
+ },
+ {
+  "t": "Data pribadi\nLengkap",
+  "a": null,
+  "c": "flex min-h-16 w-full items-center gap-4 rounded border px-4 py-2.5 text-left rel",
+  "r": "{\"x\":368,\"y\":280.38751220703125,\"width\":220,\"height\":64,\"top\":280.38751220703125,\"right\":588,\"bottom\":344.38751220703125,\"left\":368}"
+ },
+ {
+  "t": "Data pribadi tambahan\nLengkap",
+  "a": null,
+  "c": "flex min-h-16 w-full items-center gap-4 rounded border px-4 py-2.5 text-left rel",
+  "r": "{\"x\":368,\"y\":360.38751220703125,\"width\":220,\"height\":77.5875015258789,\"top\":360.38751220703125,\"right\":588,\"bottom\":437.97501373291016,\"left\":368}"
+ },
+ {
+  "t": "Lokasi & kondisi tempat tingga",
+  "a": null,
+  "c": "flex min-h-16 w-full items-center gap-4 rounded border px-4 py-2.5 text-left rel",
+  "r": "{\"x\":368,\"y\":453.9750061035156,\"width\":220,\"height\":77.5875015258789,\"top\":453.9750061035156,\"right\":588,\"bottom\":531.5625076293945,\"left\":368}"
+ },
+ {
+  "t": "Data pekerjaan & keuangan\nLeng",
+  "a": null,
+  "c": "flex min-h-16 w-full items-center gap-4 rounded border px-4 py-2.5 text-left rel",
+  "r": "{\"x\":368,\"y\":547.5625,\"width\":220,\"height\":77.5875015258789,\"top\":547.5625,\"right\":588,\"bottom\":625.1500015258789,\"left\":368}"
+ },
+ {
+  "t": "Data pribadi pasangan\nLengkap",
+  "a": null,
+  "c": "flex min-h-16 w-full items-center gap-4 rounded border px-4 py-2.5 text-left rel",
+  "r": "{\"x\":368,\"y\":641.1500244140625,\"width\":220,\"height\":77.5875015258789,\"top\":641.1500244140625,\"right\":588,\"bottom\":718.7375259399414,\"left\":368}"
+ },
+ {
+  "t": "Data pekerjaan pasangan\nLengka",
+  "a": null,
+  "c": "flex min-h-16 w-full items-center gap-4 rounded border px-4 py-2.5 text-left rel",
+  "r": "{\"x\":368,\"y\":734.7374877929688,\"width\":220,\"height\":77.5875015258789,\"top\":734.7374877929688,\"right\":588,\"bottom\":812.3249893188477,\"left\":368}"
+ },
+ {
+  "t": "Data kontak darurat\nLengkap",
+  "a": null,
+  "c": "flex min-h-16 w-full items-center gap-4 rounded border px-4 py-2.5 text-left rel",
+  "r": "{\"x\":368,\"y\":828.3250122070312,\"width\":220,\"height\":64,\"top\":828.3250122070312,\"right\":588,\"bottom\":892.3250122070312,\"left\":368}"
+ }
+]

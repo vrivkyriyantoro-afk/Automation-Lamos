@@ -1,0 +1,50 @@
+John Doe AO5
+Senior Financing Sales Officer (005 - KCP Cempaka Mas-JKT)
+JD
+Ganti kata sandi
+Keluar
+Pengajuan kredit
+Buat pengajuan kredit
+Buat pengajuan kredit
+Riwayat
+Identitas dan Pengecekan
+Struktur Kredit
+Penilaian Kelayakan
+Data Usaha
+Agunan
+Analisa Keuangan
+Legal, Risk, & Compliance
+Dokumen
+Covenant & TBO
+Penyimpangan & Pihak Terkait
+Catatan Anda
+Struktur Pengajuan Kredit
+Belum Lengkap
+Fasilitas Kredit & Obligor
+Belum lengkap
+Ringkasan Pengajuan
+Lengkap
+Struktur pengajuan kredit
+Fasilitas kredit & obligor
+Debitur
+
+Fasilitas kredit 1
+
+Nama*
+Kolektabilitas*
+Pilih kolektabilitas
+Jenis fasilitas*
+Pilih jenis fasilitas
+Plafond*
+Rp
+Outstanding*
+Rp
+Keterangan
+0/10000
+Fasilitas Kredit
+Obligor
+Fasilitas Kredit
+Ringkasan pengajuan
+2/11 selesai
+Kirim
+Copyright © 2026 PT Bank Sinarmas Tbk. All rights reserved.

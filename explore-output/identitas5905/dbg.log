@@ -1,0 +1,8 @@
+◇ injected env (9) from .env
+
+Running 1 test using 1 worker
+
+◇ injected env (0) from .env
+  ok 1 [chromium] › tests\bucketIdentitas\S2CML-5905\_debug.spec.ts:7:5 › debug tambah penjamin (2.1m)
+
+  1 passed (2.6m)

@@ -1,0 +1,68 @@
+◇ injected env (9) from .env
+
+Running 1 test using 1 worker
+
+◇ injected env (0) from .env
+[bersih] hapus kartu kosong Penjamin 4
+  x  1 [chromium] › tests\bucketIdentitas\S2CML-5905\s2cml-5905-tidak-berdampak.spec.ts:119:5 › TC-5905-01 - tambah entitas baru tidak mengubah Bucket Agunan (7.6m)
+◇ injected env (0) from .env
+[bersih] hapus kartu kosong Penjamin 4
+  x  2 [chromium] › tests\bucketIdentitas\S2CML-5905\s2cml-5905-tidak-berdampak.spec.ts:119:5 › TC-5905-01 - tambah entitas baru tidak mengubah Bucket Agunan (retry #1) (8.0m)
+
+
+  1) [chromium] › tests\bucketIdentitas\S2CML-5905\s2cml-5905-tidak-berdampak.spec.ts:119:5 › TC-5905-01 - tambah entitas baru tidak mengubah Bucket Agunan 
+
+    Test timeout of 420000ms exceeded.
+
+    Error: locator.getAttribute: Target page, context or browser has been closed
+
+      105 | /** Buka kunci field (ikon pensil di sampingnya) bila terkunci setelah pengecekan. */
+      106 | async function bukaKunci(page: Page, field: import('@playwright/test').Locator) {
+    > 107 |   const terkunci = async () => (await field.isDisabled().catch(() => false)) || (await field.getAttribute('aria-disabled')) === 'true';
+          |                                                                                              ^
+      108 |   if (!(await terkunci())) return;
+      109 |   await field.scrollIntoViewIfNeeded();
+      110 |   const pensil = field.locator('xpath=ancestor::*[.//button][1]').locator('button').last();
+        at terkunci (C:\Users\V50324\Documents\Automation-Lamos\tests\bucketIdentitas\S2CML-5905\s2cml-5905-tidak-berdampak.spec.ts:107:94)
+        at bukaKunci (C:\Users\V50324\Documents\Automation-Lamos\tests\bucketIdentitas\S2CML-5905\s2cml-5905-tidak-berdampak.spec.ts:108:9)
+        at C:\Users\V50324\Documents\Automation-Lamos\tests\bucketIdentitas\S2CML-5905\s2cml-5905-tidak-berdampak.spec.ts:168:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\bucketIdentitas-S2CML-5905-5e90c-idak-mengubah-Bucket-Agunan-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\bucketIdentitas-S2CML-5905-5e90c-idak-mengubah-Bucket-Agunan-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\bucketIdentitas-S2CML-5905-5e90c-idak-mengubah-Bucket-Agunan-chromium\error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Test timeout of 420000ms exceeded.
+
+    Error: locator.getAttribute: Target page, context or browser has been closed
+
+      105 | /** Buka kunci field (ikon pensil di sampingnya) bila terkunci setelah pengecekan. */
+      106 | async function bukaKunci(page: Page, field: import('@playwright/test').Locator) {
+    > 107 |   const terkunci = async () => (await field.isDisabled().catch(() => false)) || (await field.getAttribute('aria-disabled')) === 'true';
+          |                                                                                              ^
+      108 |   if (!(await terkunci())) return;
+      109 |   await field.scrollIntoViewIfNeeded();
+      110 |   const pensil = field.locator('xpath=ancestor::*[.//button][1]').locator('button').last();
+        at terkunci (C:\Users\V50324\Documents\Automation-Lamos\tests\bucketIdentitas\S2CML-5905\s2cml-5905-tidak-berdampak.spec.ts:107:94)
+        at bukaKunci (C:\Users\V50324\Documents\Automation-Lamos\tests\bucketIdentitas\S2CML-5905\s2cml-5905-tidak-berdampak.spec.ts:108:9)
+        at C:\Users\V50324\Documents\Automation-Lamos\tests\bucketIdentitas\S2CML-5905\s2cml-5905-tidak-berdampak.spec.ts:168:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\bucketIdentitas-S2CML-5905-5e90c-idak-mengubah-Bucket-Agunan-chromium-retry1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\bucketIdentitas-S2CML-5905-5e90c-idak-mengubah-Bucket-Agunan-chromium-retry1\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\bucketIdentitas-S2CML-5905-5e90c-idak-mengubah-Bucket-Agunan-chromium-retry1\error-context.md
+
+  1 failed
+    [chromium] › tests\bucketIdentitas\S2CML-5905\s2cml-5905-tidak-berdampak.spec.ts:119:5 › TC-5905-01 - tambah entitas baru tidak mengubah Bucket Agunan 

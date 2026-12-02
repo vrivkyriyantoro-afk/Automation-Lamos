@@ -1,0 +1,548 @@
+{
+  "appId": "01M79GW1XYEQAK97TM803HFY8F",
+  "struktur_kredit__struktur_pengajuan_kredit": {
+    "url": "https://los-fe-lamos-sit.devs.banksinarmas.com/lamos/credit-application/01M79GW1XYEQAK97TM803HFY8F/create?bucket=struktur_kredit&debtorType=individual",
+    "chars": 818,
+    "buttons": [
+      {
+        "text": "JD",
+        "disabled": false
+      },
+      {
+        "text": "JD",
+        "disabled": false
+      },
+      {
+        "text": "Riwayat",
+        "disabled": false
+      },
+      {
+        "text": "Struktur Pengajuan KreditBelum Lengkap",
+        "disabled": false
+      },
+      {
+        "text": "Fasilitas Kredit & ObligorBelum Lengkap",
+        "disabled": false
+      },
+      {
+        "text": "Ringkasan PengajuanLengkap",
+        "disabled": false
+      },
+      {
+        "text": "Lihat Skema Angsuran",
+        "disabled": true
+      },
+      {
+        "text": "Skema suku bunga",
+        "disabled": true
+      },
+      {
+        "text": "Biaya",
+        "disabled": false
+      },
+      {
+        "text": "Fasilitas",
+        "disabled": false
+      },
+      {
+        "text": "Produk",
+        "disabled": false
+      },
+      {
+        "text": "Kirim",
+        "disabled": true
+      }
+    ],
+    "fields": 11,
+    "dropdowns": {
+      "0:Pilih jenis pengajuan": [],
+      "1:Pilih tujuan penggunaan": [
+        "(gagal dibuka)"
+      ]
+    },
+    "errors": []
+  },
+  "writeRequests": [
+    "POST https://access-sit.banksinarmas.com/api/oathkeeper/decisions",
+    "POST https://access-sit.banksinarmas.com/api/public/self-service/login?flow=3181672d-5891-4175-9c60-b4d91636c58c",
+    "POST https://access-sit.banksinarmas.com/api/oathkeeper/decisions",
+    "POST https://access-sit.banksinarmas.com/api/public/self-service/login?flow=3a938049-9e0b-48cc-9cfd-cf017dd5ceed",
+    "POST https://access-sit.banksinarmas.com/auth/broker-login",
+    "POST https://los-fe-lamos-sit.devs.banksinarmas.com/api/auth/session",
+    "PUT https://los-fe-lamos-sit.devs.banksinarmas.com/lossvc/v1/sme/loans/01M79GW1XYEQAK97TM803HFY8F/forms/informasi_badan_usaha/01M79GW20T3BPEFFDRVN9AAZZB"
+  ],
+  "struktur_kredit__fasilitas_kredit_obligor": {
+    "url": "https://los-fe-lamos-sit.devs.banksinarmas.com/lamos/credit-application/01M79GW1XYEQAK97TM803HFY8F/create?bucket=struktur_kredit&debtorType=individual",
+    "chars": 815,
+    "buttons": [
+      {
+        "text": "JD",
+        "disabled": false
+      },
+      {
+        "text": "JD",
+        "disabled": false
+      },
+      {
+        "text": "Riwayat",
+        "disabled": false
+      },
+      {
+        "text": "Struktur Pengajuan KreditBelum Lengkap",
+        "disabled": false
+      },
+      {
+        "text": "Fasilitas Kredit & ObligorBelum lengkap",
+        "disabled": false
+      },
+      {
+        "text": "Ringkasan PengajuanLengkap",
+        "disabled": false
+      },
+      {
+        "text": "Fasilitas Kredit",
+        "disabled": false
+      },
+      {
+        "text": "Fasilitas Kredit",
+        "disabled": false
+      },
+      {
+        "text": "Kirim",
+        "disabled": true
+      }
+    ],
+    "fields": 4,
+    "dropdowns": {
+      "0:Pilih kolektabilitas": [],
+      "1:Pilih jenis fasilitas": [
+        "(gagal dibuka)"
+      ]
+    },
+    "errors": []
+  },
+  "struktur_kredit__ringkasan_pengajuan": {
+    "url": "https://los-fe-lamos-sit.devs.banksinarmas.com/lamos/credit-application/01M79GW1XYEQAK97TM803HFY8F/create?bucket=struktur_kredit&debtorType=individual",
+    "chars": 721,
+    "buttons": [
+      {
+        "text": "JD",
+        "disabled": false
+      },
+      {
+        "text": "JD",
+        "disabled": false
+      },
+      {
+        "text": "Riwayat",
+        "disabled": false
+      },
+      {
+        "text": "Struktur Pengajuan KreditBelum Lengkap",
+        "disabled": false
+      },
+      {
+        "text": "Fasilitas Kredit & ObligorBelum lengkap",
+        "disabled": false
+      },
+      {
+        "text": "Ringkasan PengajuanLengkap",
+        "disabled": false
+      },
+      {
+        "text": "Fasilitas Kredit",
+        "disabled": false
+      },
+      {
+        "text": "Fasilitas Kredit",
+        "disabled": false
+      },
+      {
+        "text": "Kirim",
+        "disabled": true
+      }
+    ],
+    "fields": 8,
+    "dropdowns": {
+      "0:Pilih kolektabilitas": [
+        "(gagal dibuka)"
+      ],
+      "1:Pilih jenis fasilitas": [
+        "(gagal dibuka)"
+      ]
+    },
+    "errors": []
+  },
+  "data_usaha__informasi_badan_usaha": {
+    "url": "https://los-fe-lamos-sit.devs.banksinarmas.com/lamos/credit-application/01M79GW1XYEQAK97TM803HFY8F/create?bucket=data_usaha&debtorType=individual",
+    "chars": 1423,
+    "buttons": [
+      {
+        "text": "JD",
+        "disabled": false
+      },
+      {
+        "text": "JD",
+        "disabled": false
+      },
+      {
+        "text": "Riwayat",
+        "disabled": false
+      },
+      {
+        "text": "Informasi badan usahaBelum lengkap",
+        "disabled": false
+      },
+      {
+        "text": "Aspek usahaBelum Lengkap",
+        "disabled": false
+      },
+      {
+        "text": "Trade checkingBelum Lengkap",
+        "disabled": false
+      },
+      {
+        "text": "Site visit report & QCBelum lengkap",
+        "disabled": false
+      },
+      {
+        "text": "Kirim",
+        "disabled": true
+      }
+    ],
+    "fields": 18,
+    "dropdowns": {
+      "0:Pilih bentuk usaha": [],
+      "1:Pilih kategori usaha": [],
+      "2:Pilih segmen usaha": [
+        "(gagal dibuka)"
+      ],
+      "3:Pilih sektor ekonomi": [
+        "(gagal dibuka)"
+      ]
+    },
+    "errors": []
+  },
+  "data_usaha__aspek_usaha": {
+    "url": "https://los-fe-lamos-sit.devs.banksinarmas.com/lamos/credit-application/01M79GW1XYEQAK97TM803HFY8F/create?bucket=data_usaha&debtorType=individual",
+    "chars": 2932,
+    "buttons": [
+      {
+        "text": "JD",
+        "disabled": false
+      },
+      {
+        "text": "JD",
+        "disabled": false
+      },
+      {
+        "text": "Riwayat",
+        "disabled": false
+      },
+      {
+        "text": "Informasi badan usahaBelum lengkap",
+        "disabled": false
+      },
+      {
+        "text": "Aspek usahaBelum Lengkap",
+        "disabled": false
+      },
+      {
+        "text": "Trade checkingBelum Lengkap",
+        "disabled": false
+      },
+      {
+        "text": "Site visit report & QCBelum lengkap",
+        "disabled": false
+      },
+      {
+        "text": "Tambah baris",
+        "disabled": false
+      },
+      {
+        "text": "Resiko",
+        "disabled": false
+      },
+      {
+        "text": "Kirim",
+        "disabled": true
+      }
+    ],
+    "fields": 40,
+    "dropdowns": {
+      "0:Pilih jenis produk/jasa": [],
+      "1:Pilih cara pemesanan": [],
+      "2:Pilih cara pembayaran": [
+        "(gagal dibuka)"
+      ],
+      "3:Pilih tipe customer debitur": [],
+      "4:Pilih penjualan customer": [
+        "(gagal dibuka)"
+      ],
+      "5:Pilih cara pembayaran": [],
+      "6:Pilih sistem produksi": [],
+      "7:Pilih jenis bahan baku": [],
+      "8:Pilih prospek usaha yang akan datang": [],
+      "9:Pilih rencana pengembangan": [
+        "(gagal dibuka)"
+      ]
+    },
+    "errors": []
+  },
+  "data_usaha__trade_checking": {
+    "url": "https://los-fe-lamos-sit.devs.banksinarmas.com/lamos/credit-application/01M79GW1XYEQAK97TM803HFY8F/create?bucket=data_usaha&debtorType=individual",
+    "chars": 1332,
+    "buttons": [
+      {
+        "text": "JD",
+        "disabled": false
+      },
+      {
+        "text": "JD",
+        "disabled": false
+      },
+      {
+        "text": "Riwayat",
+        "disabled": false
+      },
+      {
+        "text": "Informasi badan usahaBelum lengkap",
+        "disabled": false
+      },
+      {
+        "text": "Aspek usahaBelum Lengkap",
+        "disabled": false
+      },
+      {
+        "text": "Trade checkingBelum lengkap",
+        "disabled": false
+      },
+      {
+        "text": "Site visit report & QCBelum lengkap",
+        "disabled": false
+      },
+      {
+        "text": "Pilih",
+        "disabled": false
+      },
+      {
+        "text": "Trade Checking",
+        "disabled": false
+      },
+      {
+        "text": "Kirim",
+        "disabled": true
+      }
+    ],
+    "fields": 23,
+    "dropdowns": {},
+    "errors": []
+  },
+  "data_usaha__site_visit_report_qc": {
+    "url": "https://los-fe-lamos-sit.devs.banksinarmas.com/lamos/credit-application/01M79GW1XYEQAK97TM803HFY8F/create?bucket=data_usaha&debtorType=individual",
+    "chars": 1733,
+    "buttons": [
+      {
+        "text": "JD",
+        "disabled": false
+      },
+      {
+        "text": "JD",
+        "disabled": false
+      },
+      {
+        "text": "Riwayat",
+        "disabled": false
+      },
+      {
+        "text": "Informasi badan usahaBelum lengkap",
+        "disabled": false
+      },
+      {
+        "text": "Aspek usahaBelum Lengkap",
+        "disabled": false
+      },
+      {
+        "text": "Trade checkingBelum lengkap",
+        "disabled": false
+      },
+      {
+        "text": "Site visit report & QCBelum lengkap",
+        "disabled": false
+      },
+      {
+        "text": "Choose a file or drag & drop it hereUplo",
+        "disabled": false
+      },
+      {
+        "text": "image-20261112-051355.png",
+        "disabled": false
+      },
+      {
+        "text": "Choose a file or drag & drop it hereUplo",
+        "disabled": false
+      },
+      {
+        "text": "Choose a file or drag & drop it hereUplo",
+        "disabled": false
+      },
+      {
+        "text": "Choose a file or drag & drop it hereUplo",
+        "disabled": false
+      },
+      {
+        "text": "Choose a file or drag & drop it hereUplo",
+        "disabled": false
+      },
+      {
+        "text": "Choose a file or drag & drop it hereUplo",
+        "disabled": false
+      },
+      {
+        "text": "Choose a file or drag & drop it hereUplo",
+        "disabled": false
+      },
+      {
+        "text": "Kirim",
+        "disabled": true
+      }
+    ],
+    "fields": 12,
+    "dropdowns": {},
+    "errors": []
+  },
+  "penilaian_kelayakan__knock_out_criteria": {
+    "url": "https://los-fe-lamos-sit.devs.banksinarmas.com/lamos/credit-application/01M79GW1XYEQAK97TM803HFY8F/create?bucket=penilaian_kelayakan&debtorType=individual",
+    "chars": 1921,
+    "buttons": [
+      {
+        "text": "JD",
+        "disabled": false
+      },
+      {
+        "text": "JD",
+        "disabled": false
+      },
+      {
+        "text": "Riwayat",
+        "disabled": false
+      },
+      {
+        "text": "Knock-out criteriaLengkap",
+        "disabled": false
+      },
+      {
+        "text": "General eligibility criteriaBelum Lengka",
+        "disabled": false
+      },
+      {
+        "text": "QCABelum Lengkap",
+        "disabled": false
+      },
+      {
+        "text": "hasil knock-out criteria",
+        "disabled": false
+      },
+      {
+        "text": "Kirim",
+        "disabled": true
+      }
+    ],
+    "fields": 8,
+    "dropdowns": {},
+    "errors": []
+  },
+  "penilaian_kelayakan__general_eligibility_criteria": {
+    "url": "https://los-fe-lamos-sit.devs.banksinarmas.com/lamos/credit-application/01M79GW1XYEQAK97TM803HFY8F/create?bucket=penilaian_kelayakan&debtorType=individual",
+    "chars": 1376,
+    "buttons": [
+      {
+        "text": "JD",
+        "disabled": false
+      },
+      {
+        "text": "JD",
+        "disabled": false
+      },
+      {
+        "text": "Riwayat",
+        "disabled": false
+      },
+      {
+        "text": "Knock-out criteriaLengkap",
+        "disabled": false
+      },
+      {
+        "text": "General eligibility criteriaLengkap",
+        "disabled": false
+      },
+      {
+        "text": "QCABelum Lengkap",
+        "disabled": false
+      },
+      {
+        "text": "hasil general eligibility criteria",
+        "disabled": false
+      },
+      {
+        "text": "Kirim",
+        "disabled": true
+      }
+    ],
+    "fields": 4,
+    "dropdowns": {},
+    "errors": []
+  },
+  "penilaian_kelayakan__qca": {
+    "url": "https://los-fe-lamos-sit.devs.banksinarmas.com/lamos/credit-application/01M79GW1XYEQAK97TM803HFY8F/create?bucket=penilaian_kelayakan&debtorType=individual",
+    "chars": 24858,
+    "buttons": [
+      {
+        "text": "JD",
+        "disabled": false
+      },
+      {
+        "text": "JD",
+        "disabled": false
+      },
+      {
+        "text": "Riwayat",
+        "disabled": false
+      },
+      {
+        "text": "Knock-out criteriaLengkap",
+        "disabled": false
+      },
+      {
+        "text": "General eligibility criteriaLengkap",
+        "disabled": false
+      },
+      {
+        "text": "QCABelum lengkap",
+        "disabled": false
+      },
+      {
+        "text": "Lihat detail",
+        "disabled": false
+      },
+      {
+        "text": "Kirim",
+        "disabled": true
+      }
+    ],
+    "fields": 48,
+    "dropdowns": {
+      "0:Pilih jawaban": [],
+      "1:Pilih jawaban": [],
+      "2:Pilih jawaban": [],
+      "3:Pilih jawaban": [],
+      "4:Pilih jawaban": [],
+      "5:Pilih jawaban": [],
+      "6:Pilih jawaban": [],
+      "7:Pilih jawaban": [],
+      "8:Pilih jawaban": [],
+      "9:Pilih jawaban": []
+    },
+    "errors": []
+  }
+}

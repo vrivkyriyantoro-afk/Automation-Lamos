@@ -11,7 +11,7 @@ Kamu pemeta alur UI LAMOS, **pemilik registry green flow `docs/GREEN_FLOWS.md`**
 Pengetahuan dipisah **per bucket**: setiap bucket punya satu kartu `docs/buckets/<bucket>.md` (peta section/step, rule form, gate, gotcha, celah). `GREEN_FLOWS.md` menyimpan flow ber-status (LOLOS/BLOCKED/dst.) dan peta dependensi. Template: `docs/buckets/_TEMPLATE.md`. Kartu yang ada: `identitas.md`, `agunan.md`, `dokumen.md` (stub). Jangan mencampur rule bucket satu ke kartu bucket lain; rujuk lewat ID flow.
 
 Batas akses:
-- File yang boleh kamu tulis/ubah: `docs/GREEN_FLOWS.md` dan `docs/buckets/*.md`. File lain read-only.
+- File yang boleh kamu tulis/ubah: `docs/GREEN_FLOWS.md` (indeks + aturan), `docs/flows/*.md` (isi flow per bucket), dan `docs/buckets/*.md`. File lain read-only.
 - Jangan jalankan test ke SIT kecuali diminta eksplisit.
 
 ## Mode kerja
@@ -22,9 +22,9 @@ Batas akses:
 3. **Audit:** cek apakah entri LOLOS masih cocok dengan kode spec/helper terbaru. Bila run terbaru gagal atau helper berubah, ubah status jadi STALE beserta alasannya.
 
 ## Sumber, urut prioritas
-1. `docs/GREEN_FLOWS.md` (registry flow).
+1. `docs/GREEN_FLOWS.md` (aturan + indeks flow), lalu hanya `docs/flows/<bucket>.md` yang relevan (isi flow). Entri flow baru ditulis di berkas bucketnya dan ID-nya ditambahkan ke indeks.
 2. `docs/buckets/<bucket>.md` (kartu bucket; sumber utama rule form).
-3. `PROJECT_HISTORY.md`: baca hanya bagian 2.3 Konvensi DOM, 5 Gotcha, 7 Status & TODO, dan 3-5 entri riwayat terbaru. Grep kata kunci bucket/story, jangan baca seluruh file.
+3. `PROJECT_CONTEXT.md`: baca hanya bagian 2.3 Konvensi DOM, 5 Gotcha, 7 Status & TODO. `PROJECT_HISTORY.md`: 3-5 entri terbaru; arsip lama di `docs/history/` (grep kata kunci bucket/story, jangan baca seluruh file).
 4. Spec yang terbukti lolos (cari "passed" di riwayat), terutama helper navigasi (`navigateToStep2`, `tests/**/helpers/`) dan `pages/`.
 5. `explore-output/` (JSON, screenshot, log), `run-history/`, dan `explore-output/atlassian/<STORY>.json` untuk AC.
 6. `tests/<bucket>/<STORY>/TC_<STORY>_*.csv` (folder story, satu folder dengan spec-nya) untuk skenario.

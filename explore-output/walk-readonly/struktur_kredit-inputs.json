@@ -1,0 +1,79 @@
+[
+  {
+    "name": "products.0.facility.0.finalPlafon",
+    "placeholder": "Masukkan nominal",
+    "type": "text",
+    "value": "",
+    "disabled": false
+  },
+  {
+    "name": "products.0.facility.0.finalTenorMonths",
+    "placeholder": "Masukkan tenor akhir (dalam bulan)",
+    "type": "text",
+    "value": "12",
+    "disabled": false
+  },
+  {
+    "name": "products.0.facility.0.usageDescription",
+    "placeholder": "Masukkan keterangan tujuan",
+    "type": "textarea",
+    "value": "",
+    "disabled": false
+  },
+  {
+    "name": "products.0.facility.0.interestSchema.0.startMonth",
+    "placeholder": "0",
+    "type": "text",
+    "value": "1",
+    "disabled": true
+  },
+  {
+    "name": "products.0.facility.0.interestSchema.0.endMonth",
+    "placeholder": "0",
+    "type": "text",
+    "value": "12",
+    "disabled": true
+  },
+  {
+    "name": "products.0.facility.0.interestSchema.0.effectiveRatePA",
+    "placeholder": "Bunga",
+    "type": "text",
+    "value": "",
+    "disabled": false
+  },
+  {
+    "name": "products.0.facility.0.interestSchema.0.flateRatePA",
+    "placeholder": "Bunga",
+    "type": "text",
+    "value": "",
+    "disabled": false
+  },
+  {
+    "name": "products.0.facility.0.creditFee.0.nominal",
+    "placeholder": "Nominal",
+    "type": "text",
+    "value": "",
+    "disabled": false
+  },
+  {
+    "name": "products.0.facility.0.creditFee.0.percentage",
+    "placeholder": "Presentase",
+    "type": "text",
+    "value": "",
+    "disabled": false
+  },
+  {
+    "name": "products.0.facility.0.creditFee.1.nominal",
+    "placeholder": "Nominal",
+    "type": "text",
+    "value": "",
+    "disabled": false
+  },
+  {
+    "name": "products.0.facility.0.creditFee.1.percentage",
+    "placeholder": "Presentase",
+    "type": "text",
+    "value": "",
+    "disabled": false
+  }
+]

@@ -1,0 +1,10 @@
+PUT 200 /lossvc/v1/sme/loans/01M86D9V7VSGWYPHT7TMR3RJ7G/forms/data_pribadi
+kartu awal: 5
+tombol header: 1
+teks tipe kartu 5: "Personal Guarantee"
+kartu 5 kosong: true (jumlah input KTP personal: 4)
+svg di header: 16 ; html: <div><div role="button" tabindex="0" class=" px-[20px] pt-[20px] false flex w-full cursor-pointer justify-between outline-hidden focus:outline-hidden "><div class="flex flex-col items-start"><div class=" flex items-center gap-[10px] font-semibold">Penjamin 5</div></div><span class="flex items-center gap-3"><span role="presentation"><div class="flex items-center justify-between gap-2"><div class="w-full"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trash2 lucide-trash-2 w-5 cursor-pointer stroke-red-500" aria-hidden="true"><path d="M10 11v6"></path><path d="M14 11v6"></path><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"></path><path d="M3 6h18"></path><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path></svg></div></div></span
+tombol terlihat: ["Riwayat","Data pribadi\nLengkap","Data pribadi tambahan\nLengkap","Lokasi & kondisi tempat tinggal\nLengkap","Data pekerjaan & keuangan\nLengkap","Data pribadi pasangan\nLengkap","Data pekerjaan pasangan\nLengkap","Data kontak darurat\nLengkap","Data penjamin\nBelum Lengkap","Referensi\nSudah diisi (opsional)","LBU\nLengkap","Pengecekan Dukcapil\nBelum dapat diakses","Pengecekan DHN DHIB\nBelum dapat diakses","Pengecekan SLIK\nBelum dapat diakses"]
+klik: Hapus
+DELETE 200 /lossvc/v1/sme/loans/01M86D9V7VSGWYPHT7TMR3RJ7G/forms/data_penjamin/01M8V0C63RQXMBFKGDD9E6WVFE
+kartu akhir: 4

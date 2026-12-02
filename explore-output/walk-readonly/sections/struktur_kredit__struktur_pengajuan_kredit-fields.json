@@ -1,0 +1,90 @@
+[
+  {
+    "name": "products.0.facility.0.finalPlafon",
+    "ph": "Masukkan nominal",
+    "type": "text",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "products.0.facility.0.finalTenorMonths",
+    "ph": "Masukkan tenor akhir (dalam bulan)",
+    "type": "text",
+    "value": "12",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "products.0.facility.0.usageDescription",
+    "ph": "Masukkan keterangan tujuan",
+    "type": "textarea",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "products.0.facility.0.interestSchema.0.startMonth",
+    "ph": "0",
+    "type": "text",
+    "value": "1",
+    "disabled": true,
+    "readonly": false
+  },
+  {
+    "name": "products.0.facility.0.interestSchema.0.endMonth",
+    "ph": "0",
+    "type": "text",
+    "value": "12",
+    "disabled": true,
+    "readonly": false
+  },
+  {
+    "name": "products.0.facility.0.interestSchema.0.effectiveRatePA",
+    "ph": "Bunga",
+    "type": "text",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "products.0.facility.0.interestSchema.0.flateRatePA",
+    "ph": "Bunga",
+    "type": "text",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "products.0.facility.0.creditFee.0.nominal",
+    "ph": "Nominal",
+    "type": "text",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "products.0.facility.0.creditFee.0.percentage",
+    "ph": "Presentase",
+    "type": "text",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "products.0.facility.0.creditFee.1.nominal",
+    "ph": "Nominal",
+    "type": "text",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "products.0.facility.0.creditFee.1.percentage",
+    "ph": "Presentase",
+    "type": "text",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  }
+]

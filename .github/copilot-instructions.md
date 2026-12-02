@@ -1,6 +1,6 @@
 # Copilot instructions
 
-Ikuti aturan di [AGENTS.md](../AGENTS.md) (root repo), lalu baca [PROJECT_HISTORY.md](../PROJECT_HISTORY.md) sebelum mengubah kode. Di akhir sesi, update `PROJECT_HISTORY.md` sesuai template di `AGENTS.md` bagian 3.
+Ikuti aturan di [AGENTS.md](../AGENTS.md) (root repo), lalu baca [PROJECT_CONTEXT.md](../PROJECT_CONTEXT.md) (DOM, Gotcha, Status) dan 3–5 entri teratas [PROJECT_HISTORY.md](../PROJECT_HISTORY.md) sebelum mengubah kode. Di akhir sesi, update `PROJECT_HISTORY.md` sesuai template di `AGENTS.md` bagian 3.
 
 ## Build, test, and lint
 
@@ -25,8 +25,8 @@ Tests use the live LAMOS SIT application and `.env` for configuration. Check a s
 
 ## Repository-specific conventions
 
-- Use the selector guidance in the “Konvensi DOM” table in [PROJECT_HISTORY.md](../PROJECT_HISTORY.md): prefer stable form `name` attributes over generated React `id` suffixes. Dropdown ids also contain dynamic suffixes; use their stable key/prefix and the shared `Dropdown` helper.
+- Use the selector guidance in the “Konvensi DOM” table in [PROJECT_CONTEXT.md](../PROJECT_CONTEXT.md): prefer stable form `name` attributes over generated React `id` suffixes. Dropdown ids also contain dynamic suffixes; use their stable key/prefix and the shared `Dropdown` helper.
 - LAMOS accordions are single-open and fields can appear after skeleton loading. Open sections one at a time and wait for locators/visibility instead of relying on immediate `count()` results.
 - Treat files beginning `// AUTO-GENERATED` as generator output: change `scripts/generators/generate-pages.js` or its exploration input, then regenerate. The generator does not overwrite manual files by default; do not force-overwrite them.
 - Preserve exact bucket directory casing (for example, `bucketCovenantTBO`). Do not overwrite or remove user-authored `pages/buckets/identitas/*Page.ts` or `pages/buckets/dokumen/DocumentBucketPage.ts` without permission.
-- If exploration reveals a new stable DOM selector pattern, add it to the “Konvensi DOM” table in `PROJECT_HISTORY.md`.
+- If exploration reveals a new stable DOM selector pattern, add it to the “Konvensi DOM” table in `PROJECT_CONTEXT.md`.

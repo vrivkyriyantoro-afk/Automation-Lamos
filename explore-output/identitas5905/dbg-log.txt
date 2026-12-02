@@ -1,0 +1,12 @@
+tombol match /Penjamin$/: 3 ; kartu: 3
+teks tombol: ["Data Penjamin","Penjamin","Penjamin"]
+add count: 2
+dialog tampil: true
+PATCH 200 /lossvc/v1/sme/loans/01M86D9V7VSGWYPHT7TMR3RJ7G/verifications/cancels :: {"responseMessage":"OK","statusCode":200}
+
+kartu setelah konfirmasi: 4
+POST 201 /lossvc/v1/sme/loans/01M86D9V7VSGWYPHT7TMR3RJ7G/forms/data_penjamin :: {"id":"01M8V0C2JB02RHEWQS9AFXC69X","responseMessage":"Created","statusCode":201}
+
+POST 201 /lossvc/v1/sme/loans/01M86D9V7VSGWYPHT7TMR3RJ7G/forms/data_penjamin :: {"id":"01M8V0C63RQXMBFKGDD9E6WVFE","responseMessage":"Created","statusCode":201}
+
+kartu setelah klik kedua: 5 ; dialog lagi: false

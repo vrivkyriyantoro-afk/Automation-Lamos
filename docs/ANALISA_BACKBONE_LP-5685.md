@@ -92,7 +92,7 @@ S2CML-4890 Part 2 — Stepper & Save               [In Development] ⚠️
 
 | Key | Judul | Status | TC di repo |
 |---|---|---|---|
-| `S2CML-4889` | Add Agunan/Collaterals Part 1 | **In Development** | 19 TC ✅ |
+| `S2CML-4889` | Add Agunan/Collaterals Part 1 | **In Development** | 18 TC ✅ |
 | `S2CML-4890` | Add Agunan/Collaterals Part 2 | **In Development** | 25 TC ✅ |
 | `S2WP-4876` | [FE] Modal Stepper UI & Search Existing Collateral | In SIT | — |
 | `S2WP-5192` | [FE/Integration] Search Existing Collateral API dari CLS | In SIT | — |
@@ -116,7 +116,7 @@ S2CML-5419 [In SIT] ──> S2CML-5665 Hasil Penilaian [In SIT]
 
 | Key | Judul | Status | TC di repo |
 |---|---|---|---|
-| `S2CML-5419` | Detailing Form Informasi Umum Agunan | In SIT | 21 TC 🟡 penomoran masih `TC-4889-xx` |
+| `S2CML-5419` | Detailing Form Informasi Umum Agunan | In SIT | 20 TC 🟡 penomoran masih `TC-4889-xx` |
 | `S2CML-5665` | Input Data Hasil Penilaian Agunan | In SIT | ❌ belum ada |
 | `S2WP-5061` | [FE] Master informations from backend | Done | — |
 | `S2WP-5062` | [FE] Logic pengisian Detailing Form Informasi Umum | Done | — |

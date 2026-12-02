@@ -10,7 +10,11 @@ TC-4889-03,Perorangan & Badan Usaha,Modul 1: Search Agunan & CLS Paripasu,Valida
 4. Biarkan seluruh field optional kosong.
 5. Klik Cari dan periksa hasilnya.",Pencarian diproses menggunakan kriteria wajib saja. Field optional kosong diabaikan dan tidak menghalangi data yang memenuhi kriteria wajib untuk ditampilkan.,Jira S2CML-4889
 TC-4889-04,Perorangan & Badan Usaha,Modul 1: Search Agunan & CLS Paripasu,Validasi Pencarian Ulang setelah Data Agunan Tidak Ditemukan,Positive,Medium,Tersedia dua set kriteria: satu tidak memiliki kecocokan di CLS dan satu memiliki kecocokan.,"1. Isi Jenis Agunan, Bukti Kepemilikan, dan opsional Kecamatan/Kelurahan.
-2. Klik Cari.","Sistem query dengan Jenis Agunan (Exact Match), Bukti Kepemilikan (Include Match), Kecamatan (Exact Match), Kelurahan (Exact Match); field kosong diabaikan, field terisi digabung dengan operator AND.",Epic: https://bank-sinarmas.atlassian.net/browse/LP-5685 Story: https://bank-sinarmas.atlassian.net/browse/S2CML-4889
+2. Klik Cari.","Sistem query dengan Jenis Agunan (Exact Match), Bukti Kepemilikan (Include Match)
+NOTED:
+Untuk search sudah expected sesuai dengan thread berikut
+[SME - SIT Confirm terkait hasil search ""F0419 - Saham""] serach agunan
+https://chat.google.com/room/AAQAFKPf8Qw/1rdpqfvlhIM/1rdpqfvlhIM?cls=10",Epic: https://bank-sinarmas.atlassian.net/browse/LP-5685 Story: https://bank-sinarmas.atlassian.net/browse/S2CML-4889
 TC-4889-05,Perorangan & Badan Usaha,Modul 1: Search Agunan & CLS Paripasu,Validasi Tombol Tambah Agunan Baru Sebelum dan Sesudah Pencarian,Positive,High,Modal belum dibuka dan pencarian belum dilakukan pada sesi modal yang akan diuji.,"Klik Tambah Agunan.
 2. Periksa keberadaan tombol Tambah Agunan Baru sebelum pencarian.
 3. Isi seluruh kriteria wajib.
@@ -29,7 +33,7 @@ TC-4889-08,Perorangan & Badan Usaha,Modul 1: Search Agunan & CLS Paripasu,Valida
 3. Pilih agunan dari hasil pencarian.
 4. Klik Lanjutkan.
 5. Bandingkan data yang dimuat dengan agunan yang dipilih.",Sistem mengizinkan proses dilanjutkan dan memuat data agunan existing yang dipilih untuk proses pada Part 2.,Jira S2CML-4889
-TC-4889-09,Perorangan & Badan Usaha,Modul 1: Search Agunan & CLS Paripasu,Validasi Sistem Memblokir Reuse Agunan Existing dengan Paripasu = N,Positive,High,Tersedia agunan existing dengan Paripasu = N dan belum digunakan pada pengajuan yang sama.,"Siapkan agunan existing dengan Paripasu = N yang belum digunakan pada pengajuan yang sama.
+TC-4889-09,Perorangan & Badan Usaha,Modul 1: Search Agunan & CLS Paripasu,Validasi Sistem Memblokir Reuse Agunan Existing dengan Paripasu = N / T,Positive,High,Tersedia agunan existing dengan Paripasu = N dan belum digunakan pada pengajuan yang sama.,"Siapkan agunan existing dengan Paripasu = N yang belum digunakan pada pengajuan yang sama.
 2. Cari agunan tersebut.
 3. Pilih agunan dari hasil pencarian.
 4. Coba lanjutkan proses reuse.",Sistem tidak mengizinkan AO melanjutkan reuse agunan dengan Paripasu = N.,Epic: https://bank-sinarmas.atlassian.net/browse/LP-5685 Story: https://bank-sinarmas.atlassian.net/browse/S2CML-4889
@@ -49,15 +53,12 @@ TC-4889-12,Perorangan & Badan Usaha,Modul 1: Search Agunan & CLS Paripasu,Valida
 TC-4889-13,Perorangan & Badan Usaha,Modul 1: Search Agunan & CLS Paripasu,Validasi Sistem Memblokir Reuse Agunan Existing dengan Penggunaan Tepat 100%,Positive,High,"Tersedia agunan existing dengan Paripasu = Y, penggunaan 100%, dan belum digunakan pada pengajuan yang sama.","Cari agunan sesuai data uji.
 2. Pilih agunan tersebut.
 3. Coba lanjutkan proses melalui tombol Lanjutkan.",Sistem memblokir reuse karena seluruh nilai agunan sudah digunakan.,Jira S2CML-4889
-TC-4889-14,Perorangan & Badan Usaha,Modul 1: Search Agunan & CLS Paripasu,Validasi Sistem Memblokir Reuse Agunan Existing dengan Paripasu = N,Positive,High,Tersedia agunan existing dengan Paripasu = N dan belum digunakan pada pengajuan yang sama.,"Cari agunan sesuai data uji.
-2. Pilih agunan tersebut.
-3. Coba lanjutkan proses melalui tombol Lanjutkan.",Sistem memblokir reuse sehingga AO tidak dapat melanjutkan penggunaan agunan tersebut.,Jira S2CML-4889
-TC-4889-15,Perorangan & Badan Usaha,Modul 1: Search Agunan & CLS Paripasu,"Validasi Permutasi filter ""cari agunan""",Positive,High,User di halaman pencarian agunan,"1) Isi filter dengan berbagai kombinasi (satu filter, dua filter, semua filter)
+TC-4889-14,Perorangan & Badan Usaha,Modul 1: Search Agunan & CLS Paripasu,"Validasi Permutasi filter ""cari agunan""",Positive,High,User di halaman pencarian agunan,"1) Isi filter dengan berbagai kombinasi (satu filter, dua filter, semua filter)
 2) Klik Cari",Hasil sesuai kombinasi filter yang dipilih,Modul: Search agunan
-TC-4889-16,Perorangan & Badan Usaha,Modul 1: Search Agunan & CLS Paripasu,Validasi Field mandatory pada pencarian,Negative,High,Halaman pencarian terbuka,"1) Kosongkan field mandatory
+TC-4889-15,Perorangan & Badan Usaha,Modul 1: Search Agunan & CLS Paripasu,Validasi Field mandatory pada pencarian,Negative,High,Halaman pencarian terbuka,"1) Kosongkan field mandatory
 2) Klik Cari","Validasi muncul pada field wajib, pencarian tidak dijalankan",Modul: Search agunan
-TC-4889-17,Perorangan & Badan Usaha,Modul 1: Search Agunan & CLS Paripasu,Validasi Time out saat memilih agunan,Negative,High,Hasil pencarian tampil; simulasikan time out,"1) Pilih salah satu agunan
+TC-4889-16,Perorangan & Badan Usaha,Modul 1: Search Agunan & CLS Paripasu,Validasi Time out saat memilih agunan,Negative,High,Hasil pencarian tampil; simulasikan time out,"1) Pilih salah satu agunan
 2) Sistem time out","Muncul pesan error yang sesuai, user bisa mencoba lagi, tidak ada data tersimpan setengah jalan",Modul: Search agunan
-TC-4889-18,Perorangan & Badan Usaha,Modul 1: Search Agunan & CLS Paripasu,Validasi Agunan tanpa sisa nilai wajar,Negative,High,Agunan dengan sisa nilai wajar = 0,1) Pilih agunan tersebut,Agunan tidak bisa dipilih / muncul pesan bahwa tidak ada sisa nilai wajar,Modul: Search agunan
-TC-4889-19,Perorangan & Badan Usaha,Modul 1: Search Agunan & CLS Paripasu,Validasi Agunan sudah ditambahkan di pengajuan ini,Negative,High,Agunan sudah ada di pengajuan,"1) Cari agunan yang sama
+TC-4889-17,Perorangan & Badan Usaha,Modul 1: Search Agunan & CLS Paripasu,Validasi Agunan tanpa sisa nilai wajar,Negative,High,Agunan dengan sisa nilai wajar = 0,1) Pilih agunan tersebut,Agunan tidak bisa dipilih / muncul pesan bahwa tidak ada sisa nilai wajar,Modul: Search agunan
+TC-4889-18,Perorangan & Badan Usaha,Modul 1: Search Agunan & CLS Paripasu,Validasi Agunan sudah ditambahkan di pengajuan ini,Negative,High,Agunan sudah ada di pengajuan,"1) Cari agunan yang sama
 2) Pilih","Muncul penanda/pesan agunan telah ditambahkan, tidak bisa ditambahkan ulang",Modul: Search agunan

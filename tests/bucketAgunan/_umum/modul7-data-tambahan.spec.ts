@@ -3,21 +3,16 @@ import 'dotenv/config';
 import { LoginPage } from '../../../pages/base/LoginPage';
 
 /**
- * Test Suite: Story S2CML-4889 / S2CML-4890 - Modul 7: Data Tambahan Agunan (Perseorangan)
+ * Test Suite: Story S2CML-5445 / S2CML-4981 - Modul 7: Data Tambahan Agunan (Perseorangan)
  * Target Debitur: Individual / Perseorangan (debtorType=individual)
  * Application ID: 01M4F7TNSCSHEDB5G3WTSP7HDY
  * Sumber Acuan:
  *   - CSV Test Case: fixtures/sources/TemplateAutomateLamos - Sheet1.csv
- *     (TC-4889-49 s.d TC-4889-53 milik S2CML-4889; TC-5445-01 s.d TC-5445-08 milik S2CML-5445 / S2CML-4981)
+ *     (TC-5445-01 s.d TC-5445-15 milik S2CML-5445 / S2CML-4981)
  *   - Figma: Node 6124:461698 (hayDfdzm40LHECLlcVsebo)
  * Skenario:
- *   1. TC-4889-49: Sifat agunan Housing -> Step 2 "Data tambahan agunan", dropdown "Sifat agunan jaminan*" -> opsi [Eligible, Non Eligible]
- *   2. TC-4889-50: Sifat agunan Kendaraan -> Step 2, dropdown "Sifat agunan jaminan*" -> opsi [Eligible, Non Eligible]
- *   3. TC-4889-51: Sifat agunan Cash -> Step 2, dropdown "Sifat agunan jaminan*" -> opsi [Eligible, Non Eligible]
- *   4. TC-4889-52: Cash F09/F10/F11/F15 field informasi -> Bukti pemilikan* & pertanyaan Bank Sinarmas (Ya/Tidak) tampil
- *   5. TC-4889-53: Cash selain F09/F10/F11/F15 -> Hanya Bukti pemilikan*, pertanyaan Bank Sinarmas tidak tampil
- *   6. TC-5445-01 & TC-5445-02: CIF default state (kosong, placeholder, Cek nonaktif) & CIF filled (Cek aktif biru)
- *   7. TC-5445-08: Agunan tidak tersimpan di Bank Sinarmas (Pilih "Tidak" -> field CIF hilang, muncul input manual "Instansi penerbit*" mandatory)
+ *   1. TC-5445-01 & TC-5445-02: CIF default state (kosong, placeholder, Cek nonaktif) & CIF filled (Cek aktif biru)
+ *   2. TC-5445-08: Agunan tidak tersimpan di Bank Sinarmas (Pilih "Tidak" -> field CIF hilang, muncul input manual "Instansi penerbit*" mandatory)
  * Visual Evidence:
  *   - Kotak merah: outline: 3px solid red, outlineOffset: 2px
  */
@@ -25,7 +20,7 @@ import { LoginPage } from '../../../pages/base/LoginPage';
 const DEFAULT_APP_ID = process.env.DEBITUR_TARGET || '01M4F7TNSCSHEDB5G3WTSP7HDY';
 const TARGET_URL = `https://los-fe-lamos-sit.devs.banksinarmas.com/lamos/credit-application/${DEFAULT_APP_ID}/create?bucket=agunan&debtorType=individual`;
 
-test.describe('S2CML-4889: Modul 7 - Data Tambahan Agunan (Perseorangan)', () => {
+test.describe('S2CML-5445: Modul 7 - Data Tambahan Agunan Cash Collateral (Perseorangan)', () => {
   test.beforeEach(async ({ page }) => {
     test.setTimeout(180000);
     const login = new LoginPage(page);
@@ -80,203 +75,6 @@ test.describe('S2CML-4889: Modul 7 - Data Tambahan Agunan (Perseorangan)', () =>
       await page.keyboard.press('Escape');
     }
   }
-
-  test('TC-4889-49: Sifat agunan Housing - Opsi Eligible / Non Eligible', async ({ page }, testInfo) => {
-    console.log('Menjalankan TC-4889-49: Sifat agunan Housing');
-    await navigateToStep2(page, 'Tanah');
-
-    // 1. Kondisi BEFORE: Cari dropdown Sifat agunan jaminan
-    const sifatCombobox = page.locator('[role="combobox"]').filter({ hasText: /sifat agunan jaminan/i }).first();
-    await expect(sifatCombobox).toBeVisible({ timeout: 15000 });
-
-    // Highlight Before
-    await sifatCombobox.evaluate((el) => {
-      el.style.outline = '3px solid red';
-      el.style.outlineOffset = '2px';
-    });
-    await testInfo.attach('Eviden TC-4889-49: BEFORE - Dropdown Sifat Agunan Housing Ditutup', {
-      body: await page.screenshot({ fullPage: false }),
-      contentType: 'image/png'
-    });
-
-    // 2. Kondisi AFTER: Buka dropdown dan verifikasi opsi
-    await sifatCombobox.click();
-    await page.waitForTimeout(800);
-
-    const listbox = page.locator('[role="listbox"]:visible, ul:visible').first();
-    await expect(listbox).toBeVisible({ timeout: 10000 });
-
-    const rawOptions = await listbox.locator('li, [role="option"]').allInnerTexts();
-    const cleanOptions = rawOptions.map(t => t.trim()).filter(t => t.length > 0);
-    console.log('[TC-4889-49] Opsi Sifat Housing:', cleanOptions);
-
-    expect(cleanOptions).toContain('Eligible');
-    expect(cleanOptions).toContain('Non Eligible');
-
-    // Highlight After
-    await listbox.evaluate((el) => {
-      el.style.outline = '3px solid red';
-      el.style.outlineOffset = '2px';
-    });
-    await testInfo.attach('Eviden TC-4889-49: AFTER - Opsi Dropdown Sifat Housing Tampil [Eligible, Non Eligible]', {
-      body: await page.screenshot({ fullPage: false }),
-      contentType: 'image/png'
-    });
-
-    await closeModalSafely(page);
-  });
-
-  test('TC-4889-50: Sifat agunan Vehicle - Opsi Eligible / Non Eligible', async ({ page }, testInfo) => {
-    console.log('Menjalankan TC-4889-50: Sifat agunan Vehicle');
-    await navigateToStep2(page, 'Kendaraan');
-
-    // 1. Kondisi BEFORE: Dropdown Sifat agunan jaminan pada Kendaraan
-    const sifatCombobox = page.locator('[role="combobox"]').filter({ hasText: /sifat agunan jaminan/i }).first();
-    await expect(sifatCombobox).toBeVisible({ timeout: 15000 });
-
-    await sifatCombobox.evaluate((el) => {
-      el.style.outline = '3px solid red';
-      el.style.outlineOffset = '2px';
-    });
-    await testInfo.attach('Eviden TC-4889-50: BEFORE - Dropdown Sifat Agunan Vehicle Ditutup', {
-      body: await page.screenshot({ fullPage: false }),
-      contentType: 'image/png'
-    });
-
-    // 2. Kondisi AFTER: Buka dropdown dan verifikasi opsi
-    await sifatCombobox.click();
-    await page.waitForTimeout(800);
-
-    const listbox = page.locator('[role="listbox"]:visible, ul:visible').first();
-    await expect(listbox).toBeVisible({ timeout: 10000 });
-
-    const rawOptions = await listbox.locator('li, [role="option"]').allInnerTexts();
-    const cleanOptions = rawOptions.map(t => t.trim()).filter(t => t.length > 0);
-    console.log('[TC-4889-50] Opsi Sifat Vehicle:', cleanOptions);
-
-    expect(cleanOptions).toContain('Eligible');
-    expect(cleanOptions).toContain('Non Eligible');
-
-    await listbox.evaluate((el) => {
-      el.style.outline = '3px solid red';
-      el.style.outlineOffset = '2px';
-    });
-    await testInfo.attach('Eviden TC-4889-50: AFTER - Opsi Dropdown Sifat Vehicle Tampil [Eligible, Non Eligible]', {
-      body: await page.screenshot({ fullPage: false }),
-      contentType: 'image/png'
-    });
-
-    await closeModalSafely(page);
-  });
-
-  test('TC-4889-51: Sifat agunan Cash - Opsi Eligible / Non Eligible', async ({ page }, testInfo) => {
-    console.log('Menjalankan TC-4889-51: Sifat agunan Cash');
-    await navigateToStep2(page, 'F11 - Deposito');
-
-    // 1. Kondisi BEFORE: Dropdown Sifat agunan jaminan pada Cash (F11 Deposito)
-    const sifatCombobox = page.locator('[role="combobox"]').filter({ hasText: /sifat agunan jaminan/i }).first();
-    await expect(sifatCombobox).toBeVisible({ timeout: 15000 });
-
-    await sifatCombobox.evaluate((el) => {
-      el.style.outline = '3px solid red';
-      el.style.outlineOffset = '2px';
-    });
-    await testInfo.attach('Eviden TC-4889-51: BEFORE - Dropdown Sifat Agunan Cash Ditutup', {
-      body: await page.screenshot({ fullPage: false }),
-      contentType: 'image/png'
-    });
-
-    // 2. Kondisi AFTER: Buka dropdown dan verifikasi opsi
-    await sifatCombobox.click();
-    await page.waitForTimeout(800);
-
-    const listbox = page.locator('[role="listbox"]:visible, ul:visible').first();
-    await expect(listbox).toBeVisible({ timeout: 10000 });
-
-    const rawOptions = await listbox.locator('li, [role="option"]').allInnerTexts();
-    const cleanOptions = rawOptions.map(t => t.trim()).filter(t => t.length > 0);
-    console.log('[TC-4889-51] Opsi Sifat Cash:', cleanOptions);
-
-    expect(cleanOptions).toContain('Eligible');
-    expect(cleanOptions).toContain('Non Eligible');
-
-    await listbox.evaluate((el) => {
-      el.style.outline = '3px solid red';
-      el.style.outlineOffset = '2px';
-    });
-    await testInfo.attach('Eviden TC-4889-51: AFTER - Opsi Dropdown Sifat Cash Tampil [Eligible, Non Eligible]', {
-      body: await page.screenshot({ fullPage: false }),
-      contentType: 'image/png'
-    });
-
-    await closeModalSafely(page);
-  });
-
-  test('TC-4889-52: Cash F09/F10/F11/F15: Field Informasi Cash Collateral & Pertanyaan Bank Sinarmas', async ({ page }, testInfo) => {
-    console.log('Menjalankan TC-4889-52: Cash F09/F10/F11/F15 field informasi');
-    await navigateToStep2(page, 'F11 - Deposito');
-
-    // Verifikasi field Bukti pemilikan* mandatory dan section Informasi cash collateral
-    const labelBukti = page.locator('label, div > span').filter({ hasText: /^Bukti pemilikan/i }).first();
-    await expect(labelBukti).toBeVisible({ timeout: 15000 });
-    const textBukti = await labelBukti.innerText();
-    expect(textBukti).toContain('*');
-
-    // Verifikasi pertanyaan "Apakah agunan tersimpan di Bank Sinarmas?*"
-    const radiogroupBankSinarmas = page.locator('[role="radiogroup"]').first();
-    await expect(radiogroupBankSinarmas).toBeVisible({ timeout: 15000 });
-
-    const radioYa = radiogroupBankSinarmas.locator('div, span, label').filter({ hasText: /^Ya$/i }).first();
-    const radioTidak = radiogroupBankSinarmas.locator('div, span, label').filter({ hasText: /^Tidak$/i }).first();
-    await expect(radioYa).toBeVisible({ timeout: 10000 });
-    await expect(radioTidak).toBeVisible({ timeout: 10000 });
-
-    // Highlight Bukti pemilikan & Radio Group
-    await labelBukti.evaluate((el) => {
-      el.style.outline = '3px solid red';
-      el.style.outlineOffset = '2px';
-    });
-    await radiogroupBankSinarmas.evaluate((el) => {
-      el.style.outline = '3px solid red';
-      el.style.outlineOffset = '2px';
-    });
-
-    await testInfo.attach('Eviden TC-4889-52: Section Informasi Cash Collateral (Bukti Pemilikan* & Radio Bank Sinarmas Tampil)', {
-      body: await page.screenshot({ fullPage: false }),
-      contentType: 'image/png'
-    });
-
-    await closeModalSafely(page);
-  });
-
-  test('TC-4889-53: Cash selain F09/F10/F11/F15: Pertanyaan Bank Sinarmas Tidak Tampil', async ({ page }, testInfo) => {
-    console.log('Menjalankan TC-4889-53: Cash selain F09/F10/F11/F15 (mis. F041401 - Reksadana)');
-    // F041401 - Reksadana adalah cash collateral non F09/F10/F11/F15
-    await navigateToStep2(page, 'F041401 - Reksadana');
-
-    // Bukti pemilikan* tetap tampil
-    const labelBukti = page.locator('label, div > span').filter({ hasText: /^Bukti pemilikan/i }).first();
-    await expect(labelBukti).toBeVisible({ timeout: 15000 });
-
-    // Pertanyaan Apakah agunan tersimpan di Bank Sinarmas? TIDAK tampil
-    const radiogroupBankSinarmas = page.locator('[role="radiogroup"]').filter({ hasText: /Apakah agunan tersimpan di Bank Sinarmas/i });
-    const isRadiogroupVisible = await radiogroupBankSinarmas.isVisible().catch(() => false);
-    console.log('[TC-4889-53] Radiogroup Bank Sinarmas visible pada Reksadana:', isRadiogroupVisible);
-    expect(isRadiogroupVisible).toBeFalsy();
-
-    // Highlight Bukti Pemilikan
-    await labelBukti.evaluate((el) => {
-      el.style.outline = '3px solid red';
-      el.style.outlineOffset = '2px';
-    });
-
-    await testInfo.attach('Eviden TC-4889-53: Cash Non F09-F15 (Hanya Bukti Pemilikan, Radio Bank Sinarmas Tidak Tampil)', {
-      body: await page.screenshot({ fullPage: false }),
-      contentType: 'image/png'
-    });
-
-    await closeModalSafely(page);
-  });
 
   test('TC-5445-01 & TC-5445-02: CIF Default State & Tombol Cek Aktif Saat Diisi Angka', async ({ page }, testInfo) => {
     console.log('Menjalankan TC-5445-01 & TC-5445-02: CIF Default State & Filled State');

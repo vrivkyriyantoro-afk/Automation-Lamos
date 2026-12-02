@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./.env)",
+      "Read(./explore-output/atlassian/graph-LP-5685.json)",
+      "Read(./run-history/**)",
+      "Read(./playwright-report/**)",
+      "Read(./playwright-report-bdd/**)",
+      "Read(./.features-gen/**)",
+      "Read(./fixtures/files/**)",
+      "Read(./node_modules/**)"
+    ]
+  }
+}

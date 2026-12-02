@@ -1,0 +1,322 @@
+[
+  {
+    "name": "name",
+    "ph": "Masukkan nama usaha",
+    "type": "text",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "",
+    "ph": "",
+    "type": "radio",
+    "value": "true",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "",
+    "ph": "",
+    "type": "radio",
+    "value": "false",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "jangkaCepatSupplier",
+    "ph": "Masukkan jumlah hari",
+    "type": "number",
+    "value": "0",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "jangkaLamaSupplier",
+    "ph": "Masukkan jumlah hari",
+    "type": "number",
+    "value": "0",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "cashSupplier",
+    "ph": "Masukkan persentase",
+    "type": "text",
+    "value": "0",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "tempoSupplier",
+    "ph": "Masukkan persentase",
+    "type": "text",
+    "value": "0",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "skemaPembelianSupplier",
+    "ph": "Jelaskan skema pembelian ke supplier",
+    "type": "textarea",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "inventoryDays",
+    "ph": "Masukkan jumlah hari",
+    "type": "number",
+    "value": "0",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "detailInventory",
+    "ph": "Jelaskan detail inventory",
+    "type": "textarea",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "jumlahCustomer",
+    "ph": "Masukkan jumlah customer",
+    "type": "number",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "jangkaCepatCustomer",
+    "ph": "Masukkan jumlah hari",
+    "type": "number",
+    "value": "0",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "jangkaLamaCustomer",
+    "ph": "Masukkan jumlah hari",
+    "type": "number",
+    "value": "0",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "cashCustomer",
+    "ph": "Masukkan persentase",
+    "type": "text",
+    "value": "0",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "tempoCustomer",
+    "ph": "Masukkan persentase",
+    "type": "text",
+    "value": "0",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "skemaPenjualanCustomer",
+    "ph": "Jelaskan skema penjualan ke customer",
+    "type": "textarea",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "",
+    "ph": "",
+    "type": "radio",
+    "value": "true",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "",
+    "ph": "",
+    "type": "radio",
+    "value": "false",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "namaBrand",
+    "ph": "Masukkan nama brand/merk",
+    "type": "text",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "",
+    "ph": "",
+    "type": "radio",
+    "value": "true",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "",
+    "ph": "",
+    "type": "radio",
+    "value": "false",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "ketersediaanBahanBaku",
+    "ph": "Jelaskan ketersediaan sumber bahan baku",
+    "type": "textarea",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "",
+    "ph": "",
+    "type": "radio",
+    "value": "true",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "",
+    "ph": "",
+    "type": "radio",
+    "value": "false",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "",
+    "ph": "",
+    "type": "radio",
+    "value": "true",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "",
+    "ph": "",
+    "type": "radio",
+    "value": "false",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "riwayatPerkembanganUsaha",
+    "ph": "Jelaskan riwayat usaha sejak pertama berdiri",
+    "type": "textarea",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "detailProspekUsaha",
+    "ph": "Masukkan detail prospek usaha",
+    "type": "text",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "analisaResiko.0.uraianDetail",
+    "ph": "Jelaskan uraian detail",
+    "type": "textarea",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "analisaResiko.0.mitigasi",
+    "ph": "Jelaskan mitigasi resiko",
+    "type": "textarea",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "detailModusOperandi",
+    "ph": "Jelaskan detail modus operandi",
+    "type": "textarea",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "",
+    "ph": "",
+    "type": "radio",
+    "value": "true",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "",
+    "ph": "",
+    "type": "radio",
+    "value": "false",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "summary",
+    "ph": "Jelaskan singkat kapan peak/low season terjadi",
+    "type": "text",
+    "value": "test",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "kompetitorTerbesar",
+    "ph": "Jelaskan kompetitor terbesar usaha debitur",
+    "type": "textarea",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "kelebihanUsahaDebiturKompetitor",
+    "ph": "Jelaskan kelebihan usaha debitur dibanding competitor sejenis",
+    "type": "textarea",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "strategiHadapiKompetitor",
+    "ph": "Masukkan strategi menghadapi kompetitor (usaha sejenis)",
+    "type": "text",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "",
+    "ph": "",
+    "type": "radio",
+    "value": "true",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "",
+    "ph": "",
+    "type": "radio",
+    "value": "false",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "arFinancing",
+    "ph": "Jelaskan AR Financing debitur",
+    "type": "textarea",
+    "value": "test2",
+    "disabled": false,
+    "readonly": false
+  }
+]

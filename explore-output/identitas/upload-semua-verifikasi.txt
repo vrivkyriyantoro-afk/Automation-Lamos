@@ -15,14 +15,10 @@ File .pdf
 1
 	
 
-Debitur : Agus
+Debitur : CV Makmur Abadi
 
 	
-NIK_3200000000000006.txt
-
-Sedang mengimpor...
-
-NIK_3200000000000006.txt
+NPWP_3578241603710992.txt
 
 Sedang mengimpor...
 
@@ -40,14 +36,10 @@ Kelola file
 2
 	
 
-Penjamin 1 : ERIN
+Pengurus dan pemegang saham : RIKA APRIANTINI
 
 	
-NIK_3205335802980003.txt
-
-Sedang mengimpor...
-
-NIK_3205335802980003.txt
+NIK_3578222901790002.txt
 
 Sedang mengimpor...
 
@@ -65,14 +57,10 @@ Kelola file
 3
 	
 
-Pasangan penjamin : RENALDY KUSUMA
+Pengurus dan pemegang saham : PT Bintang Sejahtera
 
 	
-NIK_3277010909850013.txt
-
-Sedang mengimpor...
-
-NIK_3277010909850013.txt
+NPWP_3578241603710991.txt
 
 Sedang mengimpor...
 
@@ -90,14 +78,10 @@ Kelola file
 4
 	
 
-Penjamin 2 : TEGAR JATI WICAKSONO
+Penjamin 1 : MULYADI
 
 	
-NIK_3373041608960002.txt
-
-Sedang mengimpor...
-
-NIK_3373041608960002.txt
+NIK_3524123011650001.txt
 
 Sedang mengimpor...
 
@@ -115,14 +99,10 @@ Kelola file
 5
 	
 
-Pasangan penjamin : NENDEN NUGRAHA
+Pasangan penjamin : MUNAWAROH
 
 	
-NIK_3211146311760006.txt
-
-Sedang mengimpor...
-
-NIK_3211146311760006.txt
+NIK_3209244711730001.txt
 
 Sedang mengimpor...
 
@@ -140,13 +120,9 @@ Kelola file
 6
 	
 
-Penjamin 3 : PT Bintang Sejahtera
+Penjamin 2 : PT Bintang Sejahtera
 
 	
-NPWP_3578241603710991.txt
-
-Sedang mengimpor...
-
 NPWP_3578241603710991.txt
 
 Sedang mengimpor...
@@ -165,14 +141,10 @@ Kelola file
 7
 	
 
-Pengurus dan pemegang saham : PIPIT NILA WARDANI
+Pengurus dan pemegang saham : ABDUL MADJID
 
 	
-NIK_3205335802980003.txt
-
-Sedang mengimpor...
-
-NIK_3302265910820003.txt
+NIK_1571072702470001.txt
 
 Sedang mengimpor...
 
@@ -190,39 +162,10 @@ Kelola file
 8
 	
 
-Pengurus dan pemegang saham : HANDHIANTO SURYO KENTJONO
+Pengurus dan pemegang saham : PT Bintang Holding
 
 	
-NIK_3171030309630002.txt
-
-Sedang mengimpor...
-
-NIK_3171030309630002.txt
-
-Sedang mengimpor...
-
-	
-document-10mb.pdf
-
-10 MB
-
-	
-
-Kelola file
-
-
-
-9
-	
-
-Pengurus dan pemegang saham : CV Makmur Abadi
-
-	
-NPWP_3578241603710992.txt
-
-Sedang mengimpor...
-
-NPWP_3578241603710992.txt
+NPWP_3578241603710993.txt
 
 Sedang mengimpor...
 

@@ -1,0 +1,13 @@
+{
+  "_catatan": "Entitas modal 'Lengkapi file SLIK' untuk App ID 01M7VT0M7QEHB7EJ92SCWDJQD3 (urut baris modal). Nilai dari halaman SIT (spec read-*).",
+  "entities": [
+    { "row": 1, "label": "Debitur", "type": "NIK", "id": "3302265910820003", "name": "PIPIT NILA WARDANI", "gender": "P", "dob": "19821019" },
+    { "row": 2, "label": "Pasangan debitur", "type": "NIK", "id": "3524123011650001", "name": "MULYADI", "gender": "L", "dob": "19651130" },
+    { "row": 3, "label": "Penjamin 1", "type": "NIK", "id": "3171030309630002", "name": "HANDHIANTO SURYO KENTJONO", "gender": "L", "dob": "19630903" },
+    { "row": 4, "label": "Penjamin 2 (badan usaha)", "type": "NPWP", "id": "3578241603710993", "name": "PT SUMBER REJEKI",
+      "pengurus": [
+        { "name": "RIKA APRIANTINI", "id": "3215035304870004", "gender": "P", "posisi": "PEMILIK - Direktur Utama", "persen": "100" }
+      ] },
+    { "row": 5, "label": "Pengurus", "type": "NIK", "id": "3215035304870004", "name": "RIKA APRIANTINI", "gender": "P", "dob": "19870113" }
+  ]
+}

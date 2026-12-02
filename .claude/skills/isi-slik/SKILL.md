@@ -8,7 +8,7 @@ Argumen: `<APP_ID> [--hapus] [--tanpa-proses]`
 Skill MENULIS ke SIT. Pemanggilan = izin mengunggah file mock untuk App ID itu. `--hapus` (Hapus semua file) menghapus SEMUA file SLIK yang sudah ada, termasuk yang sudah diproses: konfirmasi ke user sebelum memakainya. Jangan menekan Kirim/Lanjutkan.
 
 ## 0. Siapkan
-1. Baca `docs/buckets/identitas.md` (rule tombol "Proses file .txt") dan entri `GF-IDENTITAS-PENGECEKAN-SLIK-UPLOAD` + `GF-IDENTITAS-PENGECEKAN-SLIK-REUPLOAD` di `docs/GREEN_FLOWS.md`.
+1. Baca `docs/buckets/identitas.md` (rule tombol "Proses file .txt") dan entri `GF-IDENTITAS-PENGECEKAN-SLIK-UPLOAD` + `GF-IDENTITAS-PENGECEKAN-SLIK-REUPLOAD` di `docs/flows/identitas.md`.
 2. PowerShell dari root repo, `--headed`, jangan run SIT paralel, run panjang `run_in_background`. Jangan cetak `.env`.
 3. PDF pendamping: `C:/Users/V50324/Downloads/document-10mb.pdf` (di luar repo; pakai garis miring biasa). Bila tidak ada, minta user.
 

@@ -18,7 +18,7 @@ import { bersihkanTanda, scrollKeElemen, tandaiKotakMerah } from '../_shared/evi
  * Pengambilan eviden visual untuk laporan bug & mismatch desain.
  * Setiap screenshot diberi penanda kotak merah pada elemen bermasalah.
  *
- * Output: tests/bucketAgunan/<story>/bug/*.png (4948: MISMATCH-01/02, 4949: BUG-01/MISMATCH-03)
+ * Output: tests/bucketAgunan/<story>/bug/*.png (4948: MISMATCH-01/02, 4949: BUG-01; MISMATCH-03 ditutup)
  */
 test.describe('Eviden Laporan Bug - Bucket Agunan', () => {
   test.beforeEach(async ({ page }) => {
@@ -114,25 +114,5 @@ test.describe('Eviden Laporan Bug - Bucket Agunan', () => {
     await bersihkanTanda(page);
   });
 
-  test('MISMATCH-03: Label tipe kepemilikan "Individu/Non Individu", bukan "Perorangan/Badan Usaha"', async ({ page }) => {
-    test.setTimeout(150000);
-    await loginAndOpen(page, APP_ID_PERORANGAN, 'individual');
-    await openStep3Kepemilikan(page, 'MIS03');
-
-    await pilihKategori(page, '005');
-    const tipe = tipeKepemilikanCombobox(page);
-    await expect(tipe).toBeVisible({ timeout: 15000 });
-    await tipe.click();
-    await page.waitForTimeout(1200);
-
-    const opsi = await readListboxOptions(page);
-    console.log('MISMATCH-03 Opsi tipe kepemilikan:', JSON.stringify(opsi));
-    expect(opsi.length, 'tepat 2 opsi').toBe(2);
-
-    const listbox = page.locator('[role="listbox"]:visible').first();
-    await tandaiKotakMerah(page, listbox, 'SIT: "Individu"/"Non Individu" | Expected matriks: "Perorangan"/"Badan Usaha"');
-
-    await page.screenshot({ path: 'tests/bucketAgunan/S2CML-4949/bug/MISMATCH-03-label-tipe-kepemilikan.png' });
-    await bersihkanTanda(page);
-  });
+  // MISMATCH-03 (label tipe kepemilikan Individu/Non Individu) DITUTUP 2026-12-01: sesuai Doc, bukan defect.
 });

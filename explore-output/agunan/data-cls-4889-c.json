@@ -1,0 +1,58 @@
+[
+  {
+    "id": "CLSA202607275166",
+    "nomor": "COL-2026-503",
+    "dicoba": [],
+    "jenisDipilih": "F041401 - Reksadana",
+    "dialogSetelahCari": "Tambah agunan Jenis agunan* F041401 - Reksadana Nomor bukti pemilikan* Nomor aplikasi agunan Cari Hasil pencarian Agunan Baru F0401 - Sertifikat Bank Indonesia (SBI) ID: CLSA202607275166 COL-2026-503 Pemilik agunan Obama Martin Luther Menampilkan 1 sampai 1 dari 1 item 1 Tampilan per halaman 5 10 25",
+    "dialogSetelahPilih": "Tambah agunan Jenis agunan* F041401 - Reksadana Nomor bukti pemilikan* Nomor aplikasi agunan Cari Hasil pencarian Agunan Baru F0401 - Sertifikat Bank Indonesia (SBI) ID: CLSA202607275166 COL-2026-503 Pemilik agunan Obama Martin Luther Rincian penilaian agunan Nilai wajar Rp 400.000.000 Nilai appraisal Rp 480.000.000 Sisa nilai appraisal Rp 217.152.000 Tanggal penilaian 15 Maret 2026 Rincian penggunaan agunan di fasilitas lain Rincian penggunaan agunan di fasilitas lain ID Fasilitas ID Pengajuan Persentase dijamin Nominal paripasu Status fasilitas CLSF002111202607236205 CLSATX202607273691 4.76% Rp 22.848.000 Aktif CLSF002037202607020710 CLSATX202611173988 50% Rp 240.000.000 Aktif Pilih Agunan Ini Menampilkan 1 sampai 1 dari 1 item 1 Tampilan per halaman 5 10 25",
+    "lanjutkan": "tidak ada"
+  },
+  {
+    "id": "CLSA202607275421",
+    "nomor": "COL-2026-0504",
+    "dicoba": [
+      "AN020299 - Aset Tetap dan Inventaris Lainnya: tidak ditemukan",
+      "AN020202 - Mesin: tidak ditemukan",
+      "AN999901 - Persediaan: tidak ditemukan"
+    ]
+  },
+  {
+    "id": "CLSA202607274780",
+    "nomor": "COL-2026-0501",
+    "dicoba": [
+      "AN020203 - Kendaraan: tidak ditemukan",
+      "AN020203 - Kendaraan - Dump Truck: tidak ditemukan",
+      "AN020203 - Kendaraan - Crane: tidak ditemukan"
+    ]
+  },
+  {
+    "id": "CLSA202607274780",
+    "nomor": "COL-2026-501",
+    "dicoba": [],
+    "jenisDipilih": "AN020203 - Kendaraan",
+    "dialogSetelahCari": "Tambah agunan Jenis agunan* AN020203 - Kendaraan Nomor bukti pemilikan* Cari Hasil pencarian Agunan Baru AN020203 - Kendaraan ID: CLSA202607274780 COL-2026-501 Pemilik agunan Obama Martin Luther Menampilkan 1 sampai 1 dari 1 item 1 Tampilan per halaman 5 10 25",
+    "dialogSetelahPilih": "Tambah agunan Jenis agunan* AN020203 - Kendaraan Nomor bukti pemilikan* Cari Hasil pencarian Agunan Baru AN020203 - Kendaraan ID: CLSA202607274780 COL-2026-501 Pemilik agunan Obama Martin Luther Agunan tidak bisa digunakan karena tidak ada nilai appraisal yang tersisa. Rincian penilaian agunan Nilai wajar Rp 400.000.000 Nilai appraisal Rp 480.000.000 Sisa nilai appraisal Rp 0 Tanggal penilaian 15 Maret 2026 Rincian penggunaan agunan di fasilitas lain Rincian penggunaan agunan di fasilitas lain ID Fasilitas ID Pengajuan Persentase dijamin Nominal paripasu Status fasilitas CLSF002111202607236205 CLSATX202607271029 50% Rp 240.000.000 Aktif CLSF002111202607288146 CLSATX202611182200 50% Rp 240.000.000 Aktif Menampilkan 1 sampai 1 dari 1 item 1 Tampilan per halaman 5 10 25",
+    "lanjutkan": "tidak ada"
+  },
+  {
+    "id": "CLSA202609081557",
+    "nomor": "CLSA202609081557",
+    "dicoba": [
+      "AN020203 - Kendaraan - Dump Truck: tidak ditemukan",
+      "AN020203 - Kendaraan - Crane: tidak ditemukan",
+      "AN020202 - Mesin - Excavator: tidak ditemukan"
+    ]
+  },
+  {
+    "id": "CLSA202607214705",
+    "nomor": "COL-2026-042",
+    "dicoba": [
+      "F0419 - Saham: tidak ditemukan"
+    ],
+    "jenisDipilih": "F09 - Giro",
+    "dialogSetelahCari": "Tambah agunan Jenis agunan* F09 - Giro Nomor bukti pemilikan* Cari Hasil pencarian Agunan Baru F0401 - Sertifikat Bank Indonesia (SBI) ID: CLSA202607214705 COL-2026-042 Pemilik agunan Anto Menampilkan 1 sampai 1 dari 1 item 1 Tampilan per halaman 5 10 25",
+    "dialogSetelahPilih": "Tambah agunan Jenis agunan* F09 - Giro Nomor bukti pemilikan* Cari Hasil pencarian Agunan Baru F0401 - Sertifikat Bank Indonesia (SBI) ID: CLSA202607214705 COL-2026-042 Pemilik agunan Anto Rincian penilaian agunan Nilai wajar Rp 400.000.000 Nilai appraisal Rp 100.000.000 Sisa nilai appraisal Rp 100.000.000 Tanggal penilaian 15 Maret 2026 Pilih Agunan Ini Menampilkan 1 sampai 1 dari 1 item 1 Tampilan per halaman 5 10 25",
+    "lanjutkan": "tidak ada"
+  }
+]

@@ -1,0 +1,72 @@
+◇ injected env (9) from .env
+
+Running 1 test using 1 worker
+
+◇ injected env (0) from .env
+[dialog] "Edit data ini?" muncul, Lanjutkan Edit diklik
+  x  1 [chromium] › tests\bucketIdentitas\S2CML-5905\s2cml-5905-tidak-berdampak.spec.ts:93:5 › TC-5905-01 - tambah entitas baru tidak mengubah Bucket Agunan (1.4m)
+◇ injected env (0) from .env
+[dialog] "Edit data ini?" muncul, Lanjutkan Edit diklik
+  x  2 [chromium] › tests\bucketIdentitas\S2CML-5905\s2cml-5905-tidak-berdampak.spec.ts:93:5 › TC-5905-01 - tambah entitas baru tidak mengubah Bucket Agunan (retry #1) (1.4m)
+
+
+  1) [chromium] › tests\bucketIdentitas\S2CML-5905\s2cml-5905-tidak-berdampak.spec.ts:93:5 › TC-5905-01 - tambah entitas baru tidak mengubah Bucket Agunan 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 4
+    Received: 3
+
+    Call Log:
+    - Timeout 20000ms exceeded while waiting on the predicate
+
+      117 |       if ((await kartuCount(form)) === awal) await form.btnTambahPenjamin.click();
+      118 |     }
+    > 119 |     await expect.poll(() => kartuCount(form), { timeout: 20000 }).toBe(awal + 1);
+          |                                                                   ^
+      120 |     const baru = new DataPenjaminForm(page, awal);
+      121 |     await baru.pilihTipe('Personal Guarantee');
+      122 |     const d: PersonalGuaranteeData = {
+        at C:\Users\V50324\Documents\Automation-Lamos\tests\bucketIdentitas\S2CML-5905\s2cml-5905-tidak-berdampak.spec.ts:119:67
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\bucketIdentitas-S2CML-5905-5e90c-idak-mengubah-Bucket-Agunan-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\bucketIdentitas-S2CML-5905-5e90c-idak-mengubah-Bucket-Agunan-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\bucketIdentitas-S2CML-5905-5e90c-idak-mengubah-Bucket-Agunan-chromium\error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 4
+    Received: 3
+
+    Call Log:
+    - Timeout 20000ms exceeded while waiting on the predicate
+
+      117 |       if ((await kartuCount(form)) === awal) await form.btnTambahPenjamin.click();
+      118 |     }
+    > 119 |     await expect.poll(() => kartuCount(form), { timeout: 20000 }).toBe(awal + 1);
+          |                                                                   ^
+      120 |     const baru = new DataPenjaminForm(page, awal);
+      121 |     await baru.pilihTipe('Personal Guarantee');
+      122 |     const d: PersonalGuaranteeData = {
+        at C:\Users\V50324\Documents\Automation-Lamos\tests\bucketIdentitas\S2CML-5905\s2cml-5905-tidak-berdampak.spec.ts:119:67
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\bucketIdentitas-S2CML-5905-5e90c-idak-mengubah-Bucket-Agunan-chromium-retry1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\bucketIdentitas-S2CML-5905-5e90c-idak-mengubah-Bucket-Agunan-chromium-retry1\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\bucketIdentitas-S2CML-5905-5e90c-idak-mengubah-Bucket-Agunan-chromium-retry1\error-context.md
+
+  1 failed
+    [chromium] › tests\bucketIdentitas\S2CML-5905\s2cml-5905-tidak-berdampak.spec.ts:93:5 › TC-5905-01 - tambah entitas baru tidak mengubah Bucket Agunan 

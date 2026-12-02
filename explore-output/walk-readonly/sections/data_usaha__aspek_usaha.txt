@@ -1,0 +1,171 @@
+John Doe AO5
+Senior Financing Sales Officer (005 - KCP Cempaka Mas-JKT)
+JD
+Ganti kata sandi
+Keluar
+Pengajuan kredit
+Buat pengajuan kredit
+Buat pengajuan kredit
+Riwayat
+Identitas dan Pengecekan
+Struktur Kredit
+Penilaian Kelayakan
+Data Usaha
+Agunan
+Analisa Keuangan
+Legal, Risk, & Compliance
+Dokumen
+Covenant & TBO
+Penyimpangan & Pihak Terkait
+Catatan Anda
+Informasi badan usaha
+Belum lengkap
+Aspek usaha
+Belum Lengkap
+Trade checking
+Belum Lengkap
+Site visit report & QC
+Belum lengkap
+Informasi Badan Usaha
+Aspek Usaha
+Aspek usaha 1
+Nama Usaha*
+Kategori usaha*
+Manufacturing
+Bisnis cycle
+Jenis produk/jasa*
+Pilih jenis produk/jasa
+Status usaha sewa*
+Ya
+Tidak
+Supplier
+Cara pemesanan
+Pilih cara pemesanan
+Cara pembayaran
+Pilih cara pembayaran
+Jangka waktu pembayaran
+Paling cepat
+hari
+Paling lama
+hari
+Proporsi metode pembayaran
+Cash
+%
+Tempo
+%
+Skema pembelian
+Skema pembelian ke supplier
+0/160
+
+List supplier
+
+Nama supplier
+	
+Area supplier
+	
+Tipe supplier debitur
+	
+Tindakan
+
+
+Belum ada data.
+Tambah baris
+Inventory
+Inventory days on hand
+hari
+Detail inventory
+0/160
+Customer
+Tipe customer debitur*
+Pilih tipe customer debitur
+Jumlah customer*
+Penjualan customer*
+Pilih penjualan customer
+Cara pembayaran*
+Pilih cara pembayaran
+Jangka waktu pembayaran
+Paling cepat*
+hari
+Paling lama*
+hari
+Proporsi metode pembayaran
+Cash*
+%
+Tempo*
+%
+Skema penjualan
+Skema penjualan ke customer*
+0/160
+Aspek Produksi
+Apakah ada aspek produksi*
+Ya
+Tidak
+Operasional usaha
+Sistem produksi produk*
+Pilih sistem produksi
+Nama brand/merk dagang debitur*
+Bahan baku
+Jenis bahan baku*
+Pilih jenis bahan baku
+Ada barang pengganti*
+Ya
+Tidak
+Ketersediaan sumber bahan baku*
+0/10000
+Armada
+Ada armada*
+Ya
+Tidak
+Cabang usaha
+Memiliki cabang?*
+Ya
+Tidak
+Riwayat & prospek usaha
+Riwayat perkembangan usaha*
+0/10000
+Prospek usaha yang akan datang*
+Pilih prospek usaha yang akan datang
+Rencana pengembangan usaha ke depan*
+Pilih rencana pengembangan
+Detail prospek usaha*
+Analisa resiko
+Resiko
+Jenis resiko*
+Pilih jenis resiko
+Tingkat resiko*
+Pilih tingkat resiko
+Uraian detail*
+0/10000
+Mitigasi resiko*
+0/10000
+Modus operandi
+Detail modus operandi*
+0/10000
+Analisis pasar & kondisi usaha
+Situasi market*
+Pilih situasi market
+Terdapat peak/low season*
+Ya
+Tidak
+Penjelasan singkat*
+Kompetitor dan kondisi pasar
+Pilih kompetitor dan kondisi pasar
+Kompetitor terbesar usaha debitur*
+0/10000
+Kelebihan usaha debitur dibanding kompetitor sejenis
+0/10000
+Strategi menghadapi kompetitor (usaha sejenis)*
+Pengaruh kebijakan sosial, ekonomi, dan politik ke usaha
+Pilih pengaruh kebijakan sosial, ekonomi, dan politik ke usaha
+Kontrak/project
+Ada kontrak/project?*
+Ya
+Tidak
+AR Financing
+Apakah debitur akan menerima pembayaran dari pelanggan, dan apakah AR dapat digunakan untuk melunasi pinjaman? Mohon jelaskan umur piutang, kol., dan siklus penagihan.*
+5/10000
+Trade checking
+Site visit report & QC
+2/11 selesai
+Kirim
+Copyright © 2026 PT Bank Sinarmas Tbk. All rights reserved.

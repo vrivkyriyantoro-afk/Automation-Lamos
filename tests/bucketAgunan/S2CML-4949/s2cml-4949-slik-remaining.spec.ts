@@ -86,14 +86,16 @@ test.describe('S2CML-4949: sisa TC SLIK', () => {
     await closeModal(page);
   });
 
-  const hubungan: Array<[string, RegExp[]]> = [
-    ['TC-4949-12', [/milik sendiri/i]],
-    ['TC-4949-13', [/pasangan/i]],
-    ['TC-4949-14', [/orang tua/i, /anak/i, /pemilik\/pengurus perusahaan/i]],
-    ['TC-4949-15', [/pemilik sebelumnya.*jual\/?\s?beli/i, /pemilik sebelumnya.*waris/i, /pemilik sebelumnya.*hibah/i]],
+  // Judul = kolom "Judul Skenario" di CSV. CATATAN: test baru memastikan opsi Hubungan ada dan bisa dipilih;
+  // efek auto-mapping field lain belum di-assert (TODO).
+  const hubungan: Array<[string, string, RegExp[]]> = [
+    ['TC-4949-11', 'Validasi Auto-Mapping saat Hubungan dengan Debitur Dipilih "Milik Sendiri"', [/milik sendiri/i]],
+    ['TC-4949-12', 'Validasi Auto-Mapping saat Hubungan dengan Debitur Dipilih "Pasangan (Suami / Istri)"', [/pasangan/i]],
+    ['TC-4949-13', 'Validasi Auto-Mapping Hubungan Pihak Ketiga (Orang Tua / Anak / Perusahaan / Penjamin)', [/orang tua/i, /anak/i, /pemilik\/pengurus perusahaan/i]],
+    ['TC-4949-14', 'Validasi Auto-Mapping Pemilik Sebelumnya (Jual Beli / Waris / Hibah)', [/pemilik sebelumnya.*jual\/?\s?beli/i, /pemilik sebelumnya.*waris/i, /pemilik sebelumnya.*hibah/i]],
   ];
-  for (const [id, pola] of hubungan) {
-    test(`${id}: Opsi Hubungan dengan Debitur tersedia & dapat dipilih`, async ({ page }) => {
+  for (const [id, judul, pola] of hubungan) {
+    test(`${id}: ${judul}`, async ({ page }) => {
       test.setTimeout(120000);
       await bukaForm(page, id.replace('-', '_'), 'Individu');
       const opsi = await opsiHubungan(page);
@@ -106,17 +108,17 @@ test.describe('S2CML-4949: sisa TC SLIK', () => {
     });
   }
 
-  test('TC-4949-16: Upload SLIK PDF manual berhasil', async ({ page }) => {
+  test('TC-4949-15: Upload SLIK PDF manual berhasil', async ({ page }) => {
     test.setTimeout(120000);
-    await bukaForm(page, 'TC4949_16', 'Individu');
+    await bukaForm(page, 'TC4949_15', 'Individu');
     await fileInputs(page).last().setInputFiles(pdf('slik_manual.pdf'));
     await expect(page.getByText('slik_manual.pdf').first()).toBeVisible({ timeout: 20000 });
     await closeModal(page);
   });
 
-  test('TC-4949-17: Hapus file SLIK PDF yang sudah di-upload', async ({ page }) => {
+  test('TC-4949-16: Hapus file SLIK PDF yang sudah di-upload', async ({ page }) => {
     test.setTimeout(120000);
-    await bukaForm(page, 'TC4949_17', 'Individu');
+    await bukaForm(page, 'TC4949_16', 'Individu');
     await fileInputs(page).last().setInputFiles(pdf('slik_hapus.pdf'));
     const nama = page.getByText('slik_hapus.pdf').first();
     await expect(nama).toBeVisible({ timeout: 20000 });
@@ -129,9 +131,9 @@ test.describe('S2CML-4949: sisa TC SLIK', () => {
     await closeModal(page);
   });
 
-  test('TC-4949-19: File SLIK > 50MB ditolak', async ({ page }) => {
+  test('TC-4949-18: File SLIK > 50MB ditolak', async ({ page }) => {
     test.setTimeout(150000);
-    await bukaForm(page, 'TC4949_19', 'Individu');
+    await bukaForm(page, 'TC4949_18', 'Individu');
     const big = path.join(os.tmpdir(), 'slik_besar.pdf');
     fs.writeFileSync(big, Buffer.alloc(55 * 1024 * 1024, 'x'));
     await fileInputs(page).last().setInputFiles(big);
@@ -141,9 +143,9 @@ test.describe('S2CML-4949: sisa TC SLIK', () => {
     await closeModal(page);
   });
 
-  test('TC-4949-20: Batas maksimal 20 file SLIK', async ({ page }) => {
+  test('TC-4949-19: Batas maksimal 20 file SLIK', async ({ page }) => {
     test.setTimeout(180000);
-    await bukaForm(page, 'TC4949_20', 'Individu');
+    await bukaForm(page, 'TC4949_19', 'Individu');
     // Input single-file -> upload satu per satu.
     for (let i = 1; i <= 21; i++) {
       await fileInputs(page).last().setInputFiles(pdf(`slik_${String(i).padStart(2, '0')}.pdf`)).catch(() => {});

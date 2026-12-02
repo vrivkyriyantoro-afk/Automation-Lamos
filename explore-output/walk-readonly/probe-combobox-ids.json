@@ -1,0 +1,1166 @@
+{
+  "struktur_kredit__Struktur Pengajuan Kredit": {
+    "combobox": [
+      {
+        "id": "products.0.product-_r_0_",
+        "disabled": "false",
+        "value": "SME Umum"
+      },
+      {
+        "id": "products.0.facility.0.facilityType-_r_1_",
+        "disabled": "false",
+        "value": "TL"
+      },
+      {
+        "id": "products.0.facility.0.submissionType-_r_2_",
+        "disabled": "false",
+        "value": "Pilih jenis pengajuan"
+      },
+      {
+        "id": "products.0.facility.0.usagePurpose-_r_5_",
+        "disabled": "false",
+        "value": "Pilih tujuan penggunaan"
+      },
+      {
+        "id": "products.0.facility.0.interestSchema.0.interestType-_r_8_",
+        "disabled": "true",
+        "value": "Fixed"
+      },
+      {
+        "id": "products.0.facility.0.creditFee.0.feeType-_r_f_",
+        "disabled": "true",
+        "value": "biaya provisi"
+      },
+      {
+        "id": "products.0.facility.0.creditFee.1.feeType-_r_i_",
+        "disabled": "true",
+        "value": "biaya admin"
+      }
+    ],
+    "radiogroups": [],
+    "inputs": [
+      {
+        "name": "products.0.facility.0.finalPlafon",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "products.0.facility.0.finalTenorMonths",
+        "ro": false,
+        "v": "12"
+      },
+      {
+        "name": "products.0.facility.0.usageDescription",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "products.0.facility.0.interestSchema.0.startMonth",
+        "ro": true,
+        "v": "1"
+      },
+      {
+        "name": "products.0.facility.0.interestSchema.0.endMonth",
+        "ro": true,
+        "v": "12"
+      },
+      {
+        "name": "products.0.facility.0.interestSchema.0.effectiveRatePA",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "products.0.facility.0.interestSchema.0.flateRatePA",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "products.0.facility.0.creditFee.0.nominal",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "products.0.facility.0.creditFee.0.percentage",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "products.0.facility.0.creditFee.1.nominal",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "products.0.facility.0.creditFee.1.percentage",
+        "ro": false,
+        "v": ""
+      }
+    ]
+  },
+  "struktur_kredit__Fasilitas Kredit & Obligor": {
+    "combobox": [
+      {
+        "id": "kolektabilitas-01M7P5D4XW2NSQV26X1J0E1J7T-_r_n_",
+        "disabled": "false",
+        "value": "Pilih kolektabilitas"
+      },
+      {
+        "id": "jenisFasilitas-01M7P5D4XW2NSQV26X1J0E1J7T-_r_o_",
+        "disabled": "false",
+        "value": "Pilih jenis fasilitas"
+      }
+    ],
+    "radiogroups": [],
+    "inputs": [
+      {
+        "name": "nama",
+        "ro": true,
+        "v": "MUCHAMMAD TAUFAN"
+      },
+      {
+        "name": "plafond",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "outstanding",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "keterangan",
+        "ro": false,
+        "v": ""
+      }
+    ]
+  },
+  "data_usaha__Informasi badan usaha": {
+    "combobox": [
+      {
+        "id": "usahaArray.0.bentukUsaha-_r_0_",
+        "disabled": "false",
+        "value": "Pilih bentuk usaha"
+      },
+      {
+        "id": "usahaArray.0.dataUsaha.0.kategori-_r_8_",
+        "disabled": "false",
+        "value": "Pilih kategori usaha"
+      },
+      {
+        "id": "usahaArray.0.dataUsaha.0.jenisTempat-_r_9_",
+        "disabled": "false",
+        "value": "Toko"
+      },
+      {
+        "id": "usahaArray.0.dataUsaha.0.bidang-_r_a_",
+        "disabled": "false",
+        "value": "PERBANKAN"
+      },
+      {
+        "id": "usahaArray.0.dataUsaha.0.segmen-_r_b_",
+        "disabled": "false",
+        "value": "Pilih segmen usaha"
+      },
+      {
+        "id": "usahaArray.0.dataUsaha.0.sektorEkonomi-_r_c_",
+        "disabled": "false",
+        "value": "Pilih sektor ekonomi"
+      },
+      {
+        "id": "usahaArray.0.dataUsaha.0.businessOwnershipStatus-_r_m_",
+        "disabled": "false",
+        "value": "Milik Sendiri"
+      },
+      {
+        "id": "usahaArray.0.dataUsaha.0.physicalConditionPremises-_r_p_",
+        "disabled": "false",
+        "value": "Lokasi usaha terlihat bagus, cat dan plesternya bagus"
+      },
+      {
+        "id": "usahaArray.0.dataUsaha.0.accessibilityBusinessLocation-_r_q_",
+        "disabled": "false",
+        "value": "Lokasi usaha dapat mudah diakses menggunakan transportasi umum"
+      }
+    ],
+    "radiogroups": [
+      {
+        "label": "Ada Izin Lainnya?*",
+        "checked": ""
+      },
+      {
+        "label": "Apakah lokasi usaha tetap?*",
+        "checked": ""
+      },
+      {
+        "label": "Apakah status usaha sewa?*",
+        "checked": ""
+      },
+      {
+        "label": "Tempat usaha memiliki parkir?*",
+        "checked": ""
+      }
+    ],
+    "inputs": [
+      {
+        "name": "usahaArray.0.nomorIzinBerusaha",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "usahaArray.0.dataUsaha.0.name",
+        "ro": false,
+        "v": "TOKO KELONTONG BERKAH"
+      },
+      {
+        "name": "usahaArray.0.dataUsaha.0.picName",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "usahaArray.0.dataUsaha.0.monthlyBusinessCapitalInvested",
+        "ro": false,
+        "v": "20.000.000"
+      },
+      {
+        "name": "usahaArray.0.dataUsaha.0.monthlyBusinessRevenue",
+        "ro": false,
+        "v": "50.000.000"
+      },
+      {
+        "name": "usahaArray.0.dataUsaha.0.businessStartDate",
+        "ro": false,
+        "v": "01 Jan 2020"
+      },
+      {
+        "name": "usahaArray.0.dataUsaha.0.businessDurationOperation",
+        "ro": false,
+        "v": "36"
+      },
+      {
+        "name": "usahaArray.0.dataUsaha.0.totalEmployee",
+        "ro": false,
+        "v": "5"
+      },
+      {
+        "name": "usahaArray.0.dataUsaha.0.totalSupplier",
+        "ro": false,
+        "v": "3"
+      },
+      {
+        "name": "usahaArray.0.dataUsaha.0.durationWithSupplier",
+        "ro": false,
+        "v": "24"
+      }
+    ]
+  },
+  "data_usaha__Aspek usaha": {
+    "combobox": [
+      {
+        "id": "category-_r_12_",
+        "disabled": "false",
+        "value": "Manufacturing"
+      },
+      {
+        "id": "jenisProduk-_r_13_",
+        "disabled": "false",
+        "value": "Pilih jenis produk/jasa"
+      },
+      {
+        "id": "caraPemesananSupplier-_r_15_",
+        "disabled": "false",
+        "value": "Pilih cara pemesanan"
+      },
+      {
+        "id": "caraPembayaranSupplier-_r_16_",
+        "disabled": "false",
+        "value": "Pilih cara pembayaran"
+      },
+      {
+        "id": "tipeCustomerDebitur-_r_1l_",
+        "disabled": "false",
+        "value": "Pilih tipe customer debitur"
+      },
+      {
+        "id": "penjualanCustomer-_r_1o_",
+        "disabled": "false",
+        "value": "Pilih penjualan customer"
+      },
+      {
+        "id": "caraPembayaranCustomer-_r_1p_",
+        "disabled": "false",
+        "value": "Pilih cara pembayaran"
+      },
+      {
+        "id": "sistemProduksiProduk-_r_25_",
+        "disabled": "false",
+        "value": "Pilih sistem produksi"
+      },
+      {
+        "id": "jenisBahanBaku-_r_28_",
+        "disabled": "false",
+        "value": "Pilih jenis bahan baku"
+      },
+      {
+        "id": "prospekUsahaMendatang-_r_2g_",
+        "disabled": "false",
+        "value": "Pilih prospek usaha yang akan datang"
+      },
+      {
+        "id": "rencanaPengembanganMendatang-_r_2h_",
+        "disabled": "false",
+        "value": "Pilih rencana pengembangan"
+      },
+      {
+        "id": "jenis-0-_r_2k_",
+        "disabled": "false",
+        "value": "Pilih jenis resiko"
+      },
+      {
+        "id": "tingkat-0-_r_2l_",
+        "disabled": "false",
+        "value": "Pilih tingkat resiko"
+      },
+      {
+        "id": "situasiMarket-_r_2s_",
+        "disabled": "false",
+        "value": "Pilih situasi market"
+      },
+      {
+        "id": "kompetitorKondisiPasar-_r_30_",
+        "disabled": "false",
+        "value": "Pilih kompetitor dan kondisi pasar"
+      },
+      {
+        "id": "pengaruhKebijakan-_r_37_",
+        "disabled": "false",
+        "value": "Pilih pengaruh kebijakan sosial, ekonomi, dan politik ke usaha"
+      }
+    ],
+    "radiogroups": [
+      {
+        "label": "Status usaha sewa*",
+        "checked": ""
+      },
+      {
+        "label": "Apakah ada aspek produksi*",
+        "checked": ""
+      },
+      {
+        "label": "Ada barang pengganti*",
+        "checked": ""
+      },
+      {
+        "label": "Ada armada*",
+        "checked": ""
+      },
+      {
+        "label": "Memiliki cabang?*",
+        "checked": ""
+      },
+      {
+        "label": "Terdapat peak/low season*",
+        "checked": ""
+      },
+      {
+        "label": "Ada kontrak/project?*",
+        "checked": ""
+      }
+    ],
+    "inputs": [
+      {
+        "name": "name",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "jangkaCepatSupplier",
+        "ro": false,
+        "v": "0"
+      },
+      {
+        "name": "jangkaLamaSupplier",
+        "ro": false,
+        "v": "0"
+      },
+      {
+        "name": "cashSupplier",
+        "ro": false,
+        "v": "0"
+      },
+      {
+        "name": "tempoSupplier",
+        "ro": false,
+        "v": "0"
+      },
+      {
+        "name": "skemaPembelianSupplier",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "inventoryDays",
+        "ro": false,
+        "v": "0"
+      },
+      {
+        "name": "detailInventory",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "jumlahCustomer",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "jangkaCepatCustomer",
+        "ro": false,
+        "v": "0"
+      },
+      {
+        "name": "jangkaLamaCustomer",
+        "ro": false,
+        "v": "0"
+      },
+      {
+        "name": "cashCustomer",
+        "ro": false,
+        "v": "0"
+      },
+      {
+        "name": "tempoCustomer",
+        "ro": false,
+        "v": "0"
+      },
+      {
+        "name": "skemaPenjualanCustomer",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "namaBrand",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "ketersediaanBahanBaku",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "riwayatPerkembanganUsaha",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "detailProspekUsaha",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "analisaResiko.0.uraianDetail",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "analisaResiko.0.mitigasi",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "detailModusOperandi",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "summary",
+        "ro": false,
+        "v": "test"
+      },
+      {
+        "name": "kompetitorTerbesar",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "kelebihanUsahaDebiturKompetitor",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "strategiHadapiKompetitor",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "arFinancing",
+        "ro": false,
+        "v": "test2"
+      }
+    ]
+  },
+  "data_usaha__Trade checking": {
+    "combobox": [
+      {
+        "id": "01M7EHDWE5VP74QKA705Q91954_relationship-_r_3o_",
+        "disabled": "false",
+        "value": "Masukkan hubungan dengan debitur"
+      },
+      {
+        "id": "01M7EHDWE5VP74QKA705Q91954_businessAddress.province-_r_45_",
+        "disabled": "false",
+        "value": "Masukkan provinsi"
+      },
+      {
+        "id": "01M7EHDWE5VP74QKA705Q91954_businessAddress.city-_r_46_",
+        "disabled": "false",
+        "value": "Masukkan kota/kabupaten"
+      },
+      {
+        "id": "01M7EHDWE5VP74QKA705Q91954_businessAddress.district-_r_47_",
+        "disabled": "false",
+        "value": "Masukkan kecamatan"
+      },
+      {
+        "id": "01M7EHDWE5VP74QKA705Q91954_businessAddress.subdistrict-_r_48_",
+        "disabled": "false",
+        "value": "Masukkan kelurahan"
+      },
+      {
+        "id": "01M7EHDWE5VP74QKA705Q91954_paymentType-_r_4b_",
+        "disabled": "false",
+        "value": "Masukkan jenis pembayaran"
+      }
+    ],
+    "radiogroups": [
+      {
+        "label": "Apakah PIC memiliki rekening Sinarmas?*",
+        "checked": ""
+      },
+      {
+        "label": "Ada informasi negatif?*",
+        "checked": ""
+      }
+    ],
+    "inputs": [
+      {
+        "name": "businessName",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "date_ui",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "time_ui",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "companyName",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "telephoneNumber",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "picName",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "picPhoneNumber",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "position",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "productType",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "businessAddress.address",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "businessAddress.rt",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "businessAddress.rw",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "businessAddress.postalCode",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "trxAmount",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "top",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "monthlyTrxVolume",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "relationshipDuration",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "reference",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "otherInfo",
+        "ro": false,
+        "v": ""
+      }
+    ]
+  },
+  "data_usaha__Site visit report & QC": {
+    "combobox": [],
+    "radiogroups": [],
+    "inputs": [
+      {
+        "name": "site-visit-date",
+        "ro": false,
+        "v": ""
+      }
+    ]
+  },
+  "penilaian_kelayakan__General eligibility criteria": {
+    "combobox": [
+      {
+        "id": "react-select-10-input",
+        "disabled": null,
+        "value": ""
+      },
+      {
+        "id": "react-select-11-input",
+        "disabled": null,
+        "value": ""
+      },
+      {
+        "id": "react-select-12-input",
+        "disabled": null,
+        "value": ""
+      },
+      {
+        "id": "react-select-13-input",
+        "disabled": null,
+        "value": ""
+      }
+    ],
+    "radiogroups": [],
+    "inputs": []
+  },
+  "penilaian_kelayakan__QCA": {
+    "combobox": [
+      {
+        "id": "answer-01M24WC42Z89YD2NCWX7QM720T-_r_2_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M24WC430RHHRNFRF0HRHD3GD-_r_5_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M24WC431J4NPGZ3513143REY-_r_8_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M24WC4327Q1EGBGX8RS0JQQ5-_r_b_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M24WC433VZPJW14QCCW262BV-_r_e_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M24WC43439DNW3TPDVB56C42-_r_h_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M24WC435M12NKAAZ1TTACD9A-_r_k_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M24WC436P9TGJGRQFN31VA9S-_r_n_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M24WC437V135MS1X5F0R33GS-_r_q_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M24WC438SW7CDT21BYEJJK57-_r_t_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M24WC439N0VHG586Q0JEG0MR-_r_10_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M24WC43AGB2PV08SYGBA80HC-_r_13_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M24WC43BRSBD03WYA7G6NG1A-_r_16_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M24WC43CT8PBVH31MWZRY24N-_r_19_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M24WC43DYSQDD44A6DNKZCZM-_r_1c_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M24WC43EV9FSCJZAKQ7A75GH-_r_1f_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M24WC43F4HHC5ZEBFY23W5G8-_r_1i_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M24WC43G7FBF0JQCMBB4F86F-_r_1l_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M24WC43H2S489WH8MHYA969V-_r_1o_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M24WC43J5Z8SXPT5XBNS3D6H-_r_1r_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M24WC43KS0DW27NJ1VNRJPXT-_r_1u_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M24WC43MVZB9F8YZ369KYBWF-_r_21_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M24WC43NKV3V8V7G85MGA0NA-_r_24_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M24WC43PKHJ5C50GYZQFSPHZ-_r_27_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M24WC43QNQ4JM5S2G7GXYYSD-_r_2a_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M24WC43RFEYWGHJCY240Y6T8-_r_2d_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M24WC43S6M00BNP00V9P096T-_r_2g_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M24WC43THTE2NFFXBJXMA4XH-_r_2j_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M2FARFB90KVVCY7G4STY1603-_r_2m_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M2FARFB9SF8ZVNP84SFHZ8FW-_r_2p_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M2FARFB9W729HWC4MMMD88GX-_r_2s_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M2FARFB98HFSRHSSNWYNDXFT-_r_2v_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M2FARFB93NM7VE7TZCSVVBN6-_r_32_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M2FARFB97XDMNDBH54RYRD76-_r_35_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M2FARFB9F45TH5MD9E3NX12X-_r_38_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M2FARFB9XY29AGEVSS8DABJW-_r_3b_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M2FARFB9N48V4NXVTH7Q5BBA-_r_3e_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M2FARFB928CNP0K9VR5SHTAF-_r_3h_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M2FARFB9ZSHY7CMSXQXE3E2G-_r_3k_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M2FARFB9KW5QSEY7BNC9JV7H-_r_3n_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M2FARFB9F307MNX82N3Q8WVR-_r_3q_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M2FARFB9AFG2938BFRHJH9PT-_r_3t_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M2FARFB9SAS1ZFYBCHCNETBK-_r_40_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M24WC440AJ5QTMASPT4Y54Y6-_r_43_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M24WC4411MWVAJM07S31RBM7-_r_46_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M24WC442MRJNYJ4EHZBE8SN1-_r_49_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M24WC44392THM73T4KGMJ6DX-_r_4c_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      },
+      {
+        "id": "answer-01M24WC44404ZV76YXJDJH94VC-_r_4f_",
+        "disabled": "false",
+        "value": "Pilih jawaban"
+      }
+    ],
+    "radiogroups": [],
+    "inputs": [
+      {
+        "name": "note_01M24WC42Z89YD2NCWX7QM720T",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M24WC430RHHRNFRF0HRHD3GD",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M24WC431J4NPGZ3513143REY",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M24WC4327Q1EGBGX8RS0JQQ5",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M24WC433VZPJW14QCCW262BV",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M24WC43439DNW3TPDVB56C42",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M24WC435M12NKAAZ1TTACD9A",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M24WC436P9TGJGRQFN31VA9S",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M24WC437V135MS1X5F0R33GS",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M24WC438SW7CDT21BYEJJK57",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M24WC439N0VHG586Q0JEG0MR",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M24WC43AGB2PV08SYGBA80HC",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M24WC43BRSBD03WYA7G6NG1A",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M24WC43CT8PBVH31MWZRY24N",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M24WC43DYSQDD44A6DNKZCZM",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M24WC43EV9FSCJZAKQ7A75GH",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M24WC43F4HHC5ZEBFY23W5G8",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M24WC43G7FBF0JQCMBB4F86F",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M24WC43H2S489WH8MHYA969V",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M24WC43J5Z8SXPT5XBNS3D6H",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M24WC43KS0DW27NJ1VNRJPXT",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M24WC43MVZB9F8YZ369KYBWF",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M24WC43NKV3V8V7G85MGA0NA",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M24WC43PKHJ5C50GYZQFSPHZ",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M24WC43QNQ4JM5S2G7GXYYSD",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M24WC43RFEYWGHJCY240Y6T8",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M24WC43S6M00BNP00V9P096T",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M24WC43THTE2NFFXBJXMA4XH",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M2FARFB90KVVCY7G4STY1603",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M2FARFB9SF8ZVNP84SFHZ8FW",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M2FARFB9W729HWC4MMMD88GX",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M2FARFB98HFSRHSSNWYNDXFT",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M2FARFB93NM7VE7TZCSVVBN6",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M2FARFB97XDMNDBH54RYRD76",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M2FARFB9F45TH5MD9E3NX12X",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M2FARFB9XY29AGEVSS8DABJW",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M2FARFB9N48V4NXVTH7Q5BBA",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M2FARFB928CNP0K9VR5SHTAF",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M2FARFB9ZSHY7CMSXQXE3E2G",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M2FARFB9KW5QSEY7BNC9JV7H",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M2FARFB9F307MNX82N3Q8WVR",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M2FARFB9AFG2938BFRHJH9PT",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M2FARFB9SAS1ZFYBCHCNETBK",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M24WC440AJ5QTMASPT4Y54Y6",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M24WC4411MWVAJM07S31RBM7",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M24WC442MRJNYJ4EHZBE8SN1",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M24WC44392THM73T4KGMJ6DX",
+        "ro": false,
+        "v": ""
+      },
+      {
+        "name": "note_01M24WC44404ZV76YXJDJH94VC",
+        "ro": false,
+        "v": ""
+      }
+    ]
+  }
+}

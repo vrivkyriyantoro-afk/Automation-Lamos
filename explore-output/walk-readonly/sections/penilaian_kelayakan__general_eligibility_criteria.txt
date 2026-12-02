@@ -1,0 +1,85 @@
+John Doe AO5
+Senior Financing Sales Officer (005 - KCP Cempaka Mas-JKT)
+JD
+Ganti kata sandi
+Keluar
+Pengajuan kredit
+Buat pengajuan kredit
+Buat pengajuan kredit
+Riwayat
+Identitas dan Pengecekan
+Struktur Kredit
+Data Usaha
+Penilaian Kelayakan
+Agunan
+Analisa Keuangan
+Legal, Risk, & Compliance
+Dokumen
+Covenant & TBO
+Penyimpangan & Pihak Terkait
+Catatan Anda
+Knock-out criteria
+Lengkap
+General eligibility criteria
+Lengkap
+QCA
+Belum Lengkap
+Knock-out criteria
+General eligibility criteria
+
+Lihat hasil general eligibility criteria di menu Prospek sebagai referensi
+
+Lolos atau tidaknya kriteria akan terisi secara otomatis berdasarkan informasi dari Sumber Informasi
+
+Pernyataan
+Overall Result
+
+Pass
+
+No
+	
+Kriteria
+	
+Sumber informasi
+	
+Pass/fail
+
+
+1
+	
+Calon Debitur berstatus Warga Negara Indonesia dan usaha berkedudukan di Indonesia*
+	
+Debtor information
+	
+Pass
+
+
+2
+	
+Modal dan laba positif selama 1 tahun terakhir*
+	
+Financial Statement
+	
+Pass
+
+
+3
+	
+Calon Debitur tidak memiliki fasilitas paylater dan/atau pinjaman online aktif lebih dari 2 (dua) penerbit/kreditur**
+	
+SLIK
+	
+Pass
+
+
+4
+	
+Histori kolektibilitas 2 (dua) ≤15 (lima belas) hari maksimal 6 (enam) kali dan histori kolektibilitas 2 (dua) >15 (lima belas) hari maksimal 3 (tiga) kali dalam 12 (dua belas) bulan terakhir*
+	
+SLIK
+	
+Pass
+QCA
+2/11 selesai
+Kirim
+Copyright © 2026 PT Bank Sinarmas Tbk. All rights reserved.

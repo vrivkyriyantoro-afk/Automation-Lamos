@@ -1,0 +1,34 @@
+[
+  {
+    "name": "nama",
+    "ph": "",
+    "type": "text",
+    "value": "MUCHAMMAD TAUFAN",
+    "disabled": true,
+    "readonly": false
+  },
+  {
+    "name": "plafond",
+    "ph": "Masukkan nominal",
+    "type": "text",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "outstanding",
+    "ph": "Masukkan nominal",
+    "type": "text",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  },
+  {
+    "name": "keterangan",
+    "ph": "Tulis keterangan",
+    "type": "textarea",
+    "value": "",
+    "disabled": false,
+    "readonly": false
+  }
+]

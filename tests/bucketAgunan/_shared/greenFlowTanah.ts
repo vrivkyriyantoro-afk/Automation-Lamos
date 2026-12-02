@@ -36,8 +36,17 @@ function tanggalHariIni() {
 export async function pilihCombo(page: Page, placeholder: RegExp, opsi: RegExp) {
   const trigger = page.locator('[role="combobox"]:visible').filter({ hasText: placeholder }).first();
   await trigger.scrollIntoViewIfNeeded();
-  await trigger.click();
   const item = page.locator('[role="listbox"]:visible li:not(.sticky)').filter({ hasText: opsi }).first();
+  // Opsi dropdown dimuat async: bila terbuka tapi kosong ("No results found"), dropdown tidak terisi sendiri.
+  // Tutup lewat klik netral di judul modal (Escape menutup seluruh modal), lalu buka lagi.
+  for (let percobaan = 1; percobaan <= 3; percobaan++) {
+    await trigger.click();
+    if (await item.isVisible({ timeout: 8000 }).catch(() => false)) break;
+    if (percobaan < 3) {
+      await page.locator('h2:has-text("Tambah agunan")').first().click().catch(() => {});
+      await page.waitForTimeout(2000);
+    }
+  }
   await expect(item).toBeVisible({ timeout: 15000 });
   await item.click();
   await page.waitForTimeout(1200);
@@ -88,12 +97,13 @@ export async function isiStep1Tanah(page: Page) {
   await isiTanggal(page, /Pilih tanggal$/);
 }
 
-export async function isiStep2Tanah(page: Page) {
+/** `buktiPemilikan` opsional: SIT menolak kombinasi jenis agunan + bukti pemilikan yang sama dalam satu aplikasi, jadi test yang MENYIMPAN wajib memberi nilai unik. */
+export async function isiStep2Tanah(page: Page, buktiPemilikan: string = GREEN_FLOW_TANAH.buktiPemilikan) {
   const g = GREEN_FLOW_TANAH;
   await page.locator('aside button').filter({ hasText: /Data tambahan agunan/i }).first().click();
   await page.waitForTimeout(1500);
   await pilihCombo(page, /Pilih sifat agunan jaminan/, g.sifat);
-  await page.getByPlaceholder('Masukkan bukti pemilikan').fill(g.buktiPemilikan);
+  await page.getByPlaceholder('Masukkan bukti pemilikan').fill(buktiPemilikan);
   // Dokumen bukti pemilikan* (PNG/JPG/PDF maks 50 MB). Status kredit joint account* default "Tidak".
   const [chooser] = await Promise.all([
     page.waitForEvent('filechooser'),

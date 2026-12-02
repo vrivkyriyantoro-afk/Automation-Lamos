@@ -1,0 +1,16 @@
+{
+ "daftarFinal": 2,
+ "draf": 0,
+ "statusDataAgunan": "Lengkap",
+ "statusPengikatan": "Lengkap",
+ "tab": {
+  "Identitas dan Pengecekan": false,
+  "Struktur Kredit": false,
+  "Data Usaha": false,
+  "Penilaian Kelayakan": false,
+  "Agunan": false
+ },
+ "produk": 1,
+ "belumDijamin": 0,
+ "totalAppraisal": "Rp 1.840.000.000"
+}
